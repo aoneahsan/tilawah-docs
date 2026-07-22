@@ -1,0 +1,9 @@
+announcements:
+  label: Announcements
+  permalink: /announcements
+  description: Product news and updates for Tilawah.
+
+docs:
+  label: Docs
+  permalink: /docs
+  description: Documentation and how-to posts.

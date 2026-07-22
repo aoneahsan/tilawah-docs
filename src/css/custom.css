@@ -1,0 +1,71 @@
+/**
+ * Tilawah docs theme — warm, calm palette.
+ * Primary: teal (from the app logo #0f766e / #115e59). Accent: amber #fbbf24.
+ * Infima variables, light :root + dark [data-theme='dark'].
+ */
+
+:root {
+  --ifm-color-primary: #0f766e;
+  --ifm-color-primary-dark: #0e6a63;
+  --ifm-color-primary-darker: #0d645d;
+  --ifm-color-primary-darkest: #0a534d;
+  --ifm-color-primary-light: #10827a;
+  --ifm-color-primary-lighter: #118880;
+  --ifm-color-primary-lightest: #159a90;
+
+  --tilawah-accent: #d97706;
+  --tilawah-accent-soft: #fbbf24;
+
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --ifm-background-color: #fbfaf7;
+  --ifm-background-surface-color: #ffffff;
+  --ifm-heading-color: #113c38;
+  --ifm-link-color: #0f766e;
+  --ifm-menu-color-active: #0f766e;
+  --docusaurus-highlighted-code-line-bg: rgba(15, 118, 110, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #2dd4bf;
+  --ifm-color-primary-dark: #22c3ae;
+  --ifm-color-primary-darker: #1fb8a4;
+  --ifm-color-primary-darkest: #199a8a;
+  --ifm-color-primary-light: #45d9c7;
+  --ifm-color-primary-lighter: #52dbcb;
+  --ifm-color-primary-lightest: #77e3d6;
+
+  --tilawah-accent: #fbbf24;
+  --tilawah-accent-soft: #fcd34d;
+
+  --ifm-background-color: #0b1a19;
+  --ifm-background-surface-color: #10201e;
+  --ifm-heading-color: #e6f4f1;
+  --docusaurus-highlighted-code-line-bg: rgba(45, 212, 191, 0.15);
+}
+
+.navbar {
+  box-shadow: 0 1px 0 rgba(15, 118, 110, 0.12);
+}
+
+/* Warm gradient hero — reused by the homepage. */
+.hero--tilawah {
+  background: linear-gradient(135deg, #115e59 0%, #042f2e 100%);
+  color: #f4faf8;
+}
+
+.hero--tilawah .hero__subtitle {
+  color: #cdeae4;
+}
+
+.button--accent {
+  background-color: var(--tilawah-accent-soft);
+  border-color: var(--tilawah-accent-soft);
+  color: #3a2a05;
+}
+
+.button--accent:hover {
+  background-color: var(--tilawah-accent);
+  border-color: var(--tilawah-accent);
+  color: #201603;
+}
