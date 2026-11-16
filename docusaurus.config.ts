@@ -51,6 +51,15 @@ const config: Config = {
         docs: {
           routeBasePath: 'docs',
           sidebarPath: './sidebars.ts',
+          // docs/PACKAGES.md is the fleet's fixed-path dependency record, never a published page.
+          // `exclude` replaces the defaults, so they are restated.
+          exclude: [
+            '**/_*.{js,jsx,ts,tsx,md,mdx}',
+            '**/_*/**',
+            '**/*.test.{js,jsx,ts,tsx}',
+            '**/__tests__/**',
+            'PACKAGES.md',
+          ],
           editUrl: `${GITHUB_REPO}/tree/main/`,
           showLastUpdateTime: true,
           showLastUpdateAuthor: true,
