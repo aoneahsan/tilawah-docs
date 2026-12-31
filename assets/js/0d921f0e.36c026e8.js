@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunktilawah_docs=self.webpackChunktilawah_docs||[]).push([["123"],{1193(a){a.exports=JSON.parse('{"metadata":{"permalink":"/whats-new","page":1,"postsPerPage":10,"totalPages":1,"totalCount":1,"blogDescription":"What has changed in Tilawah and in these guides, newest first.","blogTitle":"What\u2019s new"}}')}}]);

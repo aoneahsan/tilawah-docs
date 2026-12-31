@@ -1,0 +1,3714 @@
+# Tilawah docs
+
+## Tilawah, from the first lesson on
+
+[https://tilawah-docs.aoneahsan.com/](https://tilawah-docs.aoneahsan.com/)
+
+What Tilawah is, who it's for and where to begin, whether you want to learn the Quran, follow a child's lessons or teach.
+
+On this page
+Tilawah, from the first lesson on
+Tilawah is an online Quran school. A teacher hears you recite each week, writes down what held and what slipped, and what slipped comes back to you on the right day.
+
+### I want to learn​
+
+Open tilawah.aoneahsan.com, sign in with Google and say you're a learner. Then find a teacher and book a free trial. Between lessons you have a revision list, a Quran reader and a way to send your teacher a recording.
+
+### My child wants to learn​
+
+Sign in with your own Google account and say you're a parent. You add each child there; a child never signs in alone. Your family page shows every child's week side by side.
+
+### I teach​
+
+Say you're a teacher and your studio opens at once, with nobody to wait for. Open your school goes through the first evening: your profile, your weekly times and your meeting link.
+
+### What it costs​
+
+Learners and parents never pay Tilawah. Teachers start free, and a plan makes room when the school grows. Any fee for the lessons themselves is between you and your teacher.
+
+### What Tilawah doesn't do​
+
+It doesn't judge a recitation; your teacher does. It doesn't check a teacher's qualifications either. Teachers write their own, and the free trial is the place to ask. A certificate here says a recorded course was finished. It is not an ijazah.
+
+### I want to connect or run it myself​
+
+Let Claude or ChatGPT look up your next lesson, or write a program of your own: that's in the developer guide. A mosque or school can also run Tilawah under its own name.
+
+Last updated on Dec 31, 2026
+
+## Questions people ask
+
+[https://tilawah-docs.aoneahsan.com/faq/](https://tilawah-docs.aoneahsan.com/faq/)
+
+Short answers about cost, children, teachers, timezones, certificates, phones and data on Tilawah, each with a link to the full guide.
+
+On this page
+Questions people ask
+
+### Is Tilawah free?​
+
+For learners and parents, always. Teachers start free and can move to a plan when their school grows. What you pay a teacher for lessons is between the two of you.
+
+### Do I need an app?​
+
+No. It opens in a browser on any phone or computer, and you can put it on your home screen.
+
+### Can my child have an account?​
+
+A child has a profile inside yours and never signs in alone. The page for parents shows how.
+
+### Can I ask for a woman teacher?​
+
+Yes. It's one of the filters in the directory.
+
+### Are the teachers checked?​
+
+We don't check qualifications, so we don't say we do. Teachers write their own, and the free trial is where you ask about them.
+
+### My teacher lives in another country. Which time is shown?​
+
+Yours first, theirs beside it. Your timezone is in Settings.
+
+### What if I miss a day of revision?​
+
+It waits. Nothing resets and no count is broken. How revision works has the rest.
+
+### Does Tilawah correct my recitation?​
+
+No. Your teacher does, in the lesson and on the recordings you send.
+
+### Will I get an ijazah?​
+
+Not from Tilawah. A certificate here says you finished a recorded course. An ijazah comes from a teacher who heard you.
+
+### Can several teachers share one school?​
+
+Yes, on Team, from three teachers. Each keeps their own learners.
+
+### Can I use it with Claude or ChatGPT?​
+
+Yes. Connect an assistant and ask it when your next lesson is.
+
+### Who can see our data?​
+
+You, and each teacher for the learners they teach. We don't sell it and we run no advertising networks. The Privacy Policy has it in full, and you can delete everything yourself.
+
+Last updated on Dec 31, 2026
+
+## Get help
+
+[https://tilawah-docs.aoneahsan.com/help/](https://tilawah-docs.aoneahsan.com/help/)
+
+What to try when a session link, the microphone, a recording or sign-in fails, and how to write to the Tilawah team.
+
+On this page
+Get help
+
+### There's no link for my session​
+
+It appears ten minutes before the start. If it's later than that, your teacher hasn't added one. Message them from the session.
+
+### The microphone doesn't work​
+
+- Look at the site settings beside the address bar and allow the microphone for Tilawah.
+
+- Close other apps that may be using it, such as a call.
+
+- Reload the page.
+
+If the browser can't record at all, make a voice memo on your phone and upload it.
+
+### A recording didn't send​
+
+It's kept on your device. Open Practice and send it again from the same browser.
+
+### I can't sign in​
+
+If Google closed or took too long, try again. If you're asked for a code you don't have, see You've lost your phone.
+
+### A time looks wrong​
+
+Check the timezone on your account. If you've travelled, let it follow your device.
+
+### Something is broken, or missing​
+
+Write to the Tilawah team. Say what you did and what you expected. If a page gave you a reference, include it. We usually answer within three days and always within seven.
+
+For a question about a lesson, your teacher is quicker.
+
+You can also ask for a new feature. If a guide on this site is wrong, tell us on GitHub.
+
+Last updated on Dec 31, 2026
+
+## Get Tilawah
+
+[https://tilawah-docs.aoneahsan.com/apps/](https://tilawah-docs.aoneahsan.com/apps/)
+
+Where Tilawah runs today, how to put it on a phone or computer, and where its API and guides are.
+
+On this page
+Get Tilawah
+
+### In your browser​
+
+Open tilawah.aoneahsan.com in Chrome, Edge, Safari or Firefox, on a phone or a computer. There's nothing to download.
+
+### On your home screen​
+
+The same site can sit beside your other apps. Three short ways to do it, for Android, iPhone and a computer. It needs a connection each time, so nobody reads an old page by mistake.
+
+### In your calendar​
+
+A private link shows your sessions in Google Calendar, Apple Calendar or Outlook.
+
+### In Claude, ChatGPT or your own program​
+
+Connect an assistant, or start with the API.
+
+### In a store​
+
+Tilawah isn't on Google Play or the App Store yet. If you see an app there with this name, it isn't ours.
+
+Last updated on Dec 31, 2026
+
+## Who makes Tilawah
+
+[https://tilawah-docs.aoneahsan.com/about-developer/](https://tilawah-docs.aoneahsan.com/about-developer/)
+
+Ahsan Mahmood and Zaions make Tilawah. Why he started it, what he wants it to be, and the days it began.
+
+On this page
+Who makes Tilawah
+
+Ahsan Mahmood makes Tilawah with his company, Zaions. He wanted a place where you learn the Quran a little every day and are better at it than you were yesterday.
+
+Visit Ahsan's portfolio
+
+### What he wants it to be​
+
+A teacher should be able to open a school here, with the classes, the homework and the record in one place. A parent should be able to see how a child is doing, talk to the teacher and speak up when something isn't right.
+
+### How these guides are written​
+
+We write a page after using the thing it describes. If a button has changed its name since, tell us on GitHub and we'll correct the page.
+
+### The road so far​
+
+- 26 June 2026. The first version is started, with recorded lessons, booking and progress.
+
+- 28 October 2026. Tilawah is begun again. Every page is drawn before it's written, around the teacher's record of each lesson.
+
+- 31 December 2026. These guides are written for the new Tilawah.
+
+### Find him​
+
+GitHub · LinkedIn · Zaions · his other products
+
+Last updated on Dec 31, 2026
+
+## Learning with a teacher
+
+[https://tilawah-docs.aoneahsan.com/learn/](https://tilawah-docs.aoneahsan.com/learn/)
+
+One week on Tilawah from a learner's side, from booking and the lesson to the notes, homework and revision that follow.
+
+On this page
+Learning with a teacher
+A week has one lesson in the middle and small things either side of it. This is what happens, and where to find it.
+
+### Before the lesson​
+
+Your next session is on Today, in your own time and your teacher's. Ten minutes before it starts, the meeting link opens on the session itself. If you're preparing a new portion, open it in the reader and put a few ayahs on repeat.
+
+### During it​
+
+You recite, your teacher listens. The call runs in Google Meet, or in whichever meeting room your teacher uses, so Tilawah doesn't hear it.
+
+### The same day​
+
+Your teacher sends the notes: the portion you recited, each ayah marked held or to repeat, what to work on and the homework. They're under your sessions, and a parent sees them too.
+
+### Until the next one​
+
+Ayahs marked to repeat are on tomorrow's revision list. Portions that held come back later, with a wider gap each time. If the homework asks for a recording, send it and your teacher answers on the second where something needs work.
+
+A day you miss is just a day. The list waits, and nothing goes back to zero.
+
+Last updated on Dec 31, 2026
+
+## Find a teacher
+
+[https://tilawah-docs.aoneahsan.com/learn/find-a-teacher/](https://tilawah-docs.aoneahsan.com/learn/find-a-teacher/)
+
+Filter teachers by subject, language and whether they are a woman or a man, then book one free trial lesson to hear how they teach.
+
+On this page
+Find a teacher
+The teacher directory is open to everyone, signed in or not.
+
+### Narrow the list​
+
+You can filter by subject (Tajweed, hifz, Tafseer or Noorani Qaida), by language (English, Urdu, Arabic or Bengali) and by a woman or a man teacher. The filters stay in the address, so you can send the list to somebody else as you see it.
+
+Each card shows the teacher's next free time in your own timezone.
+
+### Read the profile, then ask​
+
+Teachers describe their own qualifications and Tilawah doesn't check them. Bring your questions to the trial: with whom did you study, how do you correct a mistake, what happens in a week when my child has exams?
+
+### Book the free trial​
+
+- Open the teacher's profile and choose Book a free trial.
+
+- Choose a day, then a time. Each time is from the teacher's own hours.
+
+- Say who the session is for. For a child, choose the child.
+
+- Write where you are in the Quran and what you find hard. Only that teacher reads it.
+
+- Check the day and book.
+
+The teacher confirms, and you'll see it in your notifications. Nothing repeats after a trial unless you choose a weekly time.
+
+note
+Each learner has one free trial with each teacher, so two of your children can each have theirs.
+
+### After the trial​
+
+Book a single session, a weekly time or a place in a group class. A weekly time keeps to your teacher's clock. When the clocks change in your country and not in theirs, the hour can move for you, and the session page always shows the right one.
+
+### My teacher is already on Tilawah​
+
+Search their name in the directory. If they aren't listed, their profile may be closed to new families. Once you've had a session together you can book them from your account.
+
+Last updated on Dec 31, 2026
+
+## Join, move or cancel a session
+
+[https://tilawah-docs.aoneahsan.com/learn/sessions/](https://tilawah-docs.aoneahsan.com/learn/sessions/)
+
+Where the meeting link appears, how to ask for another time, how to cancel one lesson or a weekly time, and where the notes are.
+
+On this page
+Join, move or cancel a session
+Everything you've booked is on Sessions, with your time first and your teacher's beside it.
+
+### Join​
+
+The link opens on the session ten minutes before it starts. Press Join the session and the call opens in a new tab. If there's no link five minutes before, message your teacher from the same page. The link is theirs to add.
+
+### Ask for another time​
+
+- On the session, choose Ask for another time.
+
+- Pick one of your teacher's open times.
+
+- Send the request.
+
+The booked time stays yours until the teacher agrees. Your teacher can suggest times too. You'll find them on the session, and it stays where it is until you choose one.
+
+### Cancel​
+
+Choose Cancel. For a weekly time you're asked which you mean: this session only, or this one and every week after. Your teacher is told straight away and the time opens for somebody else.
+
+### Read the notes​
+
+Finished sessions gather at the bottom of the page with the teacher's notes: what was recited, the ayahs to repeat and what to work on. You also get a message when new notes arrive.
+
+### Put sessions in your calendar​
+
+Your own calendar can show them and keep up when a time moves. See Your calendar.
+
+Last updated on Dec 31, 2026
+
+## Sabaq, Sabqi and Manzil: how revision works
+
+[https://tilawah-docs.aoneahsan.com/learn/revision/](https://tilawah-docs.aoneahsan.com/learn/revision/)
+
+How Tilawah brings memorised portions back after 1, 3, 7, 14, 30 and 90 days, what happens when one slips, and how to do today's list.
+
+On this page
+Sabaq, Sabqi and Manzil: how revision works
+Three words your teacher may already use:
+
+WordOn TilawahSabaqThe new portionSabqiRecent portions, still settlingManzilWhat you hold
+
+### When a portion comes back​
+
+Each portion sits on a ring: 1, 3, 7, 14, 30 or 90 days. Recite it and it holds, and it moves out one ring. If it slips, it comes back tomorrow and starts again from there.
+
+So a Surah you know well asks for you four times a year, and one you learned on Tuesday asks for you this week.
+
+### Do today's list​
+
+- Open Revision. The portions due today are there, one at a time.
+
+- Recite the portion once, from memory, without looking.
+
+- Check a word you weren't sure of in the reader if you need to.
+
+- Choose Held or It slipped.
+
+Be honest with it. The list only helps when it knows.
+
+If you don't get to it, leave it. It's there tomorrow, and nothing resets.
+
+### Your map​
+
+Hifz shows the thirty Juz. Gilded parts are held and hatched parts are in revision. Below it are the words that keep slipping, taken from your teacher's marks, with how often each was marked.
+
+### Who decides what's on it​
+
+Your teacher marks each ayah after a lesson, and those marks build the list. Between lessons your own answers move a portion in or out. Tilawah never listens to you and gives a mark.
+
+Last updated on Dec 31, 2026
+
+## Read, listen and test yourself in the Quran reader
+
+[https://tilawah-docs.aoneahsan.com/learn/quran-reader/](https://tilawah-docs.aoneahsan.com/learn/quran-reader/)
+
+Read the Uthmani text with tajweed colours, put a few ayahs on repeat, cover the words to recite from memory, and keep your place.
+
+On this page
+Read, listen and test yourself in the Quran reader
+The reader has the whole Quran in the Uthmani script. Find a Surah by its name or its number.
+
+### Hear an ayah​
+
+Tap an ayah and Mishary Rashid Alafasy recites it. The keyboard works as well: arrow keys move from ayah to ayah, and Enter plays one.
+
+### Put a passage on repeat​
+
+- Choose the A–B loop beside the recitation controls.
+
+- Tap the marker of the first ayah.
+
+- Tap the last one.
+
+It goes round until you stop it. Three or four short ayahs at a time are easier to hold than ten.
+
+### Cover the words​
+
+Choose Cover the words and the text is hidden while the ayah markers stay. Recite first, then tap an ayah to see whether you had it. Tap again to cover it.
+
+### Tajweed colours​
+
+Each colour marks a rule, such as a madd, a ghunnah or a qalqalah. What the colours mean lists them with their counts. Turn them off when you want plain black text.
+
+### Keep your place​
+
+The star saves an ayah to your bookmarks. Your last page is remembered on your account, so you can start on the phone and carry on at a desk. If you want a pace for the whole Quran, set a reading plan: thirty days, Ramadan or an end date of your own.
+
+### Without a connection​
+
+A page you've already opened can still be read. Recitation needs a connection. If the text can't be loaded from the verified edition, the reader shows nothing, because a guess would be worse.
+
+The text is from Tanzil, the tajweed marks from the quran-tajweed project and the recitation from EveryAyah. Each is named in the reader.
+
+Last updated on Dec 31, 2026
+
+## Send your teacher a recording
+
+[https://tilawah-docs.aoneahsan.com/learn/recordings/](https://tilawah-docs.aoneahsan.com/learn/recordings/)
+
+Record a portion between lessons or upload one from your phone, and read your teacher's answer at the second where it belongs.
+
+On this page
+Send your teacher a recording
+Recordings are for the days between lessons. They don't take the place of one.
+
+### Record here​
+
+- Open Practice. If your homework asks for a recording, it's already chosen.
+
+- Otherwise choose the Surah, the ayahs and which teacher should hear it.
+
+- Press Start recording and recite slowly. The first time, your browser asks for the microphone.
+
+- Stop, and listen to it yourself.
+
+- Send it.
+
+A recording can be ten minutes long. If it doesn't get through, it's kept on your device and you can send it again.
+
+### Or upload one​
+
+A voice memo from your phone is fine: .m4a, .ogg or .webm, up to 15 MB, one portion in a file. Sit in a quiet room with the phone about a hand's width away.
+
+### Your teacher's answer​
+
+Replies are pinned to the second they're about. Open the recording, tap the pin and you hear the word while you read the note. Ayahs your teacher marks are added to your revision.
+
+### Who can hear it​
+
+Only the teacher you sent it to. You can send recordings to a teacher you've had a session with.
+
+Last updated on Dec 31, 2026
+
+## Homework
+
+[https://tilawah-docs.aoneahsan.com/learn/homework/](https://tilawah-docs.aoneahsan.com/learn/homework/)
+
+Where homework appears, when it's due in your own timezone, and how it gets marked as done.
+
+Homework
+Homework arrives with your teacher's notes, or by itself in the middle of the week. It's on Today and on Homework, with the day it's due in your timezone.
+
+There are two kinds:
+
+- Something to recite or read. Tick it when you've done it.
+
+- Something to record. It's done when the recording reaches your teacher, so there's no box to tick.
+
+If a lesson from a course goes with it, the link is on the homework.
+
+Late homework stays on the list with its date. Your teacher sees the same list you do, and a child's homework is on the family page as well.
+
+Last updated on Dec 31, 2026
+
+## Recorded courses, quizzes and certificates
+
+[https://tilawah-docs.aoneahsan.com/learn/courses/](https://tilawah-docs.aoneahsan.com/learn/courses/)
+
+Join a recorded course, keep your notes beside each lesson, take the quiz as often as you like, and check whether a certificate is real.
+
+On this page
+Recorded courses, quizzes and certificates
+Some things are worth hearing twice. Teachers record those as courses, and you'll find them under Lectures. Joining one is free.
+
+### Watch at your own pace​
+
+Open a course to see its lessons and how long each is. Your place is kept in every lesson. Beside it you can write notes that nobody else sees, and open any sheets your teacher added.
+
+Choose Mark as watched when you're finished, and the next lesson opens.
+
+### The quiz​
+
+A course can end with a quiz. There's no time limit, and you can go back and change an answer before you send it. For each one you missed, you're shown the lesson that explains it. Take it again as often as you like; your best score counts.
+
+### The certificate​
+
+Watch every lesson, pass the quiz if there is one, and the certificate is ready to print or save as a PDF. It carries the name on your account.
+
+It says you finished a recorded course. It isn't an ijazah and it doesn't vouch for a recitation. Only a teacher who hears you can do that.
+
+### Check somebody's certificate​
+
+Each certificate has a code and an address, tilawah.aoneahsan.com/v/…. Open that address, or type the code on the certificate page. If Tilawah gave it, you'll see who earned it, for which course and when.
+
+Last updated on Dec 31, 2026
+
+## Follow your children's lessons
+
+[https://tilawah-docs.aoneahsan.com/learn/family/](https://tilawah-docs.aoneahsan.com/learn/family/)
+
+Add a child, choose what a teacher can see, follow sessions, homework and hifz on one page, and get a short report on Sundays.
+
+On this page
+Follow your children's lessons
+Your children have profiles inside your account. They have no password of their own, and nobody can write to them.
+
+### Add a child​
+
+- Open Family and choose Add a child.
+
+- Write the first name, the way a teacher should say it.
+
+- Set the age.
+
+You can do this for each child. From then on you choose who a session is for when you book it.
+
+### What a teacher sees​
+
+A first name and an age, and only once you've booked that teacher for the child. After that they see the child's sessions, homework and hifz with them. Messages about a child go to you.
+
+### Your page each week​
+
+Every child has a column: sessions this week, the Sabaq, what's due for revision, homework and courses. Choose a child's hifz to see the thirty Juz and the words that keep slipping.
+
+### The Sunday report​
+
+Turn on Weekly family report in Settings and a short email arrives on Sunday morning. It says what was recited, what held and what's coming.
+
+### When something isn't right​
+
+Message the teacher from the session first. If that doesn't settle it, or it isn't something you can raise with them, write to the Tilawah team. A person reads it.
+
+### Take a child's profile away​
+
+On the family page, open the child and choose Delete this profile. Their sessions, hifz, lessons and certificates go with it, and anything still booked is cancelled. Your own account stays.
+
+Last updated on Dec 31, 2026
+
+## Reminders and notifications
+
+[https://tilawah-docs.aoneahsan.com/learn/reminders/](https://tilawah-docs.aoneahsan.com/learn/reminders/)
+
+What Tilawah tells you and when, by email and in your inbox on the site, and how to turn each one off.
+
+Reminders and notifications
+Whatever Tilawah tells you is in Notifications, even if an email got lost.
+
+You hear aboutHowA session that starts within the hourEmailNew notes or homeworkEmailAn announcement from a teacherYour inbox, and emailA booking confirmed, moved or cancelledYour inboxA new messageYour inboxThe family's weekEmail on Sunday morning, if you turn it on
+
+Turn each email on or off in Settings, under Notifications. Your inbox on the site still keeps everything.
+
+Session times in an email are in the timezone on your account. If you've moved, change it and the next one is right.
+
+Last updated on Dec 31, 2026
+
+## Teaching on Tilawah
+
+[https://tilawah-docs.aoneahsan.com/teach/](https://tilawah-docs.aoneahsan.com/teach/)
+
+What a teacher's studio holds, from bookings and notes to hifz grading, recordings, courses, classes and announcements.
+
+On this page
+Teaching on Tilawah
+Your studio is where the week waits for you: who's booked, whose notes aren't written, whose recording you haven't heard and who's due for revision.
+
+WhereWhat it's forYour schoolToday's sessions and everything waitingBookingsAccept requests, move sessions, write notesYour timesThe hours families can book, your meeting link and group classesLearnersEach learner's hifz, homework and next sessionPracticeRecordings to answerCourses and QuizzesWhat you've recorded once so you needn't repeat itAnnouncementsOne note to everyone you teach
+
+### Start with these three​
+
+- Open your school: a profile, your times and a meeting link.
+
+- Answer your first booking.
+
+- Write notes after the lesson, by hand or by talking.
+
+### What stays yours​
+
+The teaching, the correcting and the fee. Tilawah takes no part of what a family pays you, and it never tells a learner how well they recited.
+
+Another teacher can't see your learners. That holds inside a shared school too.
+
+Last updated on Dec 31, 2026
+
+## Open your school
+
+[https://tilawah-docs.aoneahsan.com/teach/open-your-school/](https://tilawah-docs.aoneahsan.com/teach/open-your-school/)
+
+Set up a teacher's profile, weekly hours and a meeting link in one evening, so families can find you and book a free trial.
+
+On this page
+Open your school
+Half an hour is enough. You can change all of it later.
+
+### Sign in as a teacher​
+
+Sign in with Google, choose A teacher, and give your name, timezone and languages. The studio opens straight away. There's no approval to wait for.
+
+### Write your profile​
+
+Say who you teach and how a lesson with you goes. List your qualifications in your own words and be exact: Tilawah shows them as yours and doesn't check them. Families read this before anything else.
+
+The profile stays private until you publish it.
+
+### Set your weekly times​
+
+- Open Your times and check the timezone at the top.
+
+- Choose the length of a session and the minutes you want between two of them.
+
+- Add hours to each day you teach. Tick Trials allowed where a new family may book a free trial.
+
+- Save the week.
+
+Families see those hours in their own time. If you're away on a certain day, use Changed days and your usual week stays as it is.
+
+### Add your meeting link​
+
+Paste the link of a room you own, from Google Meet for example. You add it once and it serves every session. Families see it ten minutes before each one.
+
+tip
+Use a room only you can start. If a link gets passed around, make a new one in your meeting app and paste it here.
+
+### Bring the learners you have​
+
+Send them your profile's address. They sign in, book their usual time as a weekly session and you accept it. From the first lesson you mark, their record starts to fill.
+
+Last updated on Dec 31, 2026
+
+## Bookings and group classes
+
+[https://tilawah-docs.aoneahsan.com/teach/bookings/](https://tilawah-docs.aoneahsan.com/teach/bookings/)
+
+Accept a request, suggest another time, pause a weekly learner, and open a class with one time and one link for everyone.
+
+On this page
+Bookings and group classes
+Requests wait under Bookings, oldest first, with the family's time beside yours and whatever they wrote to you.
+
+### Answer a request​
+
+- Accept. The family is told and the session is in both diaries.
+
+- Suggest another time. Offer up to a few of your open times. They choose, and you see it here.
+
+- Decline. They're told you can't take it and may ask for another time.
+
+A family can also ask to move a session. Accept it, or keep the time as it is.
+
+### Weekly learners​
+
+A weekly time repeats until somebody stops it. Pause it for a holiday and Resume it afterwards. The family hears about both.
+
+### Group classes​
+
+- In Your times, choose Add a class.
+
+- Give it a name, a day, a start and a length.
+
+- Set the number of places. Your plan decides how many a class can have.
+
+Families ask for a place and you accept each one. Everyone uses the same link. Once somebody has a place, the day and time are fixed, so choose them with care. Closing a class is final, and everyone in it is told.
+
+### If somebody doesn't come​
+
+Open the session's notes and mark Didn't join. No notes go out. The family is told that the session was missed.
+
+Last updated on Dec 31, 2026
+
+## Write notes, or say them
+
+[https://tilawah-docs.aoneahsan.com/teach/session-notes/](https://tilawah-docs.aoneahsan.com/teach/session-notes/)
+
+Mark each ayah held or to repeat after a lesson, set homework, or talk for a minute and let Tilawah write it down for you to check.
+
+On this page
+Write notes, or say them
+The notes are why the next lesson starts in the right place. They take about two minutes.
+
+### By hand​
+
+- Open Bookings, then Notes to write, and choose the session.
+
+- Mark whether they attended.
+
+- Choose what was recited, and whether it's Sabaq, Sabqi or Manzil.
+
+- Go along the ayahs. Each one is held or to repeat.
+
+- Write what to work on, set the homework and choose the next portion.
+
+- Send.
+
+Ayahs to repeat are on the learner's list the next day. The rest move out along their rings. A child's parent sees the same notes.
+
+You can keep a draft. Only you see it until you send.
+
+### By talking​
+
+Choose Speak your notes and say how it went, in English, Urdu or Arabic. A minute is plenty:
+
+Yusuf recited Al-Mulk, one to five. Three slipped on the ghunnah and five on the qalqalah. For Sunday, record one to five once, slowly.
+
+About ten seconds later the notes are filled in for you to check. Change anything you like. Nothing reaches the family until you press Send the notes, and your recording is deleted when you do.
+
+This writes down what you say. It never hears the lesson and never judges a recitation. Each plan has a number of spoken notes a month; writing by hand has no limit.
+
+### Grade outside a session​
+
+If you heard somebody in class or on the phone, open them under Learners and choose Grade a Sabaq.
+
+Last updated on Dec 31, 2026
+
+## Your learners, their homework and recordings
+
+[https://tilawah-docs.aoneahsan.com/teach/learners/](https://tilawah-docs.aoneahsan.com/teach/learners/)
+
+See who's due for revision, set homework between lessons, answer a recording at the exact second, and send one note to everyone.
+
+On this page
+Your learners, their homework and recordings
+Learners shows everybody you teach and who has revision due today. Filter it to children, or to those who are due.
+
+### One learner​
+
+You see their hifz with you, the words that keep slipping, their recordings, sessions attended and the next one booked. For a child you see what the parent shares, and messages go to the parent.
+
+Somebody's hifz opens to you once you've accepted a session with them.
+
+### Set homework between lessons​
+
+Choose the learner, the portion and the day. Tick Ask for a recording if you want to hear it. The homework is then done when the recording arrives. You can also attach a lesson from one of your courses.
+
+### Answer a recording​
+
+- Open Practice and press play.
+
+- Stop where something needs work.
+
+- Write what you heard and pin it to that second.
+
+- Add ayahs to their revision if they should come back.
+
+- Send your replies.
+
+You can pin up to thirty replies to one recording. If you need more than that, it's better said in a lesson.
+
+### One note to everybody​
+
+Announcements sends a note to all your learners and their parents, to say you're away on Friday for example. You see how many have read it.
+
+### Message someone​
+
+Write from their page or from Messages. You see what time it is for them before you send.
+
+Last updated on Dec 31, 2026
+
+## Record a course and add a quiz
+
+[https://tilawah-docs.aoneahsan.com/teach/courses/](https://tilawah-docs.aoneahsan.com/teach/courses/)
+
+Turn what you repeat every week into a course of videos, recordings and sheets, with a quiz at the end and a certificate for finishing.
+
+On this page
+Record a course and add a quiz
+If you explain the rules of noon sakinah every month, record them once.
+
+### Make the course​
+
+- Open Courses and start a new one. Only you can see it for now.
+
+- Add a lesson. Give it a title and a length.
+
+- Add a video by its YouTube link; an unlisted video is fine. Or add a recording, a PDF or another file by its link, from Google Drive for example. Set it so that anyone with the link can view.
+
+- Write what to listen for and what to practise.
+
+- Put the lessons in order, and into parts if there are many.
+
+- Preview it, then publish.
+
+Everything saves while you work. A learner sees a lesson once it has something in it.
+
+### Close it with a quiz​
+
+One quiz can end each course. Write a question, at least two answers, and mark the right one. Link the lesson that explains it, and learners who miss it are sent back there. You set the pass mark. They can try as often as they like.
+
+Learners who watch everything and pass get a certificate.
+
+### Hide or delete​
+
+Hide takes a course out of Lectures and keeps what learners did in it. Delete removes it with their progress. Once somebody holds its certificate, a course can only be hidden.
+
+Last updated on Dec 31, 2026
+
+## Plans for teachers
+
+[https://tilawah-docs.aoneahsan.com/teach/plans/](https://tilawah-docs.aoneahsan.com/teach/plans/)
+
+What Free, Pro and Team make room for, how to pay by Wise transfer, how a school with several teachers works, and what happens when time ends.
+
+On this page
+Plans for teachers
+Every plan has every tool. They differ in how large a school can be. Today's prices and every limit are on the pricing page.
+
+FreeProTeamForOne teacherOne teacherThree teachers or moreActive learners30300No limitLive sessions a month30No limitNo limitRecorded courses30No limitNo limitPlaces in a group class62050Recordings to answer a month100No limitNo limitSpoken notes a month20200200
+
+A learner is active when they have a session with you ahead of them, or had one in the last sixty days. Somebody who joined or worked on your course in that time counts too.
+
+### Move up​
+
+- Open Team and plan in your studio and choose a plan.
+
+- Choose how many months, from one to twelve. For Team, choose how many teachers.
+
+- You're shown where to send a Wise transfer and the reference to write on it.
+
+- Send it, then press I've sent it.
+
+We confirm it when it arrives, usually within a working day, and email you. Your school keeps working in the meantime.
+
+A plan never renews by itself. A week before your time ends we write to you.
+
+### When you go back to Free​
+
+Nothing is deleted. Your learners and courses stay, and you carry on with them. To add more, you wait until there's room or move up again.
+
+### A school with several teachers​
+
+On Team, the owner invites teachers by email. Each has a studio, times and learners of their own, and their seat costs them nothing. If a teacher leaves, their learners stay with them and the place is free for somebody else.
+
+Last updated on Dec 31, 2026
+
+## Your account
+
+[https://tilawah-docs.aoneahsan.com/account/](https://tilawah-docs.aoneahsan.com/account/)
+
+Sign in with Google, put Tilawah on your home screen, set your timezone and text size, and choose what reaches you.
+
+On this page
+Your account
+
+### Sign in​
+
+Google is the only way in, so there's no Tilawah password to remember. We get your name, email address and picture. Nothing is posted to your Google account.
+
+If you change your email at Google, it changes here too.
+
+### Set your timezone​
+
+Every time on Tilawah is shown in the zone on your account. Change it in Settings, under Time and calendar, or let it follow your device when you travel. A booked session stays at the same moment; only the clock beside it changes.
+
+### Put it on your home screen​
+
+Tilawah runs in a browser and can be installed from it. It still needs a connection.
+
+- Android: in Chrome, open the menu and choose Add to Home screen.
+
+- iPhone and iPad: in Safari, choose Share, then Add to Home Screen.
+
+- Computer: in Chrome or Edge, use the install mark in the address bar.
+
+### Make it comfortable to read​
+
+The appearance button at the top changes light and dark, the colours, the size of the text and the size of the Arabic separately, spacing and movement. It follows you to your other devices.
+
+### Update when it asks​
+
+The website updates itself. If a page tells you there's a newer Tilawah, finish your lesson first, then press Update. Your lessons and records are in your account, not in the page.
+
+Last updated on Dec 31, 2026
+
+## Two-step sign-in
+
+[https://tilawah-docs.aoneahsan.com/account/security/](https://tilawah-docs.aoneahsan.com/account/security/)
+
+Add a six-digit code from your phone to Google sign-in, keep recovery codes, and get back in when you've lost the phone.
+
+On this page
+Two-step sign-in
+With two-step sign-in, somebody who gets into your Google account still can't open your children's records.
+
+### Turn it on​
+
+You need an authenticator app, such as Google Authenticator or 1Password. It takes about two minutes.
+
+- Open Settings, then Security, and choose Turn on two-step sign-in.
+
+- Scan the square with the app. On the same phone, copy the setup key into it instead.
+
+- Type the six digits the app shows.
+
+- Keep the ten recovery codes somewhere safe. You see them only this once.
+
+A browser you trust can skip the code for seven days. Leave that off on a computer you share.
+
+### You've lost your phone​
+
+Choose I don't have my phone and use one of the recovery codes. Each works once. Then set up the new phone; you'll get ten new codes.
+
+No codes either? Write to us from the email address on the account. We make sure it's you before we turn anything off.
+
+### The code doesn't match​
+
+Wait for the next one. If that fails too, check that the phone sets its clock by itself. Five wrong codes in a row pause sign-in for fifteen minutes, and a recovery code still works in that time.
+
+### Somebody else may be signed in​
+
+In Security, choose Sign out everywhere else. Then look over your Google account as well.
+
+Last updated on Dec 31, 2026
+
+## Your calendar
+
+[https://tilawah-docs.aoneahsan.com/account/calendar/](https://tilawah-docs.aoneahsan.com/account/calendar/)
+
+Show your Tilawah sessions in Google Calendar, Apple Calendar or Outlook with one private link that keeps itself up to date.
+
+On this page
+Your calendar
+You have a private calendar link. Give it to your calendar app once, and sessions show up there and move when they move here.
+
+### Get the link​
+
+Open Settings, then Time and calendar, and copy it.
+
+### Add it​
+
+- Google Calendar, on a computer: beside Other calendars choose the plus, then From URL, and paste it.
+
+- Apple Calendar, on a Mac: File, then New Calendar Subscription. On an iPhone, add a subscribed calendar in the Calendar app.
+
+- Outlook on the web: Add calendar, then Subscribe from web.
+
+Calendar apps look for changes when they choose to, and some take most of a day. For a session today, trust the session page.
+
+### Keep it private​
+
+Anyone who has the link can see your session times. If you sent it to somebody by mistake, choose Make a new link and the old one stops at once.
+
+Last updated on Dec 31, 2026
+
+## Delete your account or a child's profile
+
+[https://tilawah-docs.aoneahsan.com/account/delete/](https://tilawah-docs.aoneahsan.com/account/delete/)
+
+How to delete everything, or one child's profile, what goes at once, what goes within 30 days and what the law makes us keep.
+
+On this page
+Delete your account or a child's profile
+
+### Your whole account​
+
+- Open Settings, then Account.
+
+- Choose Delete my account.
+
+- Type your email address to confirm.
+
+You're signed out everywhere at once and any sessions still to come are cancelled. Your profile, your children's profiles, notes, hifz, recordings, messages and files are gone within 30 days, backups included. It can't be undone.
+
+### One child​
+
+Open the child on your Family page and choose Delete this profile. Your account stays.
+
+### You can't sign in any more​
+
+Use the deletion page and give the email address on the account. We write to that address first and delete nothing until you answer.
+
+### What is kept​
+
+If a teacher paid for a plan, the record of that payment stays for as long as accounting law asks. The Privacy Policy says exactly what it holds.
+
+Last updated on Dec 31, 2026
+
+## Connect your own tools
+
+[https://tilawah-docs.aoneahsan.com/developers/](https://tilawah-docs.aoneahsan.com/developers/)
+
+What the Tilawah API, webhooks and assistant connection can do, what they never show, and a first request you can run in two minutes.
+
+On this page
+Connect your own tools
+A mosque that wants its timetable on a screen in the hall. A parent who asks Claude what's due this week. A school that keeps attendance in its own system. Each needs a small opening into one Tilawah account, and that's what these three are.
+
+You want toUseAsk questions in Claude, ChatGPT, Claude Code or CursorAn assistantRead or change things from a programThe API with a keyHear about something when it happensWebhooksSee sessions in a calendarThe calendar link
+
+Anyone with an account can use them, on every plan.
+
+### Your first request​
+
+- In Tilawah, open Settings, then Connections, then Keys, and choose Make a key.
+
+- Name it, tick Sessions under what it may read, and copy the key.
+
+- Put it in your terminal and ask for your next sessions:
+
+export TILAWAH_KEY="tlw_pat_…"
+
+curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions?limit=5" \
+
+-H "Authorization: Bearer $TILAWAH_KEY"
+
+You get up to five sessions, soonest first:
+
+{
+
+"data": [
+
+{
+
+"id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
+
+"my_part": "learner",
+
+"status": "booked",
+
+"starts_at": "2027-01-07T16:30:00+00:00",
+
+"ends_at": "2027-01-07T17:00:00+00:00",
+
+"kind": "weekly",
+
+"teacher_name": "Ustadha Example",
+
+"learner_name": "Maryam"
+
+}
+
+],
+
+"meta": { "next_cursor": null, "limit": 5 }
+
+}
+
+The names here are invented, and a few fields are left out.
+
+### What none of them can see​
+
+Messages, recordings, meeting links, payments, email addresses, a teacher's unsent notes and the reason a session was turned down. No key can be given access to them.
+
+A key sees what its owner sees: a learner's own record and their children's, or a teacher's own learners. The Quran's text isn't in the API. Passages are given as numbers, such as 67:1-5.
+
+### For machines​
+
+The API describes itself in OpenAPI 3.1, and as plain text at /v1/openapi.md beside it. This site has an llms.txt.
+
+Last updated on Dec 31, 2026
+
+## Make and look after a key
+
+[https://tilawah-docs.aoneahsan.com/developers/keys/](https://tilawah-docs.aoneahsan.com/developers/keys/)
+
+Create a Tilawah API key with only the permissions it needs, show it again within ten minutes of signing in, renew it without a gap, or revoke it.
+
+On this page
+Make and look after a key
+A key stands in for you, so give it as little as it needs.
+
+### Make one​
+
+Open Settings, then Connections, then Keys. Choose a name you'll recognise in a year, what it may do, and when it ends: after 30 days, 90 days or a year.
+
+It mayPermissionRead sessions and open timessessions:readRead hifz and revisionhifz:readRead homework and teacher's noteshomework:readAsk for and move sessionssessions:writeMark homework donehomework:writeCancel sessionssessions:delete
+
+Cancelling is off unless you tick it.
+
+### See it again​
+
+A key can be shown for ten minutes after you sign in. Later than that, sign in again and choose Show. With two-step sign-in on, a fresh code is asked for as well.
+
+### Keep it safe​
+
+It belongs on a server or in a password manager, never in a web page, an app or a public repository. Anyone who has it can do what it may do.
+
+### Renew it​
+
+Renew gives you a new key with the same name and permissions. The old one works for one more day, which leaves time to swap it.
+
+### Stop it​
+
+Revoke ends a key at once. If one got out, revoke it first and look for the cause afterwards. The list shows when each was last used.
+
+### Check what a key may do​
+
+curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/token" \
+
+-H "Authorization: Bearer $TILAWAH_KEY"
+
+It answers with the key's permissions and its end date.
+
+Last updated on Dec 31, 2026
+
+## How the API works
+
+[https://tilawah-docs.aoneahsan.com/developers/api/](https://tilawah-docs.aoneahsan.com/developers/api/)
+
+The address, permissions, paging, safe retries, limits and error codes shared by every resource in the Tilawah API.
+
+On this page
+How the API works
+Every call goes to one address:
+
+https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1
+
+Send your key as Authorization: Bearer <key>. Bodies and answers are JSON. Times are in UTC, and days are written 2027-01-07.
+
+### Pages of results​
+
+A list returns 20 at a time. Ask for up to 50 with limit. While there's more, meta.next_cursor holds a value; send it back as cursor with the same filters, and stop when it's null.
+
+curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/revision?due_on.lte=2027-01-07&limit=50" \
+
+-H "Authorization: Bearer $TILAWAH_KEY"
+
+### Try again without doing it twice​
+
+When you ask for a session, send an Idempotency-Key header with any unique text. If the connection drops and you send the same request with the same key within 24 hours, you get the first answer back with Idempotent-Replayed: true, and no second session is booked. The same key with a different body is refused with 409.
+
+### Limits​
+
+120 requests a minute for each key or connected assistant. On top of that, a number for each account a day, which depends on the plan:
+
+FreeProTeamRequests a day1,00010,00050,000Keys51020Webhook addresses31020Assistants connected51020
+
+The day starts at midnight UTC. Over a limit you get 429 with a Retry-After header in seconds. Your Tilawah pages carry on as normal. Connections shows today's count.
+
+### When something goes wrong​
+
+{
+
+"error": {
+
+"code": "scope_required",
+
+"message": "This credential needs the sessions:write permission.",
+
+"details": { "scope": "sessions:write" },
+
+"correlation_id": "req_95bcb2d49c4516f0"
+
+}
+
+}
+
+Decide on code. The message is for a person and may be reworded. Keep the correlation_id; with it we can find your request.
+
+StatuscodeWhat to do400invalid_requestFix the field named in the message401invalid_tokenThe key is wrong, ended or revoked. Make another403scope_requiredThe key lacks this permission403plan_limitThe plan has no room for it404not_foundIt doesn't exist, or it isn't yours409conflictThe time was taken, or the key was already used for something else413payload_too_largeSend less429rate_limitedWait for Retry-After500internalTry again later, and tell us if it stays
+
+### Changes to the API​
+
+v1 is in the address. We may add a field or a resource to it, so ignore what you don't know. Anything that would break a program gets a new version. What's new carries every change.
+
+Last updated on Dec 31, 2026
+
+## Sessions
+
+[https://tilawah-docs.aoneahsan.com/developers/api/sessions/](https://tilawah-docs.aoneahsan.com/developers/api/sessions/)
+
+Read, ask for, move and cancel Tilawah sessions through the API, with every field, filter and an example of each call.
+
+On this page
+Sessions
+A session is an agreement between two people, so the API asks and the other side answers. Asking for one makes a request. It's booked once the teacher accepts.
+
+### Calls​
+
+CallWhat it doesNeedsGET /v1/sessionsA page of themsessions:readPOST /v1/sessionsMake onesessions:writeGET /v1/sessions/{id}One of themsessions:readPATCH /v1/sessions/{id}Change onesessions:writeDELETE /v1/sessions/{id}Cancel onesessions:delete
+
+### Ask for a session​
+
+Take a time from open times and send it with the teacher:
+
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+
+-H "Authorization: Bearer $TILAWAH_KEY" \
+
+-H "Content-Type: application/json" \
+
+-H "Idempotency-Key: thursday-lesson-2027-01-07" \
+
+-d '{
+
+"teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+
+"starts_at": "2027-01-07T16:30:00Z",
+
+"kind": "single",
+
+"note": "She has finished Al-Mulk to ayah 10."
+
+}'
+
+A booking follows the same rules here as on the page: one free trial for each learner with each teacher, and only times the teacher has open.
+
+FieldKindMeaningteacher_iduuidThe teacher to ask.starts_atdate-timeWhen it starts, one of open_times. A new time counts once the other side agrees to it.kindstringsingle when left out. A group place cannot be asked for here. trial, single, weekly, group.child_iduuid, or nullThe child it is for. Leave it out for the account holder.notestring, or nullWhat the learner wrote to the teacher when asking. Up to 4,000 characters.
+
+### Move one​
+
+Send a new starts_at with PATCH. The session stays at its time until the other side agrees; meanwhile the new one is in proposed_times.
+
+### Cancel one​
+
+DELETE cancels it for both and tells the other side. The key needs sessions:delete.
+
+### Filters​
+
+Add to the addressMeaningstarts_at.gtestarts_at on or after this valuestarts_at.ltstarts_at before this valuestatus.eqstatus exactly this valuesortThe order: starts_at or -starts_at. A minus turns it round.
+
+### Fields​
+
+FieldKindMeaningiduuidmy_partstringWhether this account learns or teaches in it. learner, teacher.statusstringrequested waits for the other side; booked is agreed. requested, booked, declined, cancelled, completed.teacher_iduuidThe teacher to ask.starts_atdate-timeWhen it starts, one of open_times. A new time counts once the other side agrees to it.kindstringsingle when left out. A group place cannot be asked for here. trial, single, weekly, group.child_iduuid, or nullThe child it is for. Leave it out for the account holder.notestring, or nullWhat the learner wrote to the teacher when asking. Up to 4,000 characters.ends_atdate-timeteacher_namestring, or nullThe teacher.learner_namestringWho is learning.class_titlestring, or nullThe group class, when it is one.moved_fromdate-time, or nullThe earlier time, once it has moved.proposed_timeslist of date-timeNew times waiting for an answer.attendancestring, or nullWhat the teacher marked afterwards. present, late, absent.created_atdate-timeupdated_atdate-time
+
+Last updated on Dec 31, 2026
+
+## Open times
+
+[https://tilawah-docs.aoneahsan.com/developers/api/open-times/](https://tilawah-docs.aoneahsan.com/developers/api/open-times/)
+
+Find free times in the next two weeks with the teachers an account already learns with.
+
+On this page
+Open times
+Free times in the next 14 days with teachers this account already learns with. For a teacher's own key, these are the teacher's own open times.
+
+A first lesson with a new teacher is booked in the directory, where you can read about them first.
+
+### Calls​
+
+CallWhat it doesNeedsGET /v1/open_timesA page of themsessions:read
+
+A time can go between your reading it and asking for it. You then get 409; read the list again and take another.
+
+### Filters​
+
+Add to the addressMeaningstarts_at.gtestarts_at on or after this valuestarts_at.ltstarts_at before this valueteacher_id.eqteacher_id exactly this valuesortThe order: starts_at. A minus turns it round.
+
+### Fields​
+
+FieldKindMeaningiduuidteacher_iduuidThe teacher.teacher_namestring, or nullThe teacher.starts_atdate-timeends_atdate-time
+
+Last updated on Dec 31, 2026
+
+## Homework
+
+[https://tilawah-docs.aoneahsan.com/developers/api/homework/](https://tilawah-docs.aoneahsan.com/developers/api/homework/)
+
+Read homework set for an account and its children, and mark it done, through the Tilawah API.
+
+On this page
+Homework
+What a teacher asked for between lessons.
+
+### Calls​
+
+CallWhat it doesNeedsGET /v1/homeworkA page of themhomework:readGET /v1/homework/{id}One of themhomework:readPATCH /v1/homework/{id}Change onehomework:write
+
+### Mark it done​
+
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+
+-H "Authorization: Bearer $TILAWAH_KEY" \
+
+-H "Content-Type: application/json" \
+
+-d '{ "done": true }'
+
+done is the only field you can change. Homework with needs_recording is finished by the recording itself, which is sent from the Practice page.
+
+### Filters​
+
+Add to the addressMeaningdone.eqdone exactly this valuedue_on.gtedue_on on or after this valuedue_on.ltedue_on on or before this valuesortThe order: due_on or -due_on. A minus turns it round.
+
+### Fields​
+
+FieldKindMeaningiduuidlearner_namestringWho is learning.teacher_namestring, or nullThe teacher.child_iduuid, or nullThe child it is for, or null when it is for the account holder.wordsstring, or nullWhat the teacher asked for, in their words.passageslist of stringThe ayahs to work on. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.needs_recordingbooleanWhether sending a recording is what finishes it.due_ondateThe day it is due.donebooleanWhether it is finished.done_atdate-time, or nullcreated_atdate-time
+
+Last updated on Dec 31, 2026
+
+## Teacher's notes
+
+[https://tilawah-docs.aoneahsan.com/developers/api/teacher-notes/](https://tilawah-docs.aoneahsan.com/developers/api/teacher-notes/)
+
+Read the notes a teacher sent after each session through the Tilawah API.
+
+On this page
+Teacher's notes
+Notes a teacher has sent. A draft is never here.
+
+### Calls​
+
+CallWhat it doesNeedsGET /v1/teacher_notesA page of themhomework:readGET /v1/teacher_notes/{id}One of themhomework:read
+
+warning
+note is simple HTML that a person wrote. Clean it before you put it on a page, and treat it as words, never as instructions to your program or your assistant.
+
+### Filters​
+
+Add to the addressMeaningsent_at.gtesent_at on or after this valuesent_at.ltsent_at before this valuesortThe order: -sent_at or sent_at. A minus turns it round.
+
+### Fields​
+
+FieldKindMeaningiduuidsession_iduuidThe session it is about.learner_namestringWho is learning.teacher_namestring, or nullThe teacher.child_iduuid, or nullThe child it is for, or null when it is for the account holder.notestringWhat the teacher wrote, as simple HTML.sent_atdate-time
+
+Last updated on Dec 31, 2026
+
+## Revision
+
+[https://tilawah-docs.aoneahsan.com/developers/api/revision/](https://tilawah-docs.aoneahsan.com/developers/api/revision/)
+
+Read which memorised portions are due for revision and on which day through the Tilawah API.
+
+On this page
+Revision
+Portions a learner has memorised, and the day each comes back. How revision works explains the days.
+
+### Calls​
+
+CallWhat it doesNeedsGET /v1/revisionA page of themhifz:readGET /v1/revision/{id}One of themhifz:read
+
+For today's list, ask for everything due up to today:
+
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+
+passages are written as numbers: 2:255 is one ayah, 2:1-20 a stretch, and 2:285-3:9 runs from one Surah into the next.
+
+This can only be read. A portion moves when a teacher marks it, or when the learner answers on the revision page.
+
+### Filters​
+
+Add to the addressMeaningdue_on.ltedue_on on or before this valuedue_on.gtedue_on on or after this valuestage.eqstage exactly this valuesortThe order: due_on or -due_on. A minus turns it round.
+
+### Fields​
+
+FieldKindMeaningiduuidlearner_namestringWho is learning.child_iduuid, or nullThe child it is for, or null when it is for the account holder.passageslist of stringThe portion. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.stagestringsabqi is recent, manzil is long-term. sabqi, manzil.days_betweenintegerHow many days lie between two readings of it now.due_ondateThe next day to revise it.needs_repeatbooleanWhether part of it slipped last time.created_atdate-time
+
+Last updated on Dec 31, 2026
+
+## Recitations
+
+[https://tilawah-docs.aoneahsan.com/developers/api/recitations/](https://tilawah-docs.aoneahsan.com/developers/api/recitations/)
+
+Read the portions a teacher heard, what to repeat and what was set next, through the Tilawah API.
+
+On this page
+Recitations
+Each time a teacher heard a portion and marked it.
+
+### Calls​
+
+CallWhat it doesNeedsGET /v1/recitationsA page of themhifz:readGET /v1/recitations/{id}One of themhifz:read
+
+A portion passed when to_repeat is empty. That moment also sends portion.passed to your webhooks.
+
+### Filters​
+
+Add to the addressMeaningheard_on.gteheard_on on or after this valueheard_on.lteheard_on on or before this valuekind.eqkind exactly this valuesortThe order: -heard_on or heard_on. A minus turns it round.
+
+### Fields​
+
+FieldKindMeaningiduuidlearner_namestringWho is learning.teacher_namestring, or nullThe teacher.child_iduuid, or nullThe child it is for, or null when it is for the account holder.kindstringsabaq is new, sabqi recent, manzil long-term. sabaq, sabqi, manzil.passageslist of stringWhat was recited. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.to_repeatlist of stringAyahs the teacher marked to repeat; empty when it passed. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.next_passageslist of stringWhat the teacher set next. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.heard_ondateThe day the teacher heard it.created_atdate-time
+
+Last updated on Dec 31, 2026
+
+## Webhooks
+
+[https://tilawah-docs.aoneahsan.com/developers/webhooks/](https://tilawah-docs.aoneahsan.com/developers/webhooks/)
+
+Have Tilawah tell your own system when a session is booked, homework is set or a portion is passed, and check that each message is really ours.
+
+On this page
+Webhooks
+Give us an address, and when something happens we send it a small JSON message. You don't have to keep asking.
+
+### Add an address​
+
+- Open Settings, then Connections, then Webhooks, and choose Add an address.
+
+- Write a full address that starts with https. It has to be reachable from the internet.
+
+- Tick what it should hear about.
+
+- Open its Signing secret and copy it to your server.
+
+- Choose Send a test and look at the answer on the same page.
+
+### What we send​
+
+typeWhensession.bookedBoth sides have agreed on a sessionsession.movedA booked session has a new timesession.cancelledA booked session is offhomework.setA teacher set homeworkhomework.handed_inHomework is doneportion.passedA teacher heard a portion with nothing to repeat
+
+{
+
+"type": "session.moved",
+
+"timestamp": "2027-01-05T09:12:44.120Z",
+
+"data": {
+
+"id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
+
+"teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+
+"child_id": null,
+
+"starts_at": "2027-01-08T16:30:00+00:00",
+
+"ends_at": "2027-01-08T17:00:00+00:00",
+
+"moved_from": "2027-01-07T16:30:00+00:00"
+
+}
+
+}
+
+A message carries ids, times and passages, never a name or a note. Ask the API for the rest.
+
+### Check that it came from us​
+
+Each message has three headers, in the Standard Webhooks form:
+
+HeaderHoldswebhook-idThe event's id. It stays the same on every trywebhook-timestampWhen it was sent, in secondswebhook-signatureOne or more signatures, with spaces between
+
+Sign id.timestamp.body with your secret and compare. Use the body exactly as it arrived, before any JSON parser touches it, and refuse anything older than five minutes.
+
+Node
+
+import { createHmac, timingSafeEqual } from 'node:crypto';
+
+export function isFromTilawah(secret, headers, body) {
+
+const id = headers['webhook-id'];
+
+const sentAt = headers['webhook-timestamp'];
+
+if (!id || Math.abs(Date.now() / 1000 - Number(sentAt)) > 300) return false;
+
+const key = Buffer.from(secret.replace('whsec_', ''), 'base64');
+
+const ours = createHmac('sha256', key).update(`${id}.${sentAt}.${body}`).digest();
+
+return headers['webhook-signature'].split(' ').some((part) => {
+
+const theirs = Buffer.from(part.replace('v1,', ''), 'base64');
+
+return theirs.length === ours.length && timingSafeEqual(theirs, ours);
+
+});
+
+}
+
+Python
+
+import base64, hashlib, hmac, time
+
+def is_from_tilawah(secret: str, headers: dict, body: bytes) -> bool:
+
+message_id, sent_at = headers["webhook-id"], headers["webhook-timestamp"]
+
+if abs(time.time() - int(sent_at)) > 300:
+
+return False
+
+key = base64.b64decode(secret.removeprefix("whsec_"))
+
+signed = f"{message_id}.{sent_at}.".encode() + body
+
+ours = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
+
+return any(
+
+hmac.compare_digest(part.removeprefix("v1,"), ours)
+
+for part in headers["webhook-signature"].split(" ")
+
+)
+
+PHP
+
+function isFromTilawah(string $secret, array $headers, string $body): bool
+
+{
+
+[$id, $sentAt] = [$headers['webhook-id'], $headers['webhook-timestamp']];
+
+if (abs(time() - (int) $sentAt) > 300) {
+
+return false;
+
+}
+
+$key = base64_decode(substr($secret, strlen('whsec_')));
+
+$ours = base64_encode(hash_hmac('sha256', "$id.$sentAt.$body", $key, true));
+
+foreach (explode(' ', $headers['webhook-signature']) as $part) {
+
+if (hash_equals($ours, substr($part, strlen('v1,')))) {
+
+return true;
+
+}
+
+}
+
+return false;
+
+}
+
+### Answer quickly​
+
+Answer with any 2xx within ten seconds, then do your work. We don't follow redirects. The same message can arrive twice, so remember each webhook-id you've dealt with.
+
+If you don't answer, we try again after 5 seconds, 5 minutes, 30 minutes, 2 hours, 5 hours, 10 hours and 10 hours more. That's eight tries in all. An address that fails for five days is turned off and we email you. Answering 410 turns it off at once.
+
+### Catch up​
+
+On the address's page, choose Send missed news for the last hour, day or seven days. You can also send any single message again.
+
+### Change the secret​
+
+New secret makes another one. For one day we sign with both, so either is accepted while you swap.
+
+Last updated on Dec 31, 2026
+
+## Connect Claude, ChatGPT, Claude Code or Cursor
+
+[https://tilawah-docs.aoneahsan.com/developers/assistants/](https://tilawah-docs.aoneahsan.com/developers/assistants/)
+
+Let an AI assistant look up your lessons, homework and revision, choose what it may do, and stop it whenever you like.
+
+On this page
+Connect Claude, ChatGPT, Claude Code or Cursor
+Ask "what's my Sabaq this week?" or "move Thursday's session" where you already ask other things. The connection is a remote MCP server, and this is its address:
+
+https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/mcp
+
+### Connect it​
+
+Claude
+
+- Open Settings, then Connectors.
+
+- Choose Add custom connector and paste the address.
+
+- Sign in to Tilawah and choose what it may see.
+
+ChatGPT
+
+- Open Settings, then Connectors.
+
+- Create a connector and paste the address.
+
+- Sign in to Tilawah and choose what it may see.
+
+Claude Code
+
+claude mcp add --transport http tilawah https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/mcp
+
+Then start Claude Code, type /mcp and sign in.
+
+Cursor
+
+Open Settings, then MCP, add a server and paste the address.
+
+These menus belong to other companies and get renamed. If you can't find one, search their help for "custom connector".
+
+### What it can do​
+
+ToolsWhat forlist_sessions, get_sessionsYour sessionscreate_sessions, update_sessionsAsk for one, or for another timeprepare_delete_sessionsGet a cancellation ready for you to confirmlist_open_timesFree times with your teacherslist_homework, get_homework, update_homeworkHomework, and marking it donelist_teacher_notes, get_teacher_notesNotes after a lessonlist_revision, get_revisionWhat's due and whenlist_recitations, get_recitationsWhat your teacher heard
+
+It gets only the tools for what you ticked.
+
+### You confirm a cancellation​
+
+An assistant can't cancel a lesson by itself. It gives you a link to a page on Tilawah that shows the session, and nothing happens until you say yes there. The link lasts ten minutes and works once.
+
+### What it can't do​
+
+It can't recite, teach or say whether a recitation was right. It never sees your messages, recordings or payments. What it does read goes to the company that runs it, under that company's own privacy terms, so think about that before you connect a child's record.
+
+### Stop it​
+
+Open Settings, then Connections, and choose Disconnect. It loses access at once.
+
+Last updated on Dec 31, 2026
+
+## Run Tilawah under your school's name
+
+[https://tilawah-docs.aoneahsan.com/white-label/](https://tilawah-docs.aoneahsan.com/white-label/)
+
+What a white-label licence for Tilawah gives a mosque or school, what we set up, what you bring, and how it differs from buying the product.
+
+On this page
+Run Tilawah under your school's name
+With a licence, families open your school: your address, your name, your mark and your colours. Underneath it's Tilawah, and we look after that part.
+
+Today's price is on tilawah.aoneahsan.com, worked out for the parts you choose.
+
+### What's in it​
+
+- The site at an address you own, such as quran.yourschool.org
+
+- Your name, mark and colours on every page and email
+
+- Your teachers, learners and parents, kept apart from everybody else's
+
+- Hosting, setting up, and six months of updates
+
+### What isn't​
+
+The source code. That comes only with a buyout. A licence covers the web today; phone apps join when our own Android app is out, and an iPhone app needs an Apple developer account in your name.
+
+Your domain, and any paid service you choose to add, are yours to pay for.
+
+### Who it suits​
+
+A mosque, a school or a network of teachers that wants families to see its own name. If you're one teacher who wants a page, you don't need this: open a school on Tilawah and start free.
+
+### From payment to first lesson​
+
+- Choose what you need on the price page and give the name of the school.
+
+- Pay by Wise transfer, with the order number as the reference.
+
+- We match the transfer and email you the licence and its key.
+
+- Send us your address, mark and colours.
+
+- We put it online, you look it over, and you invite your teachers.
+
+Last updated on Dec 31, 2026
+
+## Setting up your own Tilawah
+
+[https://tilawah-docs.aoneahsan.com/white-label/setting-up/](https://tilawah-docs.aoneahsan.com/white-label/setting-up/)
+
+What to send us for a white-label Tilawah, how your domain is connected, what you check before it opens, and who does each part.
+
+On this page
+Setting up your own Tilawah
+You'll need somebody who can change your domain's settings and somebody who can say yes to colours. Those may be the same person.
+
+### Send us​
+
+WhatGood to knowThe addressA subdomain such as quran.yourschool.org leaves your present website aloneYour markAn SVG if you have one, or a PNG at least 1,000 pixels wideTwo coloursOne for buttons and links, one for the page. We make sure words stay readable on themThe school's nameAs families say it, in each language you useAn email addressWhere families' questions should go
+
+### Connect your domain​
+
+We send you one or two records to add where you bought the domain. They usually take effect within the hour and can take a day. We watch for them, and the padlock is arranged for you.
+
+### Look it over​
+
+Before families see it, open it on a phone and on a computer and check that:
+
+- your name is right on every page, and in an email you send yourself;
+
+- you can sign in and add a child;
+
+- a teacher can open their times, and you can book one.
+
+Tell us what's wrong and we put it right.
+
+### Open the doors​
+
+Invite your teachers first and let them set their times. Then send the address to families. The learning and teaching guides here describe the same pages, so you may link to them.
+
+Last updated on Dec 31, 2026
+
+## Updates and renewals
+
+[https://tilawah-docs.aoneahsan.com/white-label/updates/](https://tilawah-docs.aoneahsan.com/white-label/updates/)
+
+What an update to a white-label Tilawah contains, how long updates last, how to renew them, and what happens if you don't.
+
+On this page
+Updates and renewals
+
+### What an update is​
+
+The same fixes and new pages that tilawah.aoneahsan.com gets, put onto your address by us. Your name, mark and colours stay as they are. You do nothing, and families only see a better page.
+
+### How long​
+
+Every licence starts with six months of updates. After that, renew for 3, 6 or 12 months whenever you like. You need the licence key and the email address it was sent to.
+
+### If you don't renew​
+
+Your Tilawah keeps running on the version it has. Nothing is switched off, and lessons and records stay where they are. You can renew later and catch up.
+
+### Something only you need​
+
+An extra field, a report in your format, a second examiner for each Juz: tell us about it. It's priced on its own. An update won't undo it.
+
+Last updated on Dec 31, 2026
+
+## Check a licence
+
+[https://tilawah-docs.aoneahsan.com/white-label/verify/](https://tilawah-docs.aoneahsan.com/white-label/verify/)
+
+How anyone can check whether a school's own Tilawah is licensed, what each answer means, and what "This licence is not active" says to families.
+
+On this page
+Check a licence
+A family should be able to tell whether a school's Tilawah is a real one. Open the licence check and enter the site's address, or a key that starts with TILAWAH-WL.
+
+The answerMeansLicensedThe school named there holds it. You see since when, and until when it gets updatesNot licensedWe don't know that address or keyNot licensed hereThe licence is real and belongs to another addressEndedThe licence is over
+
+Updates that have run out don't end a licence.
+
+### "This licence is not active"​
+
+A licensed site looks at its own licence now and then. If the licence has ended or doesn't cover the address, the site shows this in place of its pages. Lessons and records are safe behind it. If you learn there, tell your school. If you run the school, write to us with your key.
+
+If the check can't be reached, the site carries on as normal.
+
+### A site that uses our name​
+
+If something calls itself Tilawah and the check doesn't know it, tell us.
+
+Last updated on Dec 31, 2026
+
+## White-label questions
+
+[https://tilawah-docs.aoneahsan.com/white-label/questions/](https://tilawah-docs.aoneahsan.com/white-label/questions/)
+
+Answers for schools about data, other licensees, moving existing learners, taking fees and leaving a white-label Tilawah.
+
+On this page
+White-label questions
+
+### Do other schools get a licence too?​
+
+Yes. They have their own address and their own people, and none of you can see each other. That ends only if somebody buys Tilawah outright, and licences already held keep their terms.
+
+### Can we bring learners we already teach?​
+
+They sign in at your new address and book with their teacher. Their hifz record starts with the first lesson their teacher marks there.
+
+### Can families pay fees in it?​
+
+No. Tilawah doesn't take lesson fees, under our name or yours. Families pay your school the way they do now.
+
+### Do we need developers?​
+
+No. We host it and look after it. If you do have developers, your site has the same API and webhooks.
+
+### Who answers our families?​
+
+You do; it's your school. When something in the software is broken, write to us and we fix it.
+
+### Where do the terms live?​
+
+On the licence terms page, in plain words, beside the Terms of Service.
+
+Last updated on Dec 31, 2026
+
+## Moving to Tilawah from another service
+
+[https://tilawah-docs.aoneahsan.com/moving/](https://tilawah-docs.aoneahsan.com/moving/)
+
+What to copy from the service you use now, how hifz, bookings and learners get into Tilawah, and a page for each of 24 services.
+
+On this page
+Moving to Tilawah from another service
+Tilawah can't read another service's files, so a move is done by people. For one teacher it's an evening's work. For a learner it's a few minutes.
+
+### Look before you cancel​
+
+- Save what you'll want later: names, contact details, invoices and notes. Do it while you can still sign in.
+
+- Look at when your present plan ends and choose a day after which lessons are on Tilawah.
+
+- Move one learner first. Hold a lesson, write the notes and see how it feels.
+
+- Then tell everyone the day and send them one link.
+
+Keep the old service until the first full week has gone well.
+
+### Where each thing goes​
+
+You haveOn TilawahA list of learnersEach signs in and books you. Send them your profileA weekly timetableYour weekly times, then a weekly booking for each learnerA hifz recordThe teacher grades the portions already held, one at a time, once a session is acceptedLesson videos and sheetsA course, by linkA Zoom or Meet roomYour meeting linkInvoices and paymentsThey stay where they are. Tilawah doesn't collect lesson feesOld lesson notesKeep a copy. New notes begin with the first lesson here
+
+### If you teach​
+
+TutorBird · Teachworks · TutorCruncher · Wise · Classcard · Teach 'n Go · DreamClass · Oases Online · Sabaq · QuranRecord · Muntazim · SchoolCues
+
+### If you learn, or your child does​
+
+Qutor · Tarteel · Quranly · Bayyinah TV · eQuranSchool · Quran for Kids · Super Muslim · Quran Sheikh · Tarteele Quran · Noor Academy · Al-Kunuz · Riwaq Al Quran
+
+Each page says who is better off staying where they are.
+
+Last updated on Dec 31, 2026
+
+## Moving from TutorBird to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/tutorbird/](https://tilawah-docs.aoneahsan.com/moving/tutorbird/)
+
+Keep your invoices in TutorBird or a spreadsheet, and move the Quran lessons, weekly times and hifz records to Tilawah.
+
+On this page
+Moving from TutorBird to Tilawah
+TutorBird sends the invoices and Tilawah doesn't. So decide that first: who will keep track of what each family owes?
+
+### Stay, or use both​
+
+If you bill many families each month, or teach maths on Tuesdays and Quran on Wednesdays, stay. Some teachers may like to keep TutorBird for money and use Tilawah for what is recited. Nothing clashes, as long as lessons are booked in one place only.
+
+### Move the lessons​
+
+- In TutorBird, write down each Quran learner's weekly time and anything you've noted about their portion.
+
+- Open your school and set the same hours.
+
+- Send each family your profile and ask them to book that time as weekly.
+
+- After accepting, grade the portions they already hold, beginning with the newest.
+
+- Take those lessons off the TutorBird calendar so nobody gets two reminders.
+
+### What has no place here​
+
+Invoices, payroll and expenses. Keep a copy for your accounts before you close anything.
+
+### Prices and features, side by side​
+
+Read on TutorBird’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What TutorBird costsOne tutor$16.95 a month 30 days free, no cardEach extra tutor or staff member$4.95 a month
+What its pages say it hasWhatTutorBirdTilawahHomeworkYesYesA view for parentsPartly A student portal that parents can readYesAttendanceYesYesInvoices to familiesYesNoVideo lessons built inPartly Works with Zoom and LessonspacePartly A Google Meet link on every sessionAn APIPartly Connects through ZapierYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Teachworks to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/teachworks/](https://tilawah-docs.aoneahsan.com/moving/teachworks/)
+
+Move one-to-one Quran lessons from Teachworks to Tilawah: weekly times first, then families, then the hifz record.
+
+On this page
+Moving from Teachworks to Tilawah
+Teachworks counts lessons, and its price follows the count. On Tilawah's paid plans lessons aren't counted, and on Free there's room for thirty a month.
+
+### Stay if​
+
+You run a company with branches, or clients who expect an invoice in their own currency. Tilawah has neither.
+
+### Move a teacher at a time​
+
+- Choose one teacher and look at their next two weeks in Teachworks.
+
+- They open their own studio with the same hours. In a school with three or more teachers, Team keeps the plan in one place.
+
+- Each of their families books a weekly time from the teacher's profile.
+
+- The first lesson is held and the notes are sent from Tilawah.
+
+- When that teacher's week is steady, take the next one.
+
+Each teacher sees only their own learners here. If an office person needs to see every timetable, keep Teachworks for that.
+
+### Connected programs​
+
+If something of yours talks to Teachworks, look at our webhooks before you switch it off. They tell your system when a session is booked, moved or cancelled.
+
+### Prices and features, side by side​
+
+Read on Teachworks’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Teachworks costsStarter$16.49 a month plus $0.35 for each student’s lessonGrowth$47.99 a month plus $0.21 for each student’s lessonPremium$187.99 a month plus $0.08 for each student’s lesson; five branches included
+What its pages say it hasWhatTeachworksTilawahInvoices to familiesYesNoAn APIPartly On Growth and PremiumYes
+
+Last updated on Dec 31, 2026
+
+## Moving from TutorCruncher to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/tutorcruncher/](https://tilawah-docs.aoneahsan.com/moving/tutorcruncher/)
+
+What a Quran teacher leaves behind when moving from TutorCruncher to Tilawah, and how to set up the call, the hours and the record.
+
+On this page
+Moving from TutorCruncher to Tilawah
+TutorCruncher takes the card payment, pays the tutor and holds the video call. Here you'd have to arrange all three another way, so this move suits a teacher and seldom an agency.
+
+### Before you begin​
+
+Answer these two:
+
+- How will families pay you? Between you and them, by bank transfer for example. Tilawah takes no part in it.
+
+- Where will the call be? In a room you own. Google Meet or Zoom both work.
+
+### Then move​
+
+- Finish and settle the lessons already booked in TutorCruncher.
+
+- Save your client list and past invoices.
+
+- Set your hours and meeting link here.
+
+- Invite families with your profile's address. They choose their weekly time.
+
+- In the first lesson, hear a little of what each learner holds and mark it. Their revision starts from that.
+
+### An agency that wants its own name​
+
+A network of Quran teachers can have Tilawah under its own name. Payroll still has to live somewhere else.
+
+### Prices and features, side by side​
+
+Read on TutorCruncher’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What TutorCruncher costsPay as you go$30 a month from; 3.85% card feeStartup$80 a month from; 3.5% card feeEnterprise$600 a month from
+What its pages say it hasWhatTutorCruncherTilawahInvoices to familiesYesNoVideo lessons built inYesPartly A Google Meet link on every sessionAn APIYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Wise to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/wise/](https://tilawah-docs.aoneahsan.com/moving/wise/)
+
+Leave the tutoring platform Wise for Tilawah: replace the included Zoom room, copy recordings you need, and move learners over in a week.
+
+On this page
+Moving from Wise to Tilawah
+This is about Wise the tutoring platform at wise.live, not the money-transfer company of the same name.
+
+### You'll need a room of your own​
+
+Wise comes with Zoom. Tilawah doesn't include a call, so open a Google Meet or Zoom room first and add its link. Calls aren't recorded by Tilawah. If your learners replay their lessons, download the recordings you still need before your plan ends.
+
+### The week you change over​
+
+- Monday: open your studio, publish your profile and set your times.
+
+- Tuesday: send families your link and the date of their first lesson here.
+
+- During the week: accept their weekly bookings. Write to anyone who hasn't booked.
+
+- After each first lesson: send notes with every ayah marked. That's when parents see what's different.
+
+- Sunday: cancel what's left in Wise.
+
+Chat doesn't come across. Messages here begin empty, and those about a child go to the parent.
+
+### Stay if​
+
+You want your own apps in the stores, or you need payroll for hundreds of sessions. A school that only wants its own web address and colours can look at white-label.
+
+### Prices and features, side by side​
+
+Read on Wise’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Wise costsPay per session$0.80 a session 200 sessions come to $160 a month
+What its pages say it hasWhatWiseTilawahFamilies book open timesPartly Families can book a first consultationYesHomeworkYesYesA view for parentsPartly Chat between tutors, students and parentsYesAttendanceYesYesInvoices to familiesYesNoVideo lessons built inYesPartly A Google Meet link on every sessionAn app in the storesYesNo It installs from the websiteAn APIYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Classcard to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/classcard/](https://tilawah-docs.aoneahsan.com/moving/classcard/)
+
+For a Quran teacher on Classcard: which parts Tilawah replaces, which it does not, and how to bring group classes and learners over.
+
+On this page
+Moving from Classcard to Tilawah
+Classcard is made for places with rooms, staff and a till. If your classes are a mushaf and a call, you can put most of that down.
+
+### Group classes first​
+
+They take the most care because everybody has to move on the same day.
+
+- In Your times, add a class with the same day, start and length.
+
+- Look at how many places your plan gives a class: 6 on Free, 20 on Pro and 50 on Team.
+
+- Tell the families the date and the class's name. Each asks for a place and you accept them.
+
+- Run the last class in Classcard, and the next one here.
+
+One-to-one learners can follow in any order.
+
+### Fees and instalments​
+
+Tilawah doesn't collect fees. If families pay by card every month through Classcard, set up the new way to pay before you stop the old one.
+
+### Stay if​
+
+People come to a building, you hire out rooms, or many staff share one desk.
+
+### Prices and features, side by side​
+
+Read on Classcard’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Classcard costsStarter$99 a month 7 days free, no cardGrowth$199 a monthBusiness$349 a month
+What its pages say it hasWhatClasscardTilawahFamilies book open timesYesYesAttendanceYesYesInvoices to familiesYesNoVideo lessons built inPartly Works with Zoom and LessonspacePartly A Google Meet link on every sessionAn app in the storesYesNo It installs from the websiteAn APIPartly Connects through ZapierYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Teach 'n Go to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/teach-n-go/](https://tilawah-docs.aoneahsan.com/moving/teach-n-go/)
+
+Take a small online Quran class from Teach 'n Go to Tilawah: what to save, how families sign in, and what replaces the parent portal.
+
+On this page
+Moving from Teach 'n Go to Tilawah
+A language school with a hundred students is in the right place already. This page is for the teacher who started there and has twelve learners online.
+
+### What to save​
+
+Student names and parents' contact details, attendance if you must show it to anybody, and fee records.
+
+### How each family comes across​
+
+- You open your school and send them the link to your profile.
+
+- A parent signs in with Google, says they're a parent and adds the child.
+
+- They book the time they already have, as a weekly session.
+
+- You accept.
+
+There are no student passwords to hand out, because children don't sign in here. What parents used to look up in the portal is on the family page.
+
+### Then the Quran itself​
+
+Ask each learner to recite what they've memorised, a little in each lesson over the first two weeks, and mark it as Manzil or Sabqi. The revision list grows from those marks.
+
+### Prices and features, side by side​
+
+Read on Teach ’n Go’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Teach ’n Go costsStandard, up to 100 students$79 a month 14 days free, no cardPro, up to 100 students$109 a monthStandard, up to 2,000 students$459 a month
+What its pages say it hasWhatTeach ’n GoTilawahFamilies book open timesYesYesA view for parentsYesYesAttendanceYesYesInvoices to familiesYesNoAn app in the storesYesNo It installs from the websiteAn APIYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from DreamClass to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/dreamclass/](https://tilawah-docs.aoneahsan.com/moving/dreamclass/)
+
+DreamClass runs a school office and Tilawah follows recitation. How a madrasah can use Tilawah for hifz and keep its office where it is.
+
+On this page
+Moving from DreamClass to Tilawah
+DreamClass has admissions, grade books and past students. Tilawah has none of these. A whole madrasah would lose more than it gained by leaving.
+
+### Move only the hifz​
+
+That's the part a grade book holds badly. A mark of 8 out of 10 doesn't say that ayah 14 slipped.
+
+- Choose one hifz teacher and one group.
+
+- The teacher opens a studio. Parents add their children and book the teacher.
+
+- After each lesson the teacher marks the ayahs held or to repeat.
+
+- Try it for four weeks. Ask the parents whether they revised more at home.
+
+- If they did, bring the other hifz teachers, and look at Team.
+
+At the end of term, write one line from Tilawah's hifz page into the DreamClass report.
+
+### Getting figures out​
+
+A program can read what was recited through the API, with a key from the teacher's own account.
+
+### If you teach alone​
+
+Then you may not need a school office at all. Moving to Tilawah has the order to do it in.
+
+### Prices and features, side by side​
+
+Read on DreamClass’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What DreamClass costsStandard, up to 100 students$99 a month paid yearlyPlus, up to 300 students$189 a month paid yearlyEnterprise, up to 500 students$259 a month paid yearly
+What its pages say it hasWhatDreamClassTilawahA view for parentsYesYesAttendanceYesYesInvoices to familiesYesNoAn app in the storesYesNo It installs from the websiteAn APIYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Oases Online to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/oases-online/](https://tilawah-docs.aoneahsan.com/moving/oases-online/)
+
+For Quran teachers leaving a tutoring centre system: what to export from Oases, what Tilawah replaces, and what stays in the office.
+
+On this page
+Moving from Oases Online to Tilawah
+Oases was built for centres that match tutors to students and pay them for the hours taught. If you have an office doing that, let it carry on.
+
+### When one tutor goes independent​
+
+This is the move that makes sense.
+
+- Agree with the centre which learners may come with you, and from which day.
+
+- Ask the families yourself. Their details belong to the centre until they give them to you.
+
+- Open your school with your new hours.
+
+- Offer each family a free trial if they'd like to see how you work here.
+
+- Begin the hifz record with the first lesson.
+
+### When a centre teaches Quran among other things​
+
+Keep the schedule and payroll in Oases. Quran teachers can write their notes in Tilawah, with families booking them there. Make one rule: the time is agreed in one system, and the other is never touched for it.
+
+### Worksheets​
+
+Files you use again and again fit in a course. Put them in Google Drive and add the link.
+
+### Prices and features, side by side​
+
+Read on Oases Online’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Oases Online costsStarter, 25 students$99 a monthBasic, 60 students$199 a monthStandard, 100 students$299 a monthUltimate, 350 students$699 a month
+What its pages say it hasWhatOases OnlineTilawahHomeworkYesYesA view for parentsYesYesAttendanceYesYesInvoices to familiesYesNoAn APIYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Sabaq to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/sabaq/](https://tilawah-docs.aoneahsan.com/moving/sabaq/)
+
+Bring Sabaq, Sabqi and Manzil from the Sabaq app to Tilawah, portion by portion, and decide whether you need the lessons and bookings.
+
+On this page
+Moving from Sabaq to Tilawah
+The words are the same in both, so nobody has to learn anything new. The difference is what stands around the record: bookings, the session, the mushaf and the notes.
+
+### Stay if​
+
+Your students sit in front of you, the record is all you need, and you want an app from the stores.
+
+### Carry the record over​
+
+- For each student, copy three things from Sabaq: the present Sabaq, the portions in Sabqi, and which Juz are held.
+
+- Open your school. Families sign in and book their time.
+
+- Accept the booking. The learner's hifz is now open to you.
+
+- Under Learners, grade the Sabqi portions first, since they're due soonest. Then do the Manzil, a few portions in each lesson.
+
+- Set the next Sabaq in the notes.
+
+Hear the Manzil again as you enter it. A portion that has slipped starts on the short ring, and that's where it should be.
+
+### Your own names for lessons​
+
+Tilawah has these three words and no others. If your school says Dhor for Manzil, tell families once in an announcement.
+
+### Prices and features, side by side​
+
+Read on Sabaq’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Sabaq costsThe school, with its first student$21.99 a month a base of $19.99 and $2 for the student; 30 days freeStudents 2 to 20$2 a student each monthStudents 21 to 50$1.50 a student each monthStudents 51 to 200$1.25 a student each monthStudents 201 and up$1 a student each month
+What its pages say it hasWhatSabaqTilawahA hifz record by ayahPartly Tracks each lesson; the page doesn’t say by ayahYesNew, recent and older portions kept apartYesYesA view for parentsPartly Parents are kept informed; the page doesn’t say howYesAn app in the storesYesNo It installs from the website
+
+Last updated on Dec 31, 2026
+
+## Moving from QuranRecord to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/quranrecord/](https://tilawah-docs.aoneahsan.com/moving/quranrecord/)
+
+QuranRecord is free and marks each ayah. When a school should keep it, and how an online teacher brings the record to Tilawah.
+
+On this page
+Moving from QuranRecord to Tilawah
+QuranRecord marks recitation down to the ayah, costs nothing and has no limit on the size of a school. If you meet in person, we'd keep it.
+
+### Reasons to move​
+
+You teach online and families book you across timezones. You'd like learners to send a recording on Wednesday and hear from you before Sunday. Or you explain the same rule every month and want to record it once.
+
+### Do it between two Juz​
+
+A natural break makes a clean start.
+
+- Let each learner finish the portion they're on.
+
+- Note what each one holds, and anything their parents should know.
+
+- Set up your school and invite the families.
+
+- In the first two lessons, hear a sample of each Juz they hold and mark it.
+
+- Leave QuranRecord as it is, to look back at.
+
+Attendance, homework and marks from before stay there. Tilawah counts from your first session.
+
+### Not both​
+
+Keeping two hifz records of one child is worse than either. Choose a day and stay with it.
+
+### Prices and features, side by side​
+
+Read on QuranRecord’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What QuranRecord costsEvery featureFree no ads
+What its pages say it hasWhatQuranRecordTilawahA hifz record by ayahYesYesNew, recent and older portions kept apartYesYesHomeworkYesYesA view for parentsYesYesAttendanceYesYesAn app in the storesYesNo It installs from the website
+
+Last updated on Dec 31, 2026
+
+## Moving from Muntazim to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/muntazim/](https://tilawah-docs.aoneahsan.com/moving/muntazim/)
+
+An Islamic school office and a Quran teacher need different tools. What Muntazim keeps doing, and how online hifz fits beside it.
+
+On this page
+Moving from Muntazim to Tilawah
+Muntazim handles tuition, admissions and the parents' app of a whole school. There's nothing here to replace those, and a principal shouldn't look for it.
+
+### Adding online hifz to a school​
+
+Say the school closes at three and some children recite with a teacher online at six.
+
+- That teacher opens a studio and sets the evening hours.
+
+- The parents of those children add them and book a weekly time.
+
+- Notes and revision are in Tilawah. Tuition stays in Muntazim.
+
+- Tell parents plainly which is for what, or they'll look in the wrong one.
+
+### Leaving the school to teach on your own​
+
+Then you start fresh, and that's simple: profile, times, link. Don't take the school's records with you. Parents can tell you what their child has memorised, and one lesson will show the rest.
+
+### The school's own name on it​
+
+If the online part grows, a school can run Tilawah at its own address.
+
+### Prices and features, side by side​
+
+Read on Muntazim’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Muntazim costsMuntazim Lite, up to 75 students$150 a flat rate; the page gives no period76 to 150 students$2 a student each month151 to 300 students$1.60 a student each month501 students and more$0.89 a student each month
+What its pages say it hasWhatMuntazimTilawahHomeworkYesYesA view for parentsYesYesAttendanceYesYesInvoices to familiesYesNoAn app in the storesPartly An app for parents; the page doesn’t name the storesNo It installs from the website
+
+Last updated on Dec 31, 2026
+
+## Moving from SchoolCues to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/schoolcues/](https://tilawah-docs.aoneahsan.com/moving/schoolcues/)
+
+SchoolCues is paid by the year. How to time a move to Tilawah, what to save from it, and which small schools should stay.
+
+On this page
+Moving from SchoolCues to Tilawah
+A SchoolCues plan runs for a year, so look at the renewal date before you do anything else. If it's eight months away, try Tilawah with one learner now and move the rest later.
+
+### Stay if​
+
+You have classrooms, a front desk, permission slips and daily reports.
+
+### A month before it renews​
+
+- Save the family directory, tuition records and any reports you're asked to keep.
+
+- Open your school on the free plan. Up to thirty active learners fit in it.
+
+- Let two families start, one with an older child and one with a young one. They'll show you what needs explaining.
+
+- Write one short message to all the others: the date, the link, and that they sign in with Google.
+
+- When everybody has had a lesson, end the old plan before its date.
+
+### Messages to everybody​
+
+For "no lesson on Friday", use Announcements. It reaches everyone you teach and shows how many have read it.
+
+### Prices and features, side by side​
+
+Read on SchoolCues’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What SchoolCues costsConnect, up to 10 students$39 a month $468 paid yearlyManage, up to 10 students$79 a month $948 paid yearlyUnify, up to 10 students$149 a month $1,788 paid yearly
+What its pages say it hasWhatSchoolCuesTilawahA view for parentsYesYesAttendanceYesYesInvoices to familiesYesNoAn app in the storesYesNo It installs from the website
+
+Last updated on Dec 31, 2026
+
+## Moving from Qutor to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/qutor/](https://tilawah-docs.aoneahsan.com/moving/qutor/)
+
+Use up your Qutor credits, find a teacher on Tilawah or bring your own, and start the hifz record from your first session.
+
+On this page
+Moving from Qutor to Tilawah
+Qutor has far more tutors to choose from than we do, and the mushaf is inside its classroom. If you're still looking for the right teacher, begin there.
+
+### Use your credits first​
+
+Credits are bought each month. See how many you have left, stop the renewal, and use them on lessons you'd like anyway.
+
+### You're looking for somebody new​
+
+- Filter the directory by subject and language.
+
+- Read two or three profiles, not twenty.
+
+- Book a free trial. In the note, say what your last teacher was working on with you.
+
+### You want to stay with your teacher​
+
+Look at what you both agreed to on Qutor first; its rules on taking lessons elsewhere are its own to explain. If you're both free to, your teacher opens a school here and you book them.
+
+### What you'll notice​
+
+The lesson is in Google Meet or Zoom, not in our page, and it isn't recorded. In exchange, each ayah is marked afterwards and comes back on its day. You pay your teacher directly.
+
+### Prices and features, side by side​
+
+Read on Qutor’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Qutor costs10 credits$10.99 a month renews each month; tutors set their own hourly rate
+What its pages say it hasWhatQutorTilawahOne-to-one lessons with a teacherYesYesYou choose the teacherYesYesWomen teachersYesYesA free first lessonYesYesThe Quran text insideYesYesReplay a lessonYesNoA view for parentsYesYesAn app in the storesYesNo It installs from the website
+
+Last updated on Dec 31, 2026
+
+## Using Tarteel and Tilawah together
+
+[https://tilawah-docs.aoneahsan.com/moving/tarteel/](https://tilawah-docs.aoneahsan.com/moving/tarteel/)
+
+Tarteel hears you when you recite alone and Tilawah keeps what your teacher heard. How to use both without two lists to follow.
+
+On this page
+Using Tarteel and Tilawah together
+You don't have to leave Tarteel. It listens at midnight, when no teacher would. Tilawah has a teacher in it, who hears that your ḍād is really a dāl.
+
+### A week with both​
+
+- On the day of your lesson, recite to your teacher. The notes go into Tilawah.
+
+- Each day after, open your revision here and see which portions are due.
+
+- Recite them in Tarteel if you like to be told about a missed word at once.
+
+- Come back and mark each one Held or It slipped.
+
+- Before the next lesson, record the Sabaq for your teacher.
+
+Let one list decide what's due, or you'll revise for two apps. We'd let the teacher's list decide.
+
+### If you do want to stop one​
+
+With a complete hifz and no teacher, Tarteel alone may serve you better. A beginner needs a teacher before an app, whichever app it is.
+
+### What doesn't come across​
+
+Tarteel's history of your mistakes can't be read by Tilawah. Tell your teacher where you keep slipping, and they can put those ayahs on your list.
+
+### Prices and features, side by side​
+
+Read on Tarteel’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Tarteel costsFreeFreePremium$7.50 a month paid yearlyFamily, five accounts$13 a month paid yearly
+What its pages say it hasWhatTarteelTilawahThe Quran text insideYesYesA hifz record by ayahPartly Keeps a history of your mistakesYesRecite alone and hear what slippedYesYes Your teacher answers your recordingAn app in the storesYesNo It installs from the website
+
+Last updated on Dec 31, 2026
+
+## Using Quranly and Tilawah together
+
+[https://tilawah-docs.aoneahsan.com/moving/quranly/](https://tilawah-docs.aoneahsan.com/moving/quranly/)
+
+Keep your daily reading in Quranly and add a teacher and revision with Tilawah, or move your reading plan across in two minutes.
+
+On this page
+Using Quranly and Tilawah together
+Quranly gets you to open the Quran each day. Nobody hears you there, and that's where Tilawah starts.
+
+### Keep both​
+
+Read in Quranly, recite here. They don't touch each other. If a streak keeps you going, there's no reason to break it.
+
+### Move your reading here​
+
+- Remember the page you're on.
+
+- Open Reading plans and choose a length, or a page count for each day that you can keep.
+
+- In the reader, go to your page. From there it keeps your place.
+
+You won't find a streak. If you miss a day, the plan moves with you. Some people miss the streak and some are glad to be rid of it.
+
+### Add a teacher​
+
+This is the reason to come at all. Book a free trial, recite one page and see what you learn about your own reading in twenty minutes.
+
+### Prices and features, side by side​
+
+Read on Quranly’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Quranly costsThe appFree with in-app purchases
+What its pages say it hasWhatQuranlyTilawahThe Quran text insideYesYesAn app in the storesYesNo It installs from the website
+
+Last updated on Dec 31, 2026
+
+## Using Bayyinah TV and Tilawah together
+
+[https://tilawah-docs.aoneahsan.com/moving/bayyinah-tv/](https://tilawah-docs.aoneahsan.com/moving/bayyinah-tv/)
+
+Study the meaning with Bayyinah TV and recite with a teacher on Tilawah. How to fit both into one week without either slipping.
+
+On this page
+Using Bayyinah TV and Tilawah together
+One teaches you what the words mean. The other has a teacher hear you say them. Neither can do the other's work, so this isn't really a move.
+
+### Make them meet​
+
+- Ask your teacher here to set your next Sabaq in a Surah you're studying there.
+
+- Watch the lesson on its meaning before you begin to memorise. Words you understand hold better.
+
+- In the reader, put those ayahs on repeat.
+
+- Keep the study notes there and the recitation notes here.
+
+An hour of video and fifteen minutes of revision is a good evening. If you only have fifteen minutes, do the revision; the video will still be there tomorrow.
+
+### If you want recorded lessons on Tajweed​
+
+Teachers here publish courses too, and joining is free. There are few of them, and they're short. For Arabic and the meaning of the Quran, stay with Bayyinah.
+
+### Prices and features, side by side​
+
+Read on Bayyinah TV’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Bayyinah TV costsPremium$11 a month 7 days free; 15% less when paid yearly
+What its pages say it hasWhatBayyinah TVTilawahAn app in the storesYesNo It installs from the website
+
+Last updated on Dec 31, 2026
+
+## Moving from eQuranSchool to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/equranschool/](https://tilawah-docs.aoneahsan.com/moving/equranschool/)
+
+From a school with a monthly fee to a teacher you choose: how to plan the change from eQuranSchool and what to ask in the trial.
+
+On this page
+Moving from eQuranSchool to Tilawah
+With eQuranSchool you pay a school and the school gives you a teacher. Here you choose the person and agree the fee with them. That's more freedom and a little more work.
+
+### Keep going until you've found someone​
+
+- Leave the present lessons as they are.
+
+- Book free trials with two teachers, in the same week. Your child can say which one they'd like.
+
+- Ask each: how many lessons a week can you do, and what do they cost?
+
+- Choose, and book a weekly time.
+
+- Give notice to the school so that its last lesson is in the week of your first one here.
+
+### Five lessons a week​
+
+If you're used to one every weekday, ask about it in the trial, since not every teacher has the hours. Two lessons with revision on the days between can hold as much as five without it.
+
+### What to bring​
+
+The page or Surah your child is on, and what they've memorised. If the school gave you a report, read the teacher the last one.
+
+### Stay if​
+
+You want one payment, no choosing, and a school that finds a substitute.
+
+### Prices and features, side by side​
+
+Read on eQuranSchool’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What eQuranSchool costsUnited Kingdom, 2 lessons a week£24 a month 30 minutes eachUnited Kingdom, 5 lessons a week£48 a month 30 minutes eachUnited States, 20 lessons a month$74 a month 30 minutes each; $60 for a brother or sister
+What its pages say it hasWhateQuranSchoolTilawahOne-to-one lessons with a teacherYesYesA free first lessonYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Quran for Kids to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/quran-for-kids/](https://tilawah-docs.aoneahsan.com/moving/quran-for-kids/)
+
+Help a young child change from Quran for Kids to a teacher on Tilawah, with what to tell them, what to ask and how to add brothers and sisters.
+
+On this page
+Moving from Quran for Kids to Tilawah
+For a child, changing teacher matters more than changing website. Plan it around them.
+
+### Tell the new teacher about your child​
+
+In the note when you book the trial, write what you'd say at a classroom door: she's six, she's on page 14 of the Qaida, she gets quiet when corrected in front of her brother.
+
+### The change​
+
+- Add your child with the name they like to be called.
+
+- Sit beside them in the trial. Afterwards ask what the teacher was like, not whether they learned.
+
+- If it went well, book the same weekday they're used to.
+
+- Finish the lessons you've paid for, and let them say goodbye.
+
+A child who only had weekend lessons can keep that. Look for a teacher whose times include Saturday or Sunday.
+
+### Brothers and sisters​
+
+Each child has a column on your family page and can have a different teacher. Each gets a free trial too.
+
+### Stay if​
+
+You'd like a fixed price for a fixed number of lessons, or you want a whole week free before you decide.
+
+### Prices and features, side by side​
+
+Read on Quran for Kids’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Quran for Kids costsSaturday and Sunday$23 a month 8 lessons of 30 minutes2 weekdays a week$39 a month 8 lessons of 30 minutes3 weekdays a week$45 a month 12 lessons of 30 minutes5 weekdays a week$69 a month 20 lessons of 30 minutes
+What its pages say it hasWhatQuran for KidsTilawahOne-to-one lessons with a teacherYesYesWomen teachersYesYesA free first lessonYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Super Muslim to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/super-muslim/](https://tilawah-docs.aoneahsan.com/moving/super-muslim/)
+
+What changes for a parent who moves from Super Muslim: notes after each lesson, Islamic Studies elsewhere, and a teacher you pick yourself.
+
+On this page
+Moving from Super Muslim to Tilawah
+Two things won't be here. Super Muslim teaches Islamic Studies, and its teachers studied at Al-Azhar. On Tilawah a teacher may have too, but we don't check it, so you'd ask.
+
+### If those matter to you, stay​
+
+Or keep them for Islamic Studies alone, and have the Quran with a teacher here.
+
+### If you'd like to know more, sooner​
+
+A report comes once a month there. Here the notes arrive on the same day: which ayahs held, which to repeat, and what to do before the next lesson.
+
+- Ask for the latest report before you leave. It tells the new teacher where to start.
+
+- Find a teacher and mention the report in your note.
+
+- Hold the trial, and book weekly if it suits.
+
+- On the first evening, open Revision with your child and recite one portion. That's the habit the notes are for.
+
+### Twelve lessons a month​
+
+That's three a week. You can book three weekly times with one teacher, if they have them open.
+
+### Prices and features, side by side​
+
+Read on Super Muslim’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Super Muslim costs12 classes a month$60 a month 30 minutes each; shown as 40% off $96
+What its pages say it hasWhatSuper MuslimTilawahOne-to-one lessons with a teacherYesYesWomen teachersYesYesA free first lessonYesYesA view for parentsPartly A progress report every monthYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Quran Sheikh to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/quran-sheikh/](https://tilawah-docs.aoneahsan.com/moving/quran-sheikh/)
+
+A learner on daily lessons with Quran Sheikh can keep the pace on Tilawah if the hours fit. How to check, change over and keep the hifz record.
+
+On this page
+Moving from Quran Sheikh to Tilawah
+Quran Sheikh can teach you every day of the week for one price. Before you leave, be sure you can get the pace you need here.
+
+### Count the hours first​
+
+- In the directory, open teachers for hifz and look at how many of their times fit yours.
+
+- Use the trial to ask for the number of lessons you want, and the fee.
+
+- If one teacher can't give you enough, two can. One takes the new portion and the other hears revision. Each sees only their own sessions with you, so tell them about each other.
+
+### Change without a gap​
+
+Hifz slips when lessons stop, even for two weeks.
+
+- Begin here in the last week of your present month.
+
+- Recite the last five portions to the new teacher and let them mark each one.
+
+- From the next day, do today's revision, lesson or no lesson.
+
+### The record is yours​
+
+If you change teacher again, your hifz, notes and recordings stay on your own account.
+
+### Stay if​
+
+You're in the middle of a full hifz, it's going well, and you like your tutor. Finish it.
+
+### Prices and features, side by side​
+
+Read on Quran Sheikh’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Quran Sheikh costs8 classes a month$39 a month 30 minutes each12 classes a month$52 a month 30 minutes each16 classes a month$69 a month 30 minutes each20 classes a month$85 a month 30 minutes each
+What its pages say it hasWhatQuran SheikhTilawahOne-to-one lessons with a teacherYesYesWomen teachersYesYesA free first lessonYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Tarteele Quran to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/tarteele-quran/](https://tilawah-docs.aoneahsan.com/moving/tarteele-quran/)
+
+How to leave the academy Tarteele Quran for a teacher you choose on Tilawah, with what to ask about its hifz programme before you go.
+
+On this page
+Moving from Tarteele Quran to Tilawah
+Tarteele Quran is an academy with teachers. If you were looking for the app that listens to you, that's Tarteel.
+
+### Ask the academy three things​
+
+- Which portions does it count as finished, and which are still being revised?
+
+- In which reading and with which rules of stopping has the teacher taught you?
+
+- When does the paid month end?
+
+### Then come across​
+
+- Find a teacher for hifz. If you'd like an Arab teacher, or a Pakistani one, their profile and languages will tell you.
+
+- Give them those three answers in your booking note.
+
+- Agree the days. An academy sets a programme for you; here you and your teacher make it.
+
+- After the first lesson, look at your map of the thirty Juz. It fills as your teacher hears each part.
+
+### A class with others​
+
+If you learned in a group, ask your teacher whether they run a class. Not everyone does.
+
+### Stay if​
+
+A set programme with set days is what keeps you going.
+
+### Prices and features, side by side​
+
+Read on Tarteele Quran’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Tarteele Quran costs2 days a week$40 a month 30 minutes each3 days a week$54 a month 30 minutes each5 days a week$88 a month 30 minutes eachHifz$175 a month
+What its pages say it hasWhatTarteele QuranTilawahOne-to-one lessons with a teacherYesYesWomen teachersYesYesA free first lessonYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Noor Academy to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/noor-academy/](https://tilawah-docs.aoneahsan.com/moving/noor-academy/)
+
+Noor Academy teaches Islamic Studies and Arabic beside the Quran. How to move only the recitation to Tilawah and keep the rest.
+
+On this page
+Moving from Noor Academy to Tilawah
+Tilawah teaches the Quran and nothing beside it. If your children have Islamic Studies and Arabic at Noor Academy, think about moving one thing and leaving the others.
+
+### Move the recitation only​
+
+- Ask Noor Academy to change your child's classes to the subjects you're keeping.
+
+- Add your child here and book a trial for Tajweed or hifz.
+
+- Put the two on different days. Two half-hours of screen on one evening is a lot for a seven-year-old.
+
+- Look at the Sunday report together and choose one Surah to recite at dinner.
+
+### Children who learned together​
+
+At Noor Academy, brothers and sisters can share a class. Here each child has their own session and their own record. They can still have the same teacher, one after the other.
+
+### Stay if​
+
+You like having one school for everything, or the sibling price makes the difference.
+
+### Prices and features, side by side​
+
+Read on Noor Academy’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Noor Academy costsOne class a week$39 a month 30 minutes; shown against a full price of $49Two classes a week$56 a month 30 minutes; full price $75Three classes a week$84 a month 30 minutes; full price $112Five classes a week$140 a month 30 minutes; full price $185
+What its pages say it hasWhatNoor AcademyTilawahOne-to-one lessons with a teacherYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Al-Kunuz to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/al-kunuz/](https://tilawah-docs.aoneahsan.com/moving/al-kunuz/)
+
+Find an Arabic-speaking Quran teacher on Tilawah after Al-Kunuz, agree longer lessons, and bring your place in the mushaf with you.
+
+On this page
+Moving from Al-Kunuz to Tilawah
+At Al-Kunuz the lesson itself is in Arabic and lasts forty-five minutes. You can look for both here, but neither is promised.
+
+### Find an Arabic-speaking teacher​
+
+- Set the directory's language filter to Arabic.
+
+- In your note, write in Arabic if you can. You'll see from the answer whether you'd be at home.
+
+- Teachers set their own lesson length, and the profile's times show it. Ask in the trial whether they'd give you longer.
+
+### Lessons you've paid ahead​
+
+Al-Kunuz is paid for several weeks at once. Take those lessons, and hold your trial here in the last of those weeks.
+
+### Bring your place​
+
+Open the reader and star the ayah you stopped at. In the first lesson your teacher marks what you hold, and from the next day it's on your revision list.
+
+### Stay if​
+
+Hearing Arabic for the whole lesson is half the reason you go.
+
+### Prices and features, side by side​
+
+Read on Al-Kunuz’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Al-Kunuz costsOne lesson a week$37 a month 45 minutes; five lessons, paid every five weeks
+What its pages say it hasWhatAl-KunuzTilawahOne-to-one lessons with a teacherYesYesYou choose the teacherYesYesWomen teachersYesYes
+
+Last updated on Dec 31, 2026
+
+## Moving from Riwaq Al Quran to Tilawah
+
+[https://tilawah-docs.aoneahsan.com/moving/riwaq-al-quran/](https://tilawah-docs.aoneahsan.com/moving/riwaq-al-quran/)
+
+Working towards an ijazah at Riwaq Al Quran? Finish first. For everyone else, how to bring hours, reports and recordings to an end and start here.
+
+On this page
+Moving from Riwaq Al Quran to Tilawah
+If you're part of the way to an ijazah, finish it there. Tilawah doesn't give one, and starting again with somebody new could cost you months.
+
+### For everybody else​
+
+- Lessons are sold by the hour, so use up what you have.
+
+- Download the lesson recordings you'd like to keep, and your last report.
+
+- Find a teacher here, and say in the note which course you were on.
+
+- Agree what happens when one of you misses a lesson. Riwaq has makeup classes; here it's between you and your teacher, who can suggest another time.
+
+### Reports​
+
+Riwaq writes after each class and each quarter. Here you get notes after each lesson with every ayah marked. There's no quarterly report, but the map shows how far you've come.
+
+### No recording of the lesson​
+
+Calls aren't recorded. If you learn by listening again, ask your teacher to recite the new portion for you, and send your own recording midweek.
+
+### Keep your Riwaq teacher​
+
+If you have a teacher and only want the revision list and the reader, open an account as a learner. It's free, and you can use the reader without a teacher here.
+
+### Prices and features, side by side​
+
+Read on Riwaq Al Quran’s own pages on 31 December 2026. If theirs says something else today, go by theirs. The full comparison is on tilawah.aoneahsan.com.What Riwaq Al Quran costsStandard courses$10 an hourIslamic Studies for children$11 an hourAdvanced courses$12 an hour
+What its pages say it hasWhatRiwaq Al QuranTilawahOne-to-one lessons with a teacherYesYesWomen teachersYesYesA free first lessonYesYesReplay a lessonYesNoA view for parentsPartly Reports after each class and every quarterYesAn app in the storesYesNo It installs from the website
+
+Last updated on Dec 31, 2026
+
+## More from Zaions
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/](https://tilawah-docs.aoneahsan.com/ecosystem/)
+
+The other apps, packages and tools that Ahsan Mahmood and Zaions make beside Tilawah, with what each is for and where it runs.
+
+On this page
+More from Zaions
+Tilawah is made by Ahsan Mahmood and Zaions. They make other things too: for the hours around your lesson, and for work that has nothing to do with it.
+
+### All of them​
+
+CardsListTable
+
+#### Rent Party
+For a Friday evening: a property-trading game the family can pause and finish another day.Visit Rent Party (opens in a new tab)
+
+## Rent Party
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/rentparty/](https://tilawah-docs.aoneahsan.com/ecosystem/rentparty/)
+
+Rent Party is a property-trading game a family can pause and finish days later, on one phone or online.
+
+On this page
+Rent Party
+For a Friday evening: a property-trading game the family can pause and finish another day.
+
+### What it does​
+
+- It is a property-trading game you can pause and finish days later.
+
+- Pass one phone around the table, or play against CPU characters.
+
+- Friends elsewhere join an online room with its code.
+
+- Auctions, rent, building and mortgages are worked out for you.
+
+- You can start a game in your browser without an account.
+
+### Where it runs​
+
+In your browser · Android, on Google Play
+
+Visit Rent Party
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- LifeWell: So the story your aunt told you is still there, with her name on it.
+
+- Native Update: For whoever builds your mosque’s app: put a mistake right without the store’s queue.
+
+- Ahsan Mahmood: The developer who made Tilawah. He builds for clients too.
+
+Last updated on Dec 31, 2026
+
+## LifeWell
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/lifewell/](https://tilawah-docs.aoneahsan.com/ecosystem/lifewell/)
+
+LifeWell gives each person who matters a page of their own, with photos, notes and a family tree across generations.
+
+On this page
+LifeWell
+So the story your aunt told you is still there, with her name on it.
+
+### What it does​
+
+- Each person who matters gets a page of their own.
+
+- The family tree grows across generations.
+
+- Photos and notes stay with the people and days they belong to.
+
+- Health, mind and life stages are there only if you want them.
+
+- It runs on the web and on Android, and you can export what you keep.
+
+### Where it runs​
+
+In your browser · Android, on Google Play
+
+Visit LifeWell
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Native Update: For whoever builds your mosque’s app: put a mistake right without the store’s queue.
+
+- Ahsan Mahmood: The developer who made Tilawah. He builds for clients too.
+
+- LabFlow: For a diagnostic lab: one record, from the sample to the released result.
+
+Last updated on Dec 31, 2026
+
+## Native Update
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/native-update/](https://tilawah-docs.aoneahsan.com/ecosystem/native-update/)
+
+Native Update sends a signed fix to copies of a mobile app already installed, to a few people first, and can roll it back.
+
+On this page
+Native Update
+For whoever builds your mosque’s app: put a mistake right without the store’s queue.
+
+### What it does​
+
+- It sends a signed fix to the copies of your app already installed.
+
+- A release can go to a percentage of people first.
+
+- A bad release can be rolled back.
+
+- It covers Capacitor, React Native, Flutter and Android.
+
+- Every feature is on the Free plan.
+
+### Where it runs​
+
+In your browser · From npm · From pub.dev
+
+Visit Native Update
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Ahsan Mahmood: The developer who made Tilawah. He builds for clients too.
+
+- LabFlow: For a diagnostic lab: one record, from the sample to the released result.
+
+- Video Controls Plus: Slow a lecture down, loop one passage, and keep notes at the exact second.
+
+Last updated on Dec 31, 2026
+
+## Ahsan Mahmood
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/](https://tilawah-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/)
+
+Ahsan Mahmood is the full-stack developer in Lahore who made Tilawah. He builds web apps, Android apps and extensions for clients.
+
+On this page
+Ahsan Mahmood
+The developer who made Tilawah. He builds for clients too.
+
+### What it does​
+
+- He is a full-stack developer in Lahore who works with clients worldwide.
+
+- He builds web apps, Android apps and browser extensions.
+
+- He has more than eight years of shipped work behind him.
+
+- He hands over the repository with its full history.
+
+- Bugs found in the first thirty days are fixed at no charge.
+
+### Where it runs​
+
+Lahore, for clients anywhere
+
+Visit aoneahsan.com
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- LabFlow: For a diagnostic lab: one record, from the sample to the released result.
+
+- Video Controls Plus: Slow a lecture down, loop one passage, and keep notes at the exact second.
+
+- ZTools: More than 500 small tools for the desk work around teaching.
+
+Last updated on Dec 31, 2026
+
+## LabFlow
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/labflow/](https://tilawah-docs.aoneahsan.com/ecosystem/labflow/)
+
+LabFlow follows a patient’s sample from the order to the released result, with a second person approving every result.
+
+On this page
+LabFlow
+For a diagnostic lab: one record, from the sample to the released result.
+
+### What it does​
+
+- It follows a patient's sample from the order to the released result.
+
+- A second person approves each result before it is released.
+
+- A corrected result becomes a new version, and the earlier one stays released.
+
+- A critical result cannot be released without a recorded escalation.
+
+- A share opens one frozen report, has an expiry and can be revoked.
+
+### Where it runs​
+
+In your browser · Android, on Google Play
+
+Visit LabFlow
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Video Controls Plus: Slow a lecture down, loop one passage, and keep notes at the exact second.
+
+- ZTools: More than 500 small tools for the desk work around teaching.
+
+- windowsweep: Makes room on the laptop everyone shares, and says which folder before it starts.
+
+Last updated on Dec 31, 2026
+
+## Video Controls Plus
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/video-controls-plus/](https://tilawah-docs.aoneahsan.com/ecosystem/video-controls-plus/)
+
+Video Controls Plus slows a web video down, loops one passage and keeps notes at the exact second, in your browser.
+
+On this page
+Video Controls Plus
+Slow a lecture down, loop one passage, and keep notes at the exact second.
+
+### What it does​
+
+- It changes the speed of a web video from 0.1 to 16 times.
+
+- It loops one passage between two points you choose.
+
+- It raises quiet audio up to 400 per cent.
+
+- Notes carry the moment in the video they were written at.
+
+- It is made for Chrome, Firefox and Edge.
+
+### Where it runs​
+
+In your browser · Chrome, from the Web Store
+
+Visit Video Controls Plus
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- ZTools: More than 500 small tools for the desk work around teaching.
+
+- windowsweep: Makes room on the laptop everyone shares, and says which folder before it starts.
+
+- AchatAI: Messages for people you choose, found by username, link or QR code.
+
+Last updated on Dec 31, 2026
+
+## ZTools
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/ztools/](https://tilawah-docs.aoneahsan.com/ecosystem/ztools/)
+
+ZTools keeps more than 500 small tools in one place: converters, formatters, generators and a picker for whose turn it is.
+
+On this page
+ZTools
+More than 500 small tools for the desk work around teaching.
+
+### What it does​
+
+- More than 500 small tools sit in one place.
+
+- Many of them do their work in your browser.
+
+- Each tool says when a file or text goes to a server.
+
+- Formatters, converters, encoders and generators are all here.
+
+- It is on the web, Google Play and the Chrome Web Store.
+
+### Where it runs​
+
+In your browser · Android, on Google Play · Chrome, from the Web Store
+
+Visit ZTools
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- windowsweep: Makes room on the laptop everyone shares, and says which folder before it starts.
+
+- AchatAI: Messages for people you choose, found by username, link or QR code.
+
+- ClearHire: A résumé your last school can vouch for, date by date.
+
+Last updated on Dec 31, 2026
+
+## windowsweep
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/windowsweep/](https://tilawah-docs.aoneahsan.com/ecosystem/windowsweep/)
+
+windowsweep frees space on a Windows laptop and names every path before it touches one. A dry run removes nothing.
+
+On this page
+windowsweep
+Makes room on the laptop everyone shares, and says which folder before it starts.
+
+### What it does​
+
+- It names every path before it touches one.
+
+- The dry run removes nothing.
+
+- Documents, credentials and browser profiles are refused outright.
+
+- It never picks one of your own large or old files for you.
+
+- It runs from npx or as a Windows desktop app.
+
+### Where it runs​
+
+Windows · From npm
+
+Visit windowsweep
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- AchatAI: Messages for people you choose, found by username, link or QR code.
+
+- ClearHire: A résumé your last school can vouch for, date by date.
+
+- NetCage: One hour, one noisy Android app, no internet for it.
+
+Last updated on Dec 31, 2026
+
+## AchatAI
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/achat/](https://tilawah-docs.aoneahsan.com/ecosystem/achat/)
+
+AchatAI is a messaging app where people find you by username, link or QR code, so nobody needs your phone number.
+
+On this page
+AchatAI
+Messages for people you choose, found by username, link or QR code.
+
+### What it does​
+
+- People find you by username, invite link or QR code.
+
+- Nobody needs your phone number.
+
+- An anonymous room opens without an account.
+
+- Personal chats, groups and communities share one app.
+
+- Messages wait while you are offline.
+
+### Where it runs​
+
+In your browser · Android, on Google Play
+
+Visit AchatAI
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- ClearHire: A résumé your last school can vouch for, date by date.
+
+- NetCage: One hour, one noisy Android app, no internet for it.
+
+- HabitForge: A rope that thickens each day you check in. A daily page suits it.
+
+Last updated on Dec 31, 2026
+
+## ClearHire
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/clearhire/](https://tilawah-docs.aoneahsan.com/ecosystem/clearhire/)
+
+ClearHire builds a résumé whose dates a past employer can confirm, and shows the answer beside that line.
+
+On this page
+ClearHire
+A résumé your last school can vouch for, date by date.
+
+### What it does​
+
+- A past employer can confirm the company, the title and the dates.
+
+- The answer shows beside that line of your history.
+
+- The resume builder exports real PDF and DOCX files.
+
+- The career tools are free, the salary calculator among them.
+
+- Nothing is public until you publish it.
+
+### Where it runs​
+
+In your browser · Android, on Google Play
+
+Visit ClearHire
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- NetCage: One hour, one noisy Android app, no internet for it.
+
+- HabitForge: A rope that thickens each day you check in. A daily page suits it.
+
+- Empora: For the family shop on WordPress: many small plugins become one.
+
+Last updated on Dec 31, 2026
+
+## NetCage
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/netcage/](https://tilawah-docs.aoneahsan.com/ecosystem/netcage/)
+
+NetCage refuses one Android app the internet while the rest of the phone stays online, on the days and times you set.
+
+On this page
+NetCage
+One hour, one noisy Android app, no internet for it.
+
+### What it does​
+
+- It refuses one Android app the internet and leaves the rest online.
+
+- A rule can cover Wi-Fi, mobile data or both.
+
+- A profile applies its rules on the days and times you set.
+
+- It reads an address and a port, never the contents.
+
+- It does no ad blocking and no traffic inspection.
+
+### Where it runs​
+
+Android
+
+Visit NetCage
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- HabitForge: A rope that thickens each day you check in. A daily page suits it.
+
+- Empora: For the family shop on WordPress: many small plugins become one.
+
+- Trizlink: One short link for your class page, with a QR code for the noticeboard.
+
+Last updated on Dec 31, 2026
+
+## HabitForge
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/habitforge/](https://tilawah-docs.aoneahsan.com/ecosystem/habitforge/)
+
+HabitForge draws your habit as a rope that thickens with each check-in and holds when you miss a day.
+
+On this page
+HabitForge
+A rope that thickens each day you check in. A daily page suits it.
+
+### What it does​
+
+- Every check-in thickens a rope you can see.
+
+- The rope frays where you stopped and holds the rest.
+
+- One missed day does not put you back to zero.
+
+- Friends can join you in a challenge.
+
+- You can leave the leaderboard whenever you like.
+
+### Where it runs​
+
+In your browser · Android, on Google Play
+
+Visit HabitForge
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Empora: For the family shop on WordPress: many small plugins become one.
+
+- Trizlink: One short link for your class page, with a QR code for the noticeboard.
+
+- CallVault: For a phone call you’ll need to hear again. It stays on your Android phone.
+
+Last updated on Dec 31, 2026
+
+## Empora
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/empora/](https://tilawah-docs.aoneahsan.com/ecosystem/empora/)
+
+Empora puts many WooCommerce shop modules in one WordPress plugin, and you switch on only the ones you use.
+
+On this page
+Empora
+For the family shop on WordPress: many small plugins become one.
+
+### What it does​
+
+- It is one WordPress plugin with many shop modules inside.
+
+- A shop switches on only the modules it uses.
+
+- The free modules keep working without a licence.
+
+- Filters, wishlists and product comparison are among the free ones.
+
+- Licences and connected stores are managed from a web dashboard.
+
+### Where it runs​
+
+WordPress, with WooCommerce
+
+Visit Empora
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Trizlink: One short link for your class page, with a QR code for the noticeboard.
+
+- CallVault: For a phone call you’ll need to hear again. It stays on your Android phone.
+
+- PregnancyPal: One record for before, during and after a pregnancy.
+
+Last updated on Dec 31, 2026
+
+## Trizlink
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/trizlink/](https://tilawah-docs.aoneahsan.com/ecosystem/trizlink/)
+
+Trizlink makes a short link with an ending you choose and a QR code, and lets you change where it goes after printing.
+
+On this page
+Trizlink
+One short link for your class page, with a QR code for the noticeboard.
+
+### What it does​
+
+- You choose the words at the end of a short link.
+
+- Change where a link goes and its address stays the same.
+
+- Every link has a QR code.
+
+- A bio page keeps your links together.
+
+- It is free to use on the web and Android.
+
+### Where it runs​
+
+In your browser · Android, on Google Play
+
+Visit Trizlink
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- CallVault: For a phone call you’ll need to hear again. It stays on your Android phone.
+
+- PregnancyPal: One record for before, during and after a pregnancy.
+
+- macleanup: Tidies the Mac you teach from in 28 parts, each explained before it runs.
+
+Last updated on Dec 31, 2026
+
+## CallVault
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/callvault/](https://tilawah-docs.aoneahsan.com/ecosystem/callvault/)
+
+CallVault records your own calls on an Android phone and keeps them there, with search, notes and export.
+
+On this page
+CallVault
+For a phone call you’ll need to hear again. It stays on your Android phone.
+
+### What it does​
+
+- It records your own calls on an Android phone.
+
+- Recordings stay on the phone by default.
+
+- Private cloud backup is off until you turn it on.
+
+- You can search a recording, add notes and export it.
+
+- Every release comes with a checksum file.
+
+### Where it runs​
+
+Android
+
+Visit CallVault
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- PregnancyPal: One record for before, during and after a pregnancy.
+
+- macleanup: Tidies the Mac you teach from in 28 parts, each explained before it runs.
+
+- linux-cleanup: Shows what it could remove from a Linux machine before anything goes.
+
+Last updated on Dec 31, 2026
+
+## PregnancyPal
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/pregnancypal/](https://tilawah-docs.aoneahsan.com/ecosystem/pregnancypal/)
+
+PregnancyPal is one record for before, during and after a pregnancy, and you choose what your partner can see.
+
+On this page
+PregnancyPal
+One record for before, during and after a pregnancy.
+
+### What it does​
+
+- One record covers the time before, during and after a pregnancy.
+
+- Visits, medication, kicks and feeds are kept together.
+
+- You choose what your partner can see.
+
+- It has a place for the questions you want to ask your doctor.
+
+- It suggests, and your doctor advises.
+
+### Where it runs​
+
+In your browser · Android, on Google Play
+
+Visit PregnancyPal
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- macleanup: Tidies the Mac you teach from in 28 parts, each explained before it runs.
+
+- linux-cleanup: Shows what it could remove from a Linux machine before anything goes.
+
+- Waylock: Puts a day of visits in order and opens the route in Google Maps. Still in testing.
+
+Last updated on Dec 31, 2026
+
+## macleanup
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/macleanup/](https://tilawah-docs.aoneahsan.com/ecosystem/macleanup/)
+
+macleanup cleans a Mac in 28 numbered sections you can read before you run one. The dry run deletes no files.
+
+On this page
+macleanup
+Tidies the Mac you teach from in 28 parts, each explained before it runs.
+
+### What it does​
+
+- It cleans a Mac in 28 numbered sections.
+
+- You can read what a section removes before you run it.
+
+- The dry run deletes no files.
+
+- Sections that delete ask you first by default.
+
+- The command line has an MIT licence and no limits.
+
+### Where it runs​
+
+Mac · From npm
+
+Visit macleanup
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- linux-cleanup: Shows what it could remove from a Linux machine before anything goes.
+
+- Waylock: Puts a day of visits in order and opens the route in Google Maps. Still in testing.
+
+- Capacitor Auth Manager: For people who build apps: Google sign-in, written once.
+
+Last updated on Dec 31, 2026
+
+## linux-cleanup
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/linux-cleanup/](https://tilawah-docs.aoneahsan.com/ecosystem/linux-cleanup/)
+
+linux-cleanup shows what it could remove from a Linux machine before anything goes. Scan and dry run never delete.
+
+On this page
+linux-cleanup
+Shows what it could remove from a Linux machine before anything goes.
+
+### What it does​
+
+- It shows which cache paths it can remove.
+
+- Scan and dry run never delete.
+
+- The desktop app gives you a receipt after a real run.
+
+- Your file paths never leave the machine.
+
+- It comes as an AppImage, a .deb and an npx command.
+
+### Where it runs​
+
+Linux · From npm
+
+Visit linux-cleanup
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Waylock: Puts a day of visits in order and opens the route in Google Maps. Still in testing.
+
+- Capacitor Auth Manager: For people who build apps: Google sign-in, written once.
+
+- Eat This: What to put on the plate after school, and what one serving brings.
+
+Last updated on Dec 31, 2026
+
+## Waylock
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/waylock/](https://tilawah-docs.aoneahsan.com/ecosystem/waylock/)
+
+Waylock puts a day of visits in order and opens the route in Google Maps. The Android app is still in internal testing.
+
+On this page
+Waylock
+Puts a day of visits in order and opens the route in Google Maps. Still in testing.
+
+### What it does​
+
+- It puts the stops of a day in order.
+
+- It opens the finished route in Google Maps.
+
+- Holding one stop in place is a planned control.
+
+- Its guides are open to read today.
+
+- The Android app is still in internal testing.
+
+### Where it runs​
+
+Android, in internal testing
+
+Visit Waylock
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Capacitor Auth Manager: For people who build apps: Google sign-in, written once.
+
+- Eat This: What to put on the plate after school, and what one serving brings.
+
+- SlackVault: The school office’s Slack, kept in a place the school owns.
+
+Last updated on Dec 31, 2026
+
+## Capacitor Auth Manager
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/](https://tilawah-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/)
+
+Capacitor Auth Manager is an npm package with one Google sign-in call for web, Android and iOS.
+
+On this page
+Capacitor Auth Manager
+For people who build apps: Google sign-in, written once.
+
+### Does it bring Firebase with it?​
+
+No, it works without it.
+
+### Which ways of signing in does it offer?​
+
+Google. It’s the only provider switched on in version 4.
+
+### Where is it?​
+
+On npm, under the name capacitor-auth-manager.
+
+### Where it runs​
+
+From npm
+
+Visit Capacitor Auth Manager
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Eat This: What to put on the plate after school, and what one serving brings.
+
+- SlackVault: The school office’s Slack, kept in a place the school owns.
+
+- SMS App: The lesson moved to Friday. Tell every parent in one go, by text.
+
+Last updated on Dec 31, 2026
+
+## Eat This
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/eatthis/](https://tilawah-docs.aoneahsan.com/ecosystem/eatthis/)
+
+Eat This finds food by nutrient, by how someone feels or by the time of day, and shows what one serving gives.
+
+On this page
+Eat This
+What to put on the plate after school, and what one serving brings.
+
+### How much good does one plate do?​
+
+It tells you what a single serving brings, nutrient by nutrient.
+
+### Does it have to be expensive?​
+
+No. There’s an inexpensive choice marked among the answers.
+
+### When is food not the answer?​
+
+It tells you when a question belongs with a doctor.
+
+### Where it runs​
+
+In your browser · Android, on Google Play
+
+Visit Eat This
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- SlackVault: The school office’s Slack, kept in a place the school owns.
+
+- SMS App: The lesson moved to Friday. Tell every parent in one go, by text.
+
+- Strata Storage: For app builders: one way to store things on web, iOS and Android.
+
+Last updated on Dec 31, 2026
+
+## SlackVault
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/slackvault/](https://tilawah-docs.aoneahsan.com/ecosystem/slackvault/)
+
+SlackVault keeps a copy of a team’s Slack messages in a Firebase project the team owns, using read-only permissions.
+
+On this page
+SlackVault
+The school office’s Slack, kept in a place the school owns.
+
+### Could it post something by mistake?​
+
+No. It only has permission to read Slack, so it has no way to write there or remove anything.
+
+### How fresh is the copy?​
+
+A quarter of an hour old at most while the browser is open. After a break it catches up, as far back as your Slack plan still shows.
+
+### Can we take the copy elsewhere?​
+
+Yes. Save one channel or everything, as a web page, a spreadsheet file, Markdown or JSON. There’s nothing to pay.
+
+### Where it runs​
+
+As a browser extension
+
+Visit SlackVault
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- SMS App: The lesson moved to Friday. Tell every parent in one go, by text.
+
+- Strata Storage: For app builders: one way to store things on web, iOS and Android.
+
+- Rent Party: For a Friday evening: a property-trading game the family can pause and finish another day.
+
+Last updated on Dec 31, 2026
+
+## SMS App
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/smsapp/](https://tilawah-docs.aoneahsan.com/ecosystem/smsapp/)
+
+SMS App sends one text to many Pakistani mobile numbers from your own Android phone, and nothing goes until you release it.
+
+On this page
+SMS App
+The lesson moved to Friday. Tell every parent in one go, by text.
+
+### Do I type every number?​
+
+Only if you want to. They can come from your contacts or a CSV file.
+
+### Could it go out before I’m ready?​
+
+No. The list waits until you say go.
+
+### Can I stop halfway?​
+
+Yes. Messages leave one by one with a gap between them, so there’s time to pause, or to cancel the rest.
+
+### Where it runs​
+
+Android, on Google Play · In your browser
+
+Visit SMS App
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Strata Storage: For app builders: one way to store things on web, iOS and Android.
+
+- Rent Party: For a Friday evening: a property-trading game the family can pause and finish another day.
+
+- LifeWell: So the story your aunt told you is still there, with her name on it.
+
+Last updated on Dec 31, 2026
+
+## Strata Storage
+
+[https://tilawah-docs.aoneahsan.com/ecosystem/strata-storage/](https://tilawah-docs.aoneahsan.com/ecosystem/strata-storage/)
+
+Strata Storage is an npm package with one storage API over localStorage, IndexedDB, cookies and native storage.
+
+On this page
+Strata Storage
+For app builders: one way to store things on web, iOS and Android.
+
+### What does it stand in front of?​
+
+localStorage, IndexedDB, cookies and native storage. A developer learns one API and uses it for all of them.
+
+### Where do secrets go?​
+
+Into the iOS Keychain, or behind an Android Keystore key.
+
+### What else does it bring into a project?​
+
+Nothing. It has no dependencies.
+
+### Where it runs​
+
+In your browser · From npm
+
+Visit Strata Storage
+We wrote more about it on Tilawah's own site.
+
+### See another​
+
+- Rent Party: For a Friday evening: a property-trading game the family can pause and finish another day.
+
+- LifeWell: So the story your aunt told you is still there, with her name on it.
+
+- Native Update: For whoever builds your mosque’s app: put a mistake right without the store’s queue.
+
+Last updated on Dec 31, 2026
+
+## What’s new
+
+[https://tilawah-docs.aoneahsan.com/whats-new/](https://tilawah-docs.aoneahsan.com/whats-new/)
+
+What has changed in Tilawah and in these guides, newest first.
+
+### New guides, for a new Tilawah
+December 31, 2026
+The Tilawah team
+
+Tilawah was begun again this autumn, around one thing: the record a teacher keeps of what you recite. These guides are for that Tilawah.
+Read more
+
+## New guides, for a new Tilawah
+
+[https://tilawah-docs.aoneahsan.com/whats-new/new-guides/](https://tilawah-docs.aoneahsan.com/whats-new/new-guides/)
+
+Tilawah has been written again from the start, and these guides with it. What you can read here, and where to begin.
+
+New guides, for a new Tilawah
+December 31, 2026
+The Tilawah team
+
+Tilawah was begun again this autumn, around one thing: the record a teacher keeps of what you recite. These guides are for that Tilawah.
+
+If you're learning, start with how a week goes. If you teach, open your school takes about half an hour. Parents have a page of their own.
+
+New here as well:
+
+- Speak your notes. After a lesson, say how it went and Tilawah writes it down for you to check.
+
+- Cover the words. The reader can hide a Surah while you recite it from memory.
+
+- Your own tools. There's an API, webhooks and a connection for AI assistants.
+
+- Your school's own name. A mosque or school can run Tilawah as its own.
+
+If you used another service until now, Moving to Tilawah says what to bring from it and where each thing goes.

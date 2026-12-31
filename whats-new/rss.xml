@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>What’s new in Tilawah</title>
+        <link>https://tilawah-docs.aoneahsan.com/whats-new/</link>
+        <description>What has changed in Tilawah and in these guides, newest first.</description>
+        <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en-GB</language>
+        <item>
+            <title><![CDATA[New guides, for a new Tilawah]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/whats-new/new-guides/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/whats-new/new-guides/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Tilawah has been written again from the start, and these guides with it. What you can read here, and where to begin.]]></description>
+            <content:encoded><![CDATA[<p>Tilawah was begun again this autumn, around one thing: the record a teacher keeps of what you recite. These guides are for that Tilawah.</p>
+<!-- -->
+<p>If you're learning, start with <a class="" href="https://tilawah-docs.aoneahsan.com/learn/">how a week goes</a>. If you teach, <a class="" href="https://tilawah-docs.aoneahsan.com/teach/open-your-school/">open your school</a> takes about half an hour. Parents have <a class="" href="https://tilawah-docs.aoneahsan.com/learn/family/">a page of their own</a>.</p>
+<p>New here as well:</p>
+<ul>
+<li class=""><strong>Speak your notes.</strong> After a lesson, say how it went and Tilawah <a class="" href="https://tilawah-docs.aoneahsan.com/teach/session-notes/#talk">writes it down for you to check</a>.</li>
+<li class=""><strong>Cover the words.</strong> The reader can <a class="" href="https://tilawah-docs.aoneahsan.com/learn/quran-reader/#cover">hide a Surah while you recite it</a> from memory.</li>
+<li class=""><strong>Your own tools.</strong> There's <a class="" href="https://tilawah-docs.aoneahsan.com/developers/">an API, webhooks and a connection for AI assistants</a>.</li>
+<li class=""><strong>Your school's own name.</strong> A mosque or school can <a class="" href="https://tilawah-docs.aoneahsan.com/white-label/">run Tilawah as its own</a>.</li>
+</ul>
+<p>If you used another service until now, <a class="" href="https://tilawah-docs.aoneahsan.com/moving/">Moving to Tilawah</a> says what to bring from it and where each thing goes.</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>
