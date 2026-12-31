@@ -1,0 +1,4 @@
+Contact: https://aoneahsan.com/contact/
+Expires: 2027-12-26T21:03:06Z
+Preferred-Languages: en
+Canonical: https://tilawah-docs.aoneahsan.com/.well-known/security.txt
