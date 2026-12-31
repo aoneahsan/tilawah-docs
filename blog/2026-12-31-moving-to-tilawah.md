@@ -1,6 +1,6 @@
 ---
 title: Coming from another service?
-title_meta: Moving to Tilawah from another service
+title_meta: Moving here from 24 other services
 description: There's now a page for each of 24 other services, with what to copy before you leave, where it goes in Tilawah, and when you'd do better to stay there.
 slug: moving-to-tilawah
 date: 2026-12-31
