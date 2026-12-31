@@ -1,6 +1,6 @@
 # Packages — Tilawah docs
 
-**Last Updated:** 2026-12-31
+**Last Updated:** 2027-01-01
 
 Node 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`), Yarn 4.18.1 (`packageManager`, `.yarnrc.yml`:
 `nodeLinker: node-modules`, `npmMinimalAgeGate: 0`). Upgrade with `npx -y npm-check-updates -u --reject typescript`,
@@ -17,7 +17,14 @@ latest stable, then `yarn typecheck` and `yarn build`. This file is excluded fro
 | `react`, `react-dom` | ^19.3.1 | runtime | The pages themselves |
 | `@docusaurus/module-type-aliases`, `types`, `plugin-content-docs`, `plugin-content-blog` | 3.10.2 | dev | Types for `yarn typecheck` |
 | `@types/node`, `@types/react` | ^26.6.6, ^19.3.0 | dev | Types |
-| `typescript` | ~6.0.3 | dev | `yarn typecheck` |
+| `typescript` | 7.1.2 checks, 6.0.2 beside it for the linter | 2026-12-31: `@typescript/native` is TypeScript 7; `typescript` is the 6.0 package `typescript-eslint` and `cap` still load. One TypeScript again when `typescript-eslint` runs on 7 |  |
+
+## 2027-01-01: every package at its latest
+
+- **`package.json`:** 5 updated; majors: `typescript` ~6.0.3 → ~7.1.2.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- Packages on the latest versions of 31 December 2026: TypeScript 7 for checking.
+- This section replaces older notes below that say otherwise.
 
 ## Pins, workarounds and notices
 
