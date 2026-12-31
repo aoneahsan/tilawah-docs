@@ -1,0 +1,26 @@
+---
+title: Open times
+description: Find free times in the next two weeks with the teachers an account already learns with.
+sidebar_position: 2
+topics: [api, booking]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Free times in the next 14 days with teachers this account already learns with. For a teacher's own key, these are the teacher's own open times.
+
+A first lesson with a new teacher is booked in [the directory](https://tilawah.aoneahsan.com/teachers), where you can read about them first.
+
+## Calls {#calls}
+
+<Calls resource="open_times" />
+
+A time can go between your reading it and asking for it. You then get `409`; read the list again and take another.
+
+## Filters {#filters}
+
+<Filters resource="open_times" />
+
+## Fields {#fields}
+
+<Fields resource="open_times" />

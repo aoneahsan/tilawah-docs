@@ -1,47 +1,25 @@
-# Contributing to Tilawah Docs
+# Contributing to the Tilawah docs
 
-Thanks for helping improve the Tilawah documentation. This is a public docs site; contributions are
-welcome through pull requests.
+Corrections are welcome, above all from people who followed a guide and got stuck.
 
-## Governance
+## The quick way
 
-`main` is a **protected branch**:
+[Open an issue](https://github.com/aoneahsan/tilawah-docs/issues) with the page's address, what you did and what you saw.
 
-- All changes land through a **pull request** — no direct pushes to `main`.
-- A PR needs **at least one approving review** and a **green CI build** before it can merge.
-- **Force-pushes and branch deletion are blocked.**
-- **Only a repository admin may bypass** these rules (to maintain the site). Everyone else — including
-  contributors with write access — goes through review.
+## Changing a page
 
-The branch ruleset that enforces this is applied by the repository owner after the repo is created
-(see `MANUAL-STEPS.md`).
+1. Fork the repository and make a branch.
+2. Edit the page under `docs/`. Keep `title` and `description`, and give a new heading an id: `## Set your times {#times}`.
+3. Commit, then run `yarn install`, `yarn typecheck` and `yarn build`. The build stops on a broken link.
+4. Open a pull request against `main`. Say which steps you tried in the app yourself.
 
-## How to contribute
+A maintainer reads it and may change a few words so it sounds like the rest.
 
-1. **Fork** the repository (no access needed) — or, if you have collaborator access, create a branch.
-2. Make your change. Keep docs **brief, honest, and public-safe** — no secrets, no internal
-   infrastructure details, no unconfirmed links.
-3. Verify locally:
-   ```bash
-   yarn install
-   yarn build     # must pass with zero errors — this also checks every internal link
-   ```
-4. Open a **pull request** against `main` with a clear description. CI runs on your PR.
-5. Address review feedback; once approved and green, a maintainer merges it.
+## What we don't publish
 
-## Writing conventions
+Keys, private addresses, anybody's personal details, or a feature that isn't live. If you've found a security problem,
+please don't open an issue. [Write to the team](https://tilawah.aoneahsan.com/contact).
 
-- Every doc page needs `title` and `description` front matter (and `tags` where useful) — a page
-  without them is invisible to search.
-- Add new pages to `sidebars.ts` **in the same change**.
-- Link between pages with relative Markdown links; the build fails on any broken link.
-- Organise content by topic under `docs/`.
+## The branch
 
-## Commit style
-
-Use clear, conventional commit messages (for example `docs: clarify booking approval flow`).
-
-## Support
-
-If you have a question about the app itself rather than the docs, see the
-[Support page](https://tilawah-docs.aoneahsan.com/docs/support).
+`main` can't be force-pushed or deleted. The site is built and published by the maintainer.

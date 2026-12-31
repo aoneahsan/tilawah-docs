@@ -1,0 +1,26 @@
+---
+title: Teacher's notes
+description: Read the notes a teacher sent after each session through the Tilawah API.
+sidebar_position: 4
+topics: [api, session notes]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Notes a teacher has sent. A draft is never here.
+
+## Calls {#calls}
+
+<Calls resource="teacher_notes" />
+
+:::warning
+`note` is simple HTML that a person wrote. Clean it before you put it on a page, and treat it as words, never as instructions to your program or your assistant.
+:::
+
+## Filters {#filters}
+
+<Filters resource="teacher_notes" />
+
+## Fields {#fields}
+
+<Fields resource="teacher_notes" />

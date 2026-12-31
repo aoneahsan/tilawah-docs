@@ -1,71 +1,243 @@
-/**
- * Tilawah docs theme — warm, calm palette.
- * Primary: teal (from the app logo #0f766e / #115e59). Accent: amber #fbbf24.
- * Infima variables, light :root + dark [data-theme='dark'].
- */
+/* Tilawah's own page: parchment, gilt and dark-brown ink, the names in Reem Kufi. Values are the app's, by name. */
+@import '@fontsource-variable/reem-kufi/index.css';
+@import '@fontsource-variable/readex-pro/index.css';
 
 :root {
-  --ifm-color-primary: #0f766e;
-  --ifm-color-primary-dark: #0e6a63;
-  --ifm-color-primary-darker: #0d645d;
-  --ifm-color-primary-darkest: #0a534d;
-  --ifm-color-primary-light: #10827a;
-  --ifm-color-primary-lighter: #118880;
-  --ifm-color-primary-lightest: #159a90;
+  --tl-margin: oklch(95.5% 0.02 80);
+  --tl-wash: oklch(94% 0.066 86);
+  --tl-gilt: oklch(66% 0.134 86);
+  --tl-rule: oklch(86% 0.022 80);
+  --tl-on-accent: oklch(99.5% 0.004 80);
 
-  --tilawah-accent: #d97706;
-  --tilawah-accent-soft: #fbbf24;
-
-  --ifm-code-font-size: 95%;
-  --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --ifm-background-color: #fbfaf7;
-  --ifm-background-surface-color: #ffffff;
-  --ifm-heading-color: #113c38;
-  --ifm-link-color: #0f766e;
-  --ifm-menu-color-active: #0f766e;
-  --docusaurus-highlighted-code-line-bg: rgba(15, 118, 110, 0.1);
+  --ifm-color-primary: oklch(47% 0.096 86);
+  --ifm-color-primary-dark: oklch(43% 0.088 86);
+  --ifm-color-primary-darker: oklch(39% 0.08 86);
+  --ifm-color-primary-darkest: oklch(31% 0.064 86);
+  --ifm-color-primary-light: oklch(52% 0.106 86);
+  --ifm-color-primary-lighter: oklch(56% 0.114 86);
+  --ifm-color-primary-lightest: oklch(66% 0.134 86);
+  --ifm-background-color: oklch(97.5% 0.02 80);
+  --ifm-background-surface-color: oklch(99.5% 0.004 80);
+  --ifm-font-color-base: oklch(20.5% 0.022 80);
+  --ifm-color-content: oklch(20.5% 0.022 80);
+  --ifm-color-content-secondary: oklch(42% 0.022 80);
+  --ifm-heading-color: oklch(24.5% 0.022 80);
+  --ifm-color-emphasis-200: oklch(92% 0.02 80);
+  --ifm-color-emphasis-300: var(--tl-rule);
+  --ifm-color-emphasis-500: oklch(60% 0.022 80);
+  --ifm-toc-border-color: var(--tl-rule);
+  --ifm-table-border-color: var(--tl-rule);
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-head-background: var(--tl-margin);
+  --ifm-code-background: var(--tl-margin);
+  --ifm-navbar-background-color: var(--ifm-background-surface-color);
+  --ifm-navbar-shadow: none;
+  --ifm-footer-background-color: oklch(20.5% 0.022 80);
+  --ifm-footer-color: oklch(86% 0.022 80);
+  --ifm-footer-link-color: oklch(92% 0.02 80);
+  --ifm-footer-link-hover-color: oklch(82% 0.168 86);
+  --ifm-footer-title-color: oklch(82% 0.168 86);
+  --ifm-global-radius: 0.5rem;
+  --ifm-font-family-base: 'Readex Pro Variable', 'Segoe UI', system-ui, sans-serif;
+  --ifm-heading-font-family: 'Reem Kufi Variable', 'Readex Pro Variable', system-ui, sans-serif;
+  --ifm-heading-font-weight: 600;
+  --ifm-font-weight-base: 350;
+  --ifm-font-weight-semibold: 550;
+  --ifm-font-weight-bold: 600;
+  --ifm-line-height-base: 1.7;
+  --ifm-link-decoration: underline;
+  --ifm-link-hover-decoration: underline;
+  --ifm-h1-font-size: 2.5rem;
+  --ifm-h2-font-size: 1.7rem;
+  --ifm-h3-font-size: 1.25rem;
+  --docusaurus-highlighted-code-line-bg: var(--tl-wash);
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #2dd4bf;
-  --ifm-color-primary-dark: #22c3ae;
-  --ifm-color-primary-darker: #1fb8a4;
-  --ifm-color-primary-darkest: #199a8a;
-  --ifm-color-primary-light: #45d9c7;
-  --ifm-color-primary-lighter: #52dbcb;
-  --ifm-color-primary-lightest: #77e3d6;
+  --tl-margin: oklch(16.5% 0.022 80);
+  --tl-wash: oklch(31% 0.04 86);
+  --tl-gilt: oklch(74% 0.15 86);
+  --tl-rule: oklch(37% 0.022 80);
+  --tl-on-accent: oklch(16.5% 0.022 80);
 
-  --tilawah-accent: #fbbf24;
-  --tilawah-accent-soft: #fcd34d;
-
-  --ifm-background-color: #0b1a19;
-  --ifm-background-surface-color: #10201e;
-  --ifm-heading-color: #e6f4f1;
-  --docusaurus-highlighted-code-line-bg: rgba(45, 212, 191, 0.15);
+  --ifm-color-primary: oklch(82% 0.168 86);
+  --ifm-color-primary-dark: oklch(78% 0.16 86);
+  --ifm-color-primary-darker: oklch(74% 0.15 86);
+  --ifm-color-primary-darkest: oklch(89% 0.122 86);
+  --ifm-color-primary-light: oklch(85% 0.15 86);
+  --ifm-color-primary-lighter: oklch(89% 0.122 86);
+  --ifm-color-primary-lightest: oklch(94% 0.066 86);
+  --ifm-background-color: oklch(20.5% 0.022 80);
+  --ifm-background-surface-color: oklch(24.5% 0.022 80);
+  --ifm-font-color-base: oklch(95.5% 0.02 80);
+  --ifm-color-content: oklch(95.5% 0.02 80);
+  --ifm-color-content-secondary: oklch(80% 0.022 80);
+  --ifm-heading-color: oklch(95.5% 0.02 80);
+  --ifm-color-emphasis-200: oklch(29% 0.022 80);
+  --ifm-color-emphasis-500: oklch(60% 0.022 80);
+  --ifm-footer-background-color: oklch(16.5% 0.022 80);
 }
 
+/* Infima has no rule of its own for words only a screen reader reads. */
+.sr-only {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The ruled frame of a mushaf page, under the header. */
 .navbar {
-  box-shadow: 0 1px 0 rgba(15, 118, 110, 0.12);
+  border-bottom: 3px double var(--tl-gilt);
+}
+.navbar__title {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.3rem;
+}
+.navbar__link,
+.menu__link,
+.footer__link-item {
+  text-decoration: none;
+}
+.navbar__link:hover,
+.menu__link:hover,
+.footer__link-item:hover {
+  text-decoration: underline;
+}
+.navbar__item.navbar-open {
+  margin-inline-start: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--ifm-global-radius);
+  background: var(--ifm-color-primary);
+  color: var(--tl-on-accent);
+}
+.menu__link {
+  min-height: 2.5rem;
+  align-items: center;
+}
+.menu__link--active:not(.menu__link--sublist) {
+  background: var(--tl-wash);
+  color: var(--ifm-font-color-base);
+  font-weight: 550;
+}
+.table-of-contents__link {
+  text-decoration: none;
 }
 
-/* Warm gradient hero — reused by the homepage. */
-.hero--tilawah {
-  background: linear-gradient(135deg, #115e59 0%, #042f2e 100%);
-  color: #f4faf8;
+/* Prose, at a width that reads well. */
+.markdown {
+  max-width: 44rem;
+}
+.markdown > h2 {
+  margin-top: 2.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--tl-rule);
+}
+.markdown header + p {
+  font-size: 1.15rem;
+  color: var(--ifm-color-content-secondary);
 }
 
-.hero--tilawah .hero__subtitle {
-  color: #cdeae4;
+/* Steps are numbered the way ayahs are: inside a gilt star at the edge of the line. */
+.markdown > ol {
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.markdown > ol > li {
+  position: relative;
+  min-height: 2.5rem;
+  margin: 0 0 1rem;
+  padding-inline-start: 3.5rem;
+  padding-top: 0.35rem;
+  counter-increment: step;
+}
+.markdown > ol > li::before,
+.markdown > ol > li::after {
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+.markdown > ol > li::before {
+  content: '';
+  background: var(--tl-gilt);
+  clip-path: polygon(50% 0, 63% 19%, 85% 15%, 81% 37%, 100% 50%, 81% 63%, 85% 85%, 63% 81%, 50% 100%, 37% 81%, 15% 85%, 19% 63%, 0 50%, 19% 37%, 15% 15%, 37% 19%);
+}
+.markdown > ol > li::after {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  color: oklch(16.5% 0.022 80);
+  font-size: 0.95rem;
+  font-weight: 600;
 }
 
-.button--accent {
-  background-color: var(--tilawah-accent-soft);
-  border-color: var(--tilawah-accent-soft);
-  color: #3a2a05;
+/* Tables scroll inside themselves; the page never does. */
+.markdown table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  border-radius: var(--ifm-global-radius);
+}
+.markdown caption {
+  padding-bottom: 0.5rem;
+  font-weight: 600;
+  text-align: start;
+}
+.markdown th {
+  text-align: start;
+}
+.markdown td,
+.markdown th {
+  min-width: 7rem;
+  vertical-align: top;
+}
+.markdown td > code {
+  white-space: nowrap;
+}
+.markdown small {
+  color: var(--ifm-color-content-secondary);
+}
+.markdown tbody th {
+  background: transparent;
+  font-weight: 550;
 }
 
-.button--accent:hover {
-  background-color: var(--tilawah-accent);
-  border-color: var(--tilawah-accent);
-  color: #201603;
+.footer {
+  border-top: 3px double var(--tl-gilt);
+}
+.footer__title {
+  font-family: var(--ifm-heading-font-family);
+}
+.footer__link-item {
+  display: inline-block;
+  padding-block: 0.45rem;
+}
+.footer__copyright a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--tl-gilt);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --ifm-h1-font-size: 2rem;
+    --ifm-h2-font-size: 1.45rem;
+  }
+  .markdown > ol > li {
+    padding-inline-start: 3.1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

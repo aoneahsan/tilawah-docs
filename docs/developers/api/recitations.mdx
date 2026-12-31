@@ -1,0 +1,24 @@
+---
+title: Recitations
+description: Read the portions a teacher heard, what to repeat and what was set next, through the Tilawah API.
+sidebar_position: 6
+topics: [api, hifz, recitation]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Each time a teacher heard a portion and marked it.
+
+## Calls {#calls}
+
+<Calls resource="recitations" />
+
+A portion passed when `to_repeat` is empty. That moment also sends [`portion.passed`](../webhooks.md#events) to your webhooks.
+
+## Filters {#filters}
+
+<Filters resource="recitations" />
+
+## Fields {#fields}
+
+<Fields resource="recitations" />

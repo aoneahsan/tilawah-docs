@@ -1,0 +1,51 @@
+---
+title: Sessions
+description: Read, ask for, move and cancel Tilawah sessions through the API, with every field, filter and an example of each call.
+sidebar_position: 1
+topics: [api, sessions]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+A session is an agreement between two people, so the API asks and the other side answers. Asking for one makes a **request**. It's booked once the teacher accepts.
+
+## Calls {#calls}
+
+<Calls resource="sessions" />
+
+## Ask for a session {#ask}
+
+Take a time from [open times](./open-times.mdx) and send it with the teacher:
+
+```bash
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: thursday-lesson-2027-01-07" \
+  -d '{
+    "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+    "starts_at": "2027-01-07T16:30:00Z",
+    "kind": "single",
+    "note": "She has finished Al-Mulk to ayah 10."
+  }'
+```
+
+A booking follows the same rules here as on the page: one free trial for each learner with each teacher, and only times the teacher has open.
+
+<Fields resource="sessions" sent />
+
+## Move one {#move}
+
+Send a new `starts_at` with `PATCH`. The session stays at its time until the other side agrees; meanwhile the new one is in `proposed_times`.
+
+## Cancel one {#cancel}
+
+`DELETE` cancels it for both and tells the other side. The key needs `sessions:delete`.
+
+## Filters {#filters}
+
+<Filters resource="sessions" />
+
+## Fields {#fields}
+
+<Fields resource="sessions" />

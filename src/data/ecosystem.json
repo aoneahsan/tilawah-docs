@@ -1,0 +1,285 @@
+[
+ {
+  "id": "rentparty",
+  "name": "Rent Party",
+  "url": "https://playrentparty.com",
+  "visit": "Rent Party",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play"
+  ],
+  "line": "For a Friday evening: a property-trading game the family can pause and finish another day.",
+  "main": 1
+ },
+ {
+  "id": "lifewell",
+  "name": "LifeWell",
+  "url": "https://lifewellapp.com",
+  "visit": "LifeWell",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play"
+  ],
+  "line": "So the story your aunt told you is still there, with her name on it.",
+  "main": 2
+ },
+ {
+  "id": "native-update",
+  "name": "Native Update",
+  "url": "https://nativeupdate.com",
+  "visit": "Native Update",
+  "runs": [
+   "In your browser",
+   "From npm",
+   "From pub.dev"
+  ],
+  "line": "For whoever builds your mosque’s app: put a mistake right without the store’s queue.",
+  "main": 3
+ },
+ {
+  "id": "aoneahsan-portfolio",
+  "name": "Ahsan Mahmood",
+  "url": "https://aoneahsan.com",
+  "visit": "aoneahsan.com",
+  "runs": [
+   "Lahore, for clients anywhere"
+  ],
+  "line": "The developer who made Tilawah. He builds for clients too.",
+  "main": 4
+ },
+ {
+  "id": "labflow",
+  "name": "LabFlow",
+  "url": "https://labflow.aoneahsan.com",
+  "visit": "LabFlow",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play"
+  ],
+  "line": "For a diagnostic lab: one record, from the sample to the released result.",
+  "main": 5
+ },
+ {
+  "id": "video-controls-plus",
+  "name": "Video Controls Plus",
+  "url": "https://vcpeai.aoneahsan.com",
+  "visit": "Video Controls Plus",
+  "runs": [
+   "In your browser",
+   "Chrome, from the Web Store"
+  ],
+  "line": "Slow a lecture down, loop one passage, and keep notes at the exact second.",
+  "main": 6
+ },
+ {
+  "id": "ztools",
+  "name": "ZTools",
+  "url": "https://ztools.zaions.com",
+  "visit": "ZTools",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play",
+   "Chrome, from the Web Store"
+  ],
+  "line": "More than 500 small tools for the desk work around teaching.",
+  "main": 7
+ },
+ {
+  "id": "windowsweep",
+  "name": "windowsweep",
+  "url": "https://windowsweep.aoneahsan.com",
+  "visit": "windowsweep",
+  "runs": [
+   "Windows",
+   "From npm"
+  ],
+  "line": "Makes room on the laptop everyone shares, and says which folder before it starts.",
+  "main": 8
+ },
+ {
+  "id": "achat",
+  "name": "AchatAI",
+  "url": "https://achat.aoneahsan.com",
+  "visit": "AchatAI",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play"
+  ],
+  "line": "Messages for people you choose, found by username, link or QR code.",
+  "main": 9
+ },
+ {
+  "id": "clearhire",
+  "name": "ClearHire",
+  "url": "https://clearhire.aoneahsan.com",
+  "visit": "ClearHire",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play"
+  ],
+  "line": "A résumé your last school can vouch for, date by date.",
+  "main": 10
+ },
+ {
+  "id": "netcage",
+  "name": "NetCage",
+  "url": "https://netcage.aoneahsan.com",
+  "visit": "NetCage",
+  "runs": [
+   "Android"
+  ],
+  "line": "One hour, one noisy Android app, no internet for it.",
+  "main": 11
+ },
+ {
+  "id": "habitforge",
+  "name": "HabitForge",
+  "url": "https://habitforge.aoneahsan.com",
+  "visit": "HabitForge",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play"
+  ],
+  "line": "A rope that thickens each day you check in. A daily page suits it.",
+  "main": 12
+ },
+ {
+  "id": "empora",
+  "name": "Empora",
+  "url": "https://emporacommerce.com",
+  "visit": "Empora",
+  "runs": [
+   "WordPress, with WooCommerce"
+  ],
+  "line": "For the family shop on WordPress: many small plugins become one.",
+  "main": 13
+ },
+ {
+  "id": "trizlink",
+  "name": "Trizlink",
+  "url": "https://trizlink.com",
+  "visit": "Trizlink",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play"
+  ],
+  "line": "One short link for your class page, with a QR code for the noticeboard.",
+  "main": 14
+ },
+ {
+  "id": "callvault",
+  "name": "CallVault",
+  "url": "https://callvault.aoneahsan.com",
+  "visit": "CallVault",
+  "runs": [
+   "Android"
+  ],
+  "line": "For a phone call you’ll need to hear again. It stays on your Android phone.",
+  "main": 15
+ },
+ {
+  "id": "pregnancypal",
+  "name": "PregnancyPal",
+  "url": "https://pregnancypal.aoneahsan.com",
+  "visit": "PregnancyPal",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play"
+  ],
+  "line": "One record for before, during and after a pregnancy.",
+  "main": 16
+ },
+ {
+  "id": "macleanup",
+  "name": "macleanup",
+  "url": "https://macleanup.aoneahsan.com",
+  "visit": "macleanup",
+  "runs": [
+   "Mac",
+   "From npm"
+  ],
+  "line": "Tidies the Mac you teach from in 28 parts, each explained before it runs.",
+  "main": 18
+ },
+ {
+  "id": "linux-cleanup",
+  "name": "linux-cleanup",
+  "url": "https://linux-cleanup.aoneahsan.com",
+  "visit": "linux-cleanup",
+  "runs": [
+   "Linux",
+   "From npm"
+  ],
+  "line": "Shows what it could remove from a Linux machine before anything goes.",
+  "main": 19
+ },
+ {
+  "id": "waylock",
+  "name": "Waylock",
+  "url": "https://waylock.aoneahsan.com",
+  "visit": "Waylock",
+  "runs": [
+   "Android, in internal testing"
+  ],
+  "line": "Puts a day of visits in order and opens the route in Google Maps. Still in testing.",
+  "main": 20
+ },
+ {
+  "id": "capacitor-auth-manager",
+  "name": "Capacitor Auth Manager",
+  "url": "https://www.npmjs.com/package/capacitor-auth-manager",
+  "visit": "Capacitor Auth Manager",
+  "runs": [
+   "From npm"
+  ],
+  "line": "For people who build apps: Google sign-in, written once.",
+  "main": null
+ },
+ {
+  "id": "eatthis",
+  "name": "Eat This",
+  "url": "https://eatthis.aoneahsan.com",
+  "visit": "Eat This",
+  "runs": [
+   "In your browser",
+   "Android, on Google Play"
+  ],
+  "line": "What to put on the plate after school, and what one serving brings.",
+  "main": null
+ },
+ {
+  "id": "slackvault",
+  "name": "SlackVault",
+  "url": "https://slackvault.aoneahsan.com",
+  "visit": "SlackVault",
+  "runs": [
+   "As a browser extension"
+  ],
+  "line": "The school office’s Slack, kept in a place the school owns.",
+  "main": null
+ },
+ {
+  "id": "smsapp",
+  "name": "SMS App",
+  "url": "https://smsapp.aoneahsan.com",
+  "visit": "SMS App",
+  "runs": [
+   "Android, on Google Play",
+   "In your browser"
+  ],
+  "line": "The lesson moved to Friday. Tell every parent in one go, by text.",
+  "main": null
+ },
+ {
+  "id": "strata-storage",
+  "name": "Strata Storage",
+  "url": "https://stratastorage.aoneahsan.com",
+  "visit": "Strata Storage",
+  "runs": [
+   "In your browser",
+   "From npm"
+  ],
+  "line": "For app builders: one way to store things on web, iOS and Android.",
+  "main": null
+ }
+]

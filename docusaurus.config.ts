@@ -1,199 +1,202 @@
-import 'dotenv/config';
-import {themes as prismThemes} from 'prism-react-renderer';
-import type {Config} from '@docusaurus/types';
+import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-
-// Runs in Node.js — no browser APIs or JSX here.
+import { themes } from 'prism-react-renderer';
+import { withLastmod } from './plugins/site-dates';
+import sitePages from './plugins/site-pages';
+import { APP } from './src/data/platforms';
 
 const SITE_URL = 'https://tilawah-docs.aoneahsan.com';
-const APP_URL = 'https://tilawah.aoneahsan.com';
-const GITHUB_REPO = 'https://github.com/aoneahsan/tilawah-docs';
+const BLOG_PATH = '/whats-new';
+const PERSON = 'https://aoneahsan.com/#person';
+const COMPANY = 'https://zaions.com/#organization';
 
-// Analytics are env-gated: an absent key skips the provider entirely (OFF by default).
-const GA_TRACKING_ID = process.env.GA_TRACKING_ID || '';
-// eslint-disable-next-line no-console
-console.log(`[tilawah-docs] GA4: ${GA_TRACKING_ID ? 'SET' : 'NOT SET (analytics off)'}`);
+/** Analytics stay off unless the build is given an id of the right shape. */
+const gaId = process.env.GA_TRACKING_ID?.trim() ?? '';
+const gtag = /^G-[A-Z0-9]+$/.test(gaId) ? { gtag: { trackingID: gaId, anonymizeIP: true } } : {};
 
 const config: Config = {
-  title: 'Tilawah Docs',
-  tagline: 'Learn the Quran — recorded Tajweed & Tafseer lessons and live one-on-one recitation.',
+  title: 'Tilawah docs',
+  tagline: 'How to learn the Quran with a teacher on Tilawah, how to teach there, and how to connect your own tools.',
   favicon: 'img/favicon.svg',
-
-  future: {
-    v4: true,
-  },
-
   url: SITE_URL,
   baseUrl: '/',
-
   organizationName: 'aoneahsan',
   projectName: 'tilawah-docs',
-
+  // GitHub Pages sends /x on to /x/. With `false`, every address ending in a slash is a 404.
+  trailingSlash: true,
+  future: { v4: true },
   onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
+  onDuplicateRoutes: 'throw',
+  markdown: { format: 'detect', mdx1Compat: { comments: false, admonitions: false, headingIds: true }, hooks: { onBrokenMarkdownLinks: 'throw', onBrokenMarkdownImages: 'throw' } },
+  i18n: { defaultLocale: 'en', locales: ['en'], localeConfigs: { en: { label: 'English', htmlLang: 'en-GB' } } },
 
-  markdown: {
-    mermaid: true,
-    format: 'detect',
-    hooks: {
-      onBrokenMarkdownLinks: 'throw',
+  headTags: [
+    { tagName: 'link', attributes: { rel: 'icon', href: '/favicon.ico', sizes: '32x32' } },
+    {
+      tagName: 'script',
+      attributes: { type: 'application/ld+json' },
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Person',
+            '@id': PERSON,
+            name: 'Ahsan Mahmood',
+            alternateName: ['aoneahsan', 'AOne Ahsan'],
+            url: 'https://aoneahsan.com',
+            jobTitle: 'Founder and developer, Zaions',
+            worksFor: { '@id': COMPANY },
+            sameAs: ['https://github.com/aoneahsan', 'https://www.linkedin.com/in/aoneahsan'],
+          },
+          {
+            '@type': 'Organization',
+            '@id': COMPANY,
+            name: 'Zaions',
+            url: 'https://zaions.com',
+            founder: { '@id': PERSON },
+          },
+          {
+            '@type': 'WebSite',
+            '@id': `${SITE_URL}/#website`,
+            name: 'Tilawah docs',
+            url: `${SITE_URL}/`,
+            inLanguage: 'en-GB',
+            publisher: { '@id': COMPANY },
+            author: { '@id': PERSON },
+            about: { '@type': 'SoftwareApplication', name: 'Tilawah', url: APP },
+          },
+        ],
+      }),
     },
-  },
-
-  i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
-  },
+  ],
 
   presets: [
     [
       'classic',
       {
         docs: {
-          routeBasePath: 'docs',
+          routeBasePath: '/',
           sidebarPath: './sidebars.ts',
-          // docs/PACKAGES.md is the fleet's fixed-path dependency record, never a published page.
-          // `exclude` replaces the defaults, so they are restated.
-          exclude: [
-            '**/_*.{js,jsx,ts,tsx,md,mdx}',
-            '**/_*/**',
-            '**/*.test.{js,jsx,ts,tsx}',
-            '**/__tests__/**',
-            'PACKAGES.md',
-          ],
-          editUrl: `${GITHUB_REPO}/tree/main/`,
           showLastUpdateTime: true,
-          showLastUpdateAuthor: true,
+          onInlineTags: 'throw',
+          exclude: ['PACKAGES.md', 'MANUAL-TASKS.md', 'search-consoles/**', 'story/**'],
         },
         blog: {
-          showReadingTime: true,
+          routeBasePath: 'whats-new',
+          blogTitle: 'What’s new',
+          blogDescription: 'What has changed in Tilawah and in these guides, newest first.',
+          blogSidebarTitle: 'Lately',
+          showReadingTime: false,
+          onInlineAuthors: 'ignore',
+          onInlineTags: 'throw',
+          onUntruncatedBlogPosts: 'throw',
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
-            title: 'Tilawah Docs Blog',
-            description: 'Updates and guides for the Tilawah Quran-learning app.',
-            copyright: `Copyright © ${new Date().getFullYear()} Ahsan Mahmood.`,
+            title: 'What’s new in Tilawah',
+            description: 'What has changed in Tilawah and in these guides, newest first.',
+            language: 'en-GB',
           },
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
         },
-        theme: {
-          customCss: './src/css/custom.css',
-        },
-        ...(GA_TRACKING_ID
-          ? {gtag: {trackingID: GA_TRACKING_ID, anonymizeIP: true}}
-          : {}),
+        pages: false,
+        theme: { customCss: './src/css/custom.css' },
         sitemap: {
-          changefreq: 'weekly',
-          priority: 0.5,
-          ignorePatterns: ['/tags/**'],
-          filename: 'sitemap.xml',
+          lastmod: 'date',
+          changefreq: null,
+          priority: null,
+          ignorePatterns: ['/tags/**', `${BLOG_PATH}/tags/**`, `${BLOG_PATH}/archive/`, `${BLOG_PATH}/authors/**`, '/search/'],
+          createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) =>
+            withLastmod(await defaultCreateSitemapItems(params), BLOG_PATH),
         },
+        ...gtag,
       } satisfies Preset.Options,
     ],
   ],
 
-  themes: [
-    '@docusaurus/theme-mermaid',
-    '@getcanary/docusaurus-theme-search-pagefind',
-  ],
+  plugins: [sitePages({ blogPath: BLOG_PATH })],
 
-  plugins: [
-    // Silence the one known, benign warning: the Canary search theme loads the
-    // pagefind runtime via a dynamic import (webpackIgnore), which the bundler
-    // flags as a "Critical dependency". It's expected for this search setup.
-    function ignoreCanaryPagefindWarning() {
-      return {
-        name: 'ignore-canary-pagefind-warning',
-        configureWebpack() {
-          return {
-            ignoreWarnings: [
-              (warning: Error) =>
-                /Critical dependency: the request of a dependency is an expression/.test(
-                  warning.message || '',
-                ),
-            ],
-          };
-        },
-      };
-    },
+  themes: [
     [
-      '@docusaurus/plugin-client-redirects',
+      '@easyops-cn/docusaurus-search-local',
       {
-        // Redirect moved URLs here (never delete a live URL).
-        redirects: [],
+        hashed: true,
+        language: ['en'],
+        indexPages: false,
+        docsRouteBasePath: '/',
+        blogRouteBasePath: BLOG_PATH,
+        highlightSearchTermsOnTargetPage: true,
+        explicitSearchResultPath: true,
+        searchResultLimits: 8,
       },
     ],
   ],
 
   themeConfig: {
-    image: 'img/logo.svg',
-    colorMode: {
-      defaultMode: 'light',
-      respectPrefersColorScheme: true,
-    },
+    image: 'img/tilawah-share-1200x630.png',
+    colorMode: { defaultMode: 'light', respectPrefersColorScheme: true },
     metadata: [
-      {name: 'keywords', content: 'Quran, Tajweed, Tafseer, Quran learning, recitation, Islamic education'},
+      { name: 'theme-color', content: '#fef6e8', media: '(prefers-color-scheme: light)' },
+      { name: 'theme-color', content: '#1c160b', media: '(prefers-color-scheme: dark)' },
     ],
+    prism: { theme: themes.github, darkTheme: themes.vsDark, additionalLanguages: ['bash', 'php', 'json'] },
     navbar: {
-      title: 'Tilawah',
-      logo: {
-        alt: 'Tilawah logo',
-        src: 'img/logo.svg',
-      },
+      title: 'Tilawah docs',
+      logo: { alt: '', src: 'img/logo.svg', width: 32, height: 32 },
       items: [
-        {
-          type: 'docSidebar',
-          sidebarId: 'docs',
-          position: 'left',
-          label: 'Docs',
-        },
-        {to: '/blog', label: 'Blog', position: 'left'},
-        {to: '/docs/faq', label: 'FAQ', position: 'left'},
-        {
-          href: APP_URL,
-          label: 'Open the app',
-          position: 'right',
-        },
+        { to: '/learn', label: 'Learn', position: 'left' },
+        { to: '/teach', label: 'Teach', position: 'left' },
+        { to: '/developers', label: 'Developers', position: 'left' },
+        { to: '/white-label', label: 'White-label', position: 'left' },
+        { href: `${APP}/apps`, label: 'Get Tilawah', position: 'right' },
+        { href: APP, label: 'Open Tilawah', position: 'right', className: 'navbar-open' },
       ],
     },
+    docs: { sidebar: { hideable: true, autoCollapseCategories: true } },
+    tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 3 },
     footer: {
-      style: 'dark',
       links: [
-        {
-          title: 'Getting started',
-          items: [
-            {label: 'Overview', to: '/docs/getting-started/overview'},
-            {label: 'For students', to: '/docs/getting-started/for-students'},
-            {label: 'For parents', to: '/docs/getting-started/for-parents'},
-            {label: 'For teachers', to: '/docs/getting-started/for-teachers'},
-          ],
-        },
         {
           title: 'Guides',
           items: [
-            {label: 'Courses & enrolment', to: '/docs/guides/courses-enrolment'},
-            {label: 'Booking a live session', to: '/docs/guides/booking-live-session'},
-            {label: 'Quizzes & certificates', to: '/docs/guides/quizzes-certificates'},
-            {label: 'FAQ', to: '/docs/faq'},
+            { label: 'Learn', to: '/learn' },
+            { label: 'Teach', to: '/teach' },
+            { label: 'Your account', to: '/account' },
+            { label: 'Questions', to: '/faq' },
+            { label: 'Get help', to: '/help' },
           ],
         },
         {
-          title: 'More',
+          title: 'Build',
           items: [
-            {label: 'Open the app', href: APP_URL},
-            {label: 'Support the project', href: 'https://aoneahsan.com/payment?project-id=tilawah&project-identifier=com.aoneahsan.tilawah'},
-            {label: 'Blog', to: '/blog'},
-            // Absolute URLs: emitted after MDX compile, invisible to the link checker.
-            {label: 'RSS feed', href: `${SITE_URL}/blog/rss.xml`},
+            { label: 'Developers', to: '/developers' },
+            { label: 'White-label', to: '/white-label' },
+            { label: 'Moving to Tilawah', to: '/moving' },
+            { label: 'What’s new', to: BLOG_PATH },
+          ],
+        },
+        {
+          title: 'Get Tilawah',
+          items: [
+            { label: 'In your browser', href: APP },
+            { label: 'On your home screen', href: `${APP}/apps` },
+            { label: 'Pricing', href: `${APP}/pricing` },
+            { label: 'Privacy Policy', href: `${APP}/privacy` },
+            { label: 'Terms of Service', href: `${APP}/terms` },
+          ],
+        },
+        {
+          title: 'This site',
+          items: [
+            { label: 'About the developer', to: '/about-developer' },
+            { label: 'More from Zaions', to: '/ecosystem' },
+            { label: 'Sitemap', to: '/sitemap' },
+            { label: 'Feed', to: '/feed' },
+            { label: 'llms.txt', href: 'pathname:///llms.txt' },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Tilawah — built by Ahsan Mahmood. Built with Docusaurus.`,
-    },
-    prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
+      copyright: `<a href="https://aoneahsan.com" target="_blank" rel="noopener">developed with love by the Zaions team</a>`,
     },
   } satisfies Preset.ThemeConfig,
 };

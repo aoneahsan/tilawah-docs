@@ -1,0 +1,107 @@
+.more {
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--tl-margin);
+}
+.stage {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+/* Every product is in the page for search engines; the ones out of turn are only hidden. */
+.slide {
+  display: none;
+}
+.slide[data-place='0'] {
+  display: block;
+  order: 0;
+}
+.slide[data-place='1'] {
+  display: block;
+  order: 1;
+}
+.slide[data-place='2'] {
+  display: block;
+  order: 2;
+}
+@media (max-width: 996px) {
+  .stage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .slide[data-place='2'] {
+    display: none;
+  }
+}
+@media (max-width: 640px) {
+  .stage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .slide[data-place='1'] {
+    display: none;
+  }
+}
+.card {
+  display: flex;
+  gap: 1rem;
+  height: 100%;
+  padding: 1.1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  background: var(--ifm-background-surface-color);
+}
+.card img {
+  flex: none;
+}
+.card h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+.card p {
+  margin: 0;
+}
+.card .where {
+  margin-top: 0.35rem;
+}
+.where a,
+.card h3 a,
+.controls a {
+  display: inline-block;
+  padding-block: 0.55rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+.list {
+  display: grid;
+  gap: 0.75rem;
+}
+.views,
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin: 1.25rem 0;
+}
+.controls {
+  margin-bottom: 0;
+}
+.views button,
+.controls button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: var(--ifm-global-radius);
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  cursor: pointer;
+}
+.views button[aria-pressed='true'] {
+  border-color: var(--ifm-color-primary);
+  background: var(--tl-wash);
+  font-weight: 600;
+}

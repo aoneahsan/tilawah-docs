@@ -1,44 +1,47 @@
-# Tilawah Docs
+# Tilawah docs
 
-Public documentation for **Tilawah** — a free, mobile-first Quran-learning app with recorded Tajweed
-& Tafseer lessons and live one-on-one recitation sessions.
+The guides to [Tilawah](https://tilawah.aoneahsan.com), an online Quran school where the record of each lesson is kept.
+They're published at **[tilawah-docs.aoneahsan.com](https://tilawah-docs.aoneahsan.com)**.
 
-- **App:** https://tilawah.aoneahsan.com
-- **Docs:** https://tilawah-docs.aoneahsan.com
-- Built with [Docusaurus](https://docusaurus.io/) (TypeScript). Local search via **pagefind**
-  (built after the site, over the emitted HTML). Package manager: **yarn**.
+| Part | Folder | For |
+|---|---|---|
+| Learn | `docs/learn/` | Learners and parents |
+| Teach | `docs/teach/` | Teachers and schools |
+| Your account | `docs/account/` | Everyone |
+| Developers | `docs/developers/` | The API, webhooks and AI assistants |
+| White-label | `docs/white-label/` | Schools that want Tilawah under their own name |
+| Moving to Tilawah | `docs/moving/` | People coming from another service |
+| What's new | `blog/` | Changes, newest first |
 
-## Develop
+Get Tilawah: [in your browser](https://tilawah.aoneahsan.com) · [on your home screen](https://tilawah.aoneahsan.com/apps)
+
+## Run it
+
+You need Node 26.13.1 or later and Yarn 4.
 
 ```bash
 yarn install
-yarn start      # dev server — NOTE: search is empty in dev (the pagefind index only exists after a build)
+yarn start       # to write; search is empty until you build
+yarn typecheck
+yarn build       # stops on a broken link, a missing title or description, or a page that isn't in the sitemap
+yarn serve       # look at the build as readers get it
 ```
 
-## Build
+Page dates come from Git, so commit a new page before you build.
 
-```bash
-yarn build      # docusaurus build, then `pagefind --site build` to generate the search index
-yarn serve      # verify the real build, including search, at http://localhost:3000
-```
+## Where data comes from
 
-`yarn build` fails on any broken internal link — the build is the link checker.
+| File | From |
+|---|---|
+| `static/openapi.json` | The live API. The reference pages are drawn from it |
+| `src/data/compare-facts.json` | The app's list of other services, each fact with its source and date |
+| `src/data/ecosystem.json` | Our list of products |
 
-## Deploy
+## Help and corrections
 
-Deployment is automated: pushing to `main` triggers `.github/workflows/deploy.yml`, which builds and
-publishes to **GitHub Pages**. The custom domain is set by `static/CNAME`
-(`tilawah-docs.aoneahsan.com`).
+A guide that's wrong: [open an issue](https://github.com/aoneahsan/tilawah-docs/issues). Trouble with Tilawah itself:
+[write to the team](https://tilawah.aoneahsan.com/contact). If you'd like to support the work:
+[aoneahsan.com/payment](https://aoneahsan.com/payment).
 
-One-time owner setup (repo creation, enabling Pages, DNS, branch protection) is in
-[`MANUAL-STEPS.md`](./MANUAL-STEPS.md).
-
-## Contributing & governance
-
-`main` is protected — changes land through a reviewed pull request. See
-[`CONTRIBUTING.md`](./CONTRIBUTING.md).
-
-## Analytics
-
-Analytics are **off by default**. They activate only when the optional `GA_TRACKING_ID` env var is
-set at build time (see `.env.example`). No key ⇒ no analytics script is emitted.
+Made by [Ahsan Mahmood](https://aoneahsan.com) and [Zaions](https://zaions.com).
+[More of what we make](https://tilawah-docs.aoneahsan.com/ecosystem/).

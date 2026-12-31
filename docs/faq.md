@@ -1,73 +1,54 @@
 ---
-title: FAQ
-description: Frequently asked questions about Tilawah — pricing, sign-in, approval, courses, live sessions, children, and more.
-tags: [faq]
+title: Questions people ask
+sidebar_label: Questions
+description: Short answers about cost, children, teachers, timezones, certificates, phones and data on Tilawah, each with a link to the full guide.
+topics: [questions]
 ---
 
-# Frequently asked questions
+## Is Tilawah free? {#free}
 
-### Is Tilawah free?
+For learners and parents, always. Teachers start free and can [move to a plan](./teach/plans.md) when their school grows. What you pay a teacher for lessons is between the two of you.
 
-Yes. Tilawah is free to use — there are no paid plans.
+## Do I need an app? {#app}
 
-### How do I sign in?
+No. It opens in a browser on any phone or computer, and you can [put it on your home screen](./account/index.md#install).
 
-Sign-in is with your **Google account** only. Open the app at
-[tilawah.aoneahsan.com](https://tilawah.aoneahsan.com) and continue with Google.
+## Can my child have an account? {#child}
 
-### Why does my account say it's pending?
+A child has a profile inside yours and never signs in alone. [The page for parents](./learn/family.md) shows how.
 
-Every new account is reviewed and approved by an admin before it can be used. Once approved, you'll
-be able to enrol, learn, and book sessions.
+## Can I ask for a woman teacher? {#woman}
 
-### Can I choose to join as a student or a teacher?
+Yes. It's one of the filters in [the directory](./learn/find-a-teacher.md#filter).
 
-Yes. When you first sign in you pick **Student** or **Teacher**, and an admin confirms your role
-during approval.
+## Are the teachers checked? {#checked}
 
-### Do I have to pay to enrol in a course?
+We don't check qualifications, so we don't say we do. Teachers write their own, and the free trial is where you ask about them.
 
-No. Enrolment is free. Once you enrol, that course's lessons, material, and quizzes unlock for you.
+## My teacher lives in another country. Which time is shown? {#time}
 
-### Can my child use Tilawah?
+Yours first, theirs beside it. [Your timezone](./account/index.md#timezone) is in Settings.
 
-Yes. Tilawah supports children aged 5–12. Parents add a **child profile** from their own account and
-follow each child's progress. See [For parents](./getting-started/for-parents.md).
+## What if I miss a day of revision? {#missed}
 
-### What kind of lessons are there?
+It waits. Nothing resets and no count is broken. [How revision works](./learn/revision.md) has the rest.
 
-Recorded **Tajweed and Tafseer** video lessons that you watch at your own pace, plus extra course
-material (audio and PDFs).
+## Does Tilawah correct my recitation? {#correct}
 
-### Is my progress saved?
+No. Your teacher does, in the lesson and on [the recordings you send](./learn/recordings.md).
 
-Yes. Tilawah remembers which lessons you've completed so you can resume a course where you left off.
+## Will I get an ijazah? {#ijazah}
 
-### How do live sessions work?
+Not from Tilawah. A certificate here says you finished a recorded course. An ijazah comes from a teacher who heard you.
 
-You book a one-on-one recitation session with your course's teacher. Times are shown in **your own
-timezone**, the teacher approves the request, and the session runs over **Google Meet**. See
-[Booking a live session](./guides/booking-live-session.md).
+## Can several teachers share one school? {#school}
 
-### Who approves my live session?
+Yes, on Team, from three teachers. [Each keeps their own learners](./teach/plans.md#team).
 
-Only the **assigned teacher** approves or declines your request. Admins can monitor sessions but do
-not approve on a teacher's behalf.
+## Can I use it with Claude or ChatGPT? {#assistant}
 
-### Do I get a certificate?
+Yes. [Connect an assistant](./developers/assistants.md) and ask it when your next lesson is.
 
-Yes. Completing a course earns you a **completion certificate**, and quizzes are graded
-automatically. See [Quizzes & certificates](./guides/quizzes-certificates.md).
+## Who can see our data? {#data}
 
-### Can I message my teacher?
-
-Yes. Students can message the teacher of a course they're enrolled in, and teachers post
-announcements to their courses. See [Messaging & announcements](./guides/messaging-announcements.md).
-
-### Does Tilawah work on my phone?
-
-Yes. Tilawah is mobile-first and works in the browser and as a mobile app.
-
-### How do I get help or report a problem?
-
-See [Support & contact](./support.md).
+You, and each teacher for the learners they teach. We don't sell it and we run no advertising networks. The [Privacy Policy](https://tilawah.aoneahsan.com/privacy) has it in full, and you can [delete everything](./account/delete.md) yourself.

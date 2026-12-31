@@ -1,0 +1,33 @@
+---
+title: Homework
+description: Read homework set for an account and its children, and mark it done, through the Tilawah API.
+sidebar_position: 3
+topics: [api, homework]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+What a teacher asked for between lessons.
+
+## Calls {#calls}
+
+<Calls resource="homework" />
+
+## Mark it done {#done}
+
+```bash
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "done": true }'
+```
+
+`done` is the only field you can change. Homework with `needs_recording` is finished by [the recording itself](../../learn/recordings.md), which is sent from the Practice page.
+
+## Filters {#filters}
+
+<Filters resource="homework" />
+
+## Fields {#fields}
+
+<Fields resource="homework" />

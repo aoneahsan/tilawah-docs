@@ -1,0 +1,32 @@
+---
+title: Revision
+description: Read which memorised portions are due for revision and on which day through the Tilawah API.
+sidebar_position: 5
+topics: [api, revision, hifz]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Portions a learner has memorised, and the day each comes back. [How revision works](../../learn/revision.md) explains the days.
+
+## Calls {#calls}
+
+<Calls resource="revision" />
+
+For today's list, ask for everything due up to today:
+
+```text
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+```
+
+`passages` are written as numbers: `2:255` is one ayah, `2:1-20` a stretch, and `2:285-3:9` runs from one Surah into the next.
+
+This can only be read. A portion moves when a teacher marks it, or when the learner answers on the revision page.
+
+## Filters {#filters}
+
+<Filters resource="revision" />
+
+## Fields {#fields}
+
+<Fields resource="revision" />
