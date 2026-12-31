@@ -2,6 +2,7 @@
 slug: /learn
 title: Learning with a teacher
 sidebar_label: How a week goes
+sidebar_position: 0
 description: One week on Tilawah from a learner's side, from booking and the lesson to the notes, homework and revision that follow.
 topics: [learning, sessions, revision]
 ---

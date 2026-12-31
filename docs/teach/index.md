@@ -2,6 +2,7 @@
 slug: /teach
 title: Teaching on Tilawah
 sidebar_label: Your studio
+sidebar_position: 0
 description: What a teacher's studio holds, from bookings and notes to hifz grading, recordings, courses, classes and announcements.
 topics: [teaching, studio]
 ---

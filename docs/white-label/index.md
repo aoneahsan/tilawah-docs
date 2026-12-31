@@ -2,6 +2,7 @@
 slug: /white-label
 title: Run Tilawah under your school's name
 sidebar_label: How it works
+sidebar_position: 0
 description: What a white-label licence for Tilawah gives a mosque or school, what we set up, what you bring, and how it differs from buying the product.
 topics: [white-label, licence]
 ---

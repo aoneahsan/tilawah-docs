@@ -96,6 +96,15 @@
   font-family: var(--ifm-heading-font-family);
   font-size: 1.3rem;
 }
+/* Reem Kufi sets its words close; a little more air keeps them apart. */
+:is(h1, h2, h3, h4),
+.navbar__title,
+.footer__title {
+  word-spacing: 0.1em;
+}
+.navbar__brand,
+.navbar__brand:hover,
+.breadcrumbs__link,
 .navbar__link,
 .menu__link,
 .footer__link-item {
@@ -174,6 +183,11 @@
   color: oklch(16.5% 0.022 80);
   font-size: 0.95rem;
   font-weight: 600;
+}
+
+.markdown .button {
+  max-width: 100%;
+  white-space: normal;
 }
 
 /* Tables scroll inside themselves; the page never does. */

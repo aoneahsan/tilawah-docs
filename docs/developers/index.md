@@ -2,6 +2,7 @@
 slug: /developers
 title: Connect your own tools
 sidebar_label: Overview
+sidebar_position: 0
 description: What the Tilawah API, webhooks and assistant connection can do, what they never show, and a first request you can run in two minutes.
 topics: [api, developers]
 ---

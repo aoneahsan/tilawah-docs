@@ -88,6 +88,7 @@ const config: Config = {
           blogDescription: 'What has changed in Tilawah and in these guides, newest first.',
           blogSidebarTitle: 'Lately',
           showReadingTime: false,
+          showLastUpdateTime: true,
           onInlineAuthors: 'ignore',
           onInlineTags: 'throw',
           onUntruncatedBlogPosts: 'throw',
@@ -142,7 +143,7 @@ const config: Config = {
     prism: { theme: themes.github, darkTheme: themes.vsDark, additionalLanguages: ['bash', 'php', 'json'] },
     navbar: {
       title: 'Tilawah docs',
-      logo: { alt: '', src: 'img/logo.svg', width: 32, height: 32 },
+      logo: { alt: '', src: 'img/logo.svg', srcDark: 'img/logo-dark.svg', width: 32, height: 32 },
       items: [
         { to: '/learn', label: 'Learn', position: 'left' },
         { to: '/teach', label: 'Teach', position: 'left' },
