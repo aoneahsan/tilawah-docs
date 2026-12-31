@@ -1,7 +1,7 @@
 ---
 title: Reminders and notifications
 sidebar_label: Reminders
-description: What Tilawah tells you and when, by email and in your inbox on the site, and how to turn each one off.
+description: What Tilawah tells you and when, by email and in your inbox on the site, and how to turn each one off. The Sunday email is off until you ask for it.
 sidebar_position: 9
 topics: [notifications, reminders, email]
 ---

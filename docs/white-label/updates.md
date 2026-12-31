@@ -1,6 +1,6 @@
 ---
 title: Updates and renewals
-description: What an update to a white-label Tilawah contains, how long updates last, how to renew them, and what happens if you don't.
+description: What an update to a white-label Tilawah contains, how long updates last, how to renew them, and what happens if you don't. The site itself keeps running.
 sidebar_position: 2
 topics: [white-label, updates]
 ---

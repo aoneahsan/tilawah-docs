@@ -1,7 +1,8 @@
 ---
 title: Connect Claude, ChatGPT, Claude Code or Cursor
+title_meta: Connect Claude, ChatGPT or Cursor
 sidebar_label: AI assistants
-description: Let an AI assistant look up your lessons, homework and revision, choose what it may do, and stop it whenever you like.
+description: Let an AI assistant look up your lessons, homework and revision, choose what it may do, and stop it whenever you like. One address works for all four.
 sidebar_position: 4
 topics: [assistants, mcp, claude, chatgpt]
 ---

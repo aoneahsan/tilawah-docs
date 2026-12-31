@@ -1,7 +1,7 @@
 ---
 title: "Sabaq, Sabqi and Manzil: how revision works"
 sidebar_label: Hifz and revision
-description: How Tilawah brings memorised portions back after 1, 3, 7, 14, 30 and 90 days, what happens when one slips, and how to do today's list.
+description: How Tilawah brings memorised portions back after 1, 3, 7, 14, 30 and 90 days, what happens when one slips, and how to do today's list. With an example.
 sidebar_position: 3
 topics: [hifz, revision, sabaq, manzil]
 ---

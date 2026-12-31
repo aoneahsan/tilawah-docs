@@ -3,7 +3,7 @@ slug: /moving
 title: Moving to Tilawah from another service
 sidebar_label: Before you move
 sidebar_position: 0
-description: What to copy from the service you use now, how hifz, bookings and learners get into Tilawah, and a page for each of 24 services.
+description: What to copy from the service you use now, how hifz, bookings and learners get into Tilawah, and a page for each of 24 services. With what stays behind.
 topics: [moving, comparison]
 ---
 

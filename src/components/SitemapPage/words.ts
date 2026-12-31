@@ -6,10 +6,11 @@ import { translate } from '@docusaurus/Translate';
 export function sitemapWords() {
   return {
     title: translate({ id: 'docs.sitemap.title', message: 'Sitemap' }),
+    tab: translate({ id: 'docs.sitemap.tab', message: 'Every guide, on one page' }),
     metaDescription: translate({
       id: 'docs.sitemap.meta.description',
       message:
-        'Every guide to Tilawah in one place, with a search: learning, teaching, your account, the API and what has changed.',
+        'Every guide to Tilawah on one page, with a search: learning, teaching, your account, the API, white-label, moving from other services and what is new.',
     }),
     intro: translate({
       id: 'docs.sitemap.intro',

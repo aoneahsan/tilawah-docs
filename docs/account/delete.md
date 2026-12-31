@@ -1,7 +1,7 @@
 ---
 title: Delete your account or a child's profile
 sidebar_label: Delete your data
-description: How to delete everything, or one child's profile, what goes at once, what goes within 30 days and what the law makes us keep.
+description: How to delete everything, or one child's profile, what goes at once, what goes within 30 days and what the law makes us keep. With or without signing in.
 sidebar_position: 3
 topics: [privacy, deletion]
 ---

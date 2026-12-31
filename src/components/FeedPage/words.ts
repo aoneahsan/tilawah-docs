@@ -6,9 +6,10 @@ import { translate } from '@docusaurus/Translate';
 export function feedWords() {
   return {
     title: translate({ id: 'docs.feed.title', message: 'Feed' }),
+    tab: translate({ id: 'docs.feed.tab', message: 'Feed of new posts' }),
     metaDescription: translate({
       id: 'docs.feed.meta.description',
-      message: 'What has changed in Tilawah and in these guides, newest first, with an address your feed reader can follow.',
+      message: 'New posts about Tilawah and these guides, newest first. Read them here, or copy the address into your feed reader and let each new one come to you.',
     }),
     intro: translate({ id: 'docs.feed.intro', message: 'What has changed, newest first.' }),
     rssHeading: translate({ id: 'docs.feed.rss.heading', message: 'Follow by RSS' }),

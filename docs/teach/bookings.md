@@ -1,6 +1,6 @@
 ---
 title: Bookings and group classes
-description: Accept a request, suggest another time, pause a weekly learner, and open a class with one time and one link for everyone.
+description: Accept a request, suggest another time, pause a weekly learner, and open a class with one time and one link for everyone. With what each family sees.
 sidebar_position: 2
 topics: [bookings, sessions, group classes]
 ---

@@ -1,7 +1,7 @@
 ---
 title: Your learners, their homework and recordings
 sidebar_label: Learners and recordings
-description: See who's due for revision, set homework between lessons, answer a recording at the exact second, and send one note to everyone.
+description: See who's due for revision, set homework between lessons, answer a recording at the exact second, and send one note to everyone. All from the studio.
 sidebar_position: 4
 topics: [learners, homework, recordings, announcements]
 ---

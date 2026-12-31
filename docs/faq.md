@@ -1,7 +1,7 @@
 ---
 title: Questions people ask
 sidebar_label: Questions
-description: Short answers about cost, children, teachers, timezones, certificates, phones and data on Tilawah, each with a link to the full guide.
+description: Short answers about cost, children, teachers, timezones, certificates, phones and data on Tilawah, each with a link to the full guide. Start here.
 topics: [questions]
 ---
 

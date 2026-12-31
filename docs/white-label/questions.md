@@ -1,7 +1,7 @@
 ---
 title: White-label questions
 sidebar_label: Questions
-description: Answers for schools about data, other licensees, moving existing learners, taking fees and leaving a white-label Tilawah.
+description: Answers for schools about data, other licensees, moving existing learners, taking fees and leaving a white-label Tilawah. Write to us if yours is missing.
 sidebar_position: 4
 topics: [white-label, questions]
 ---

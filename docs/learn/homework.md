@@ -1,6 +1,7 @@
 ---
 title: Homework
-description: Where homework appears, when it's due in your own timezone, and how it gets marked as done.
+title_meta: Homework from your teacher
+description: Where homework appears, when it's due in your own timezone, and how it gets marked as done. With what your teacher sees, and what late homework looks like.
 sidebar_position: 6
 topics: [homework]
 ---

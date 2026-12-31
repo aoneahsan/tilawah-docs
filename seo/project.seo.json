@@ -1,0 +1,231 @@
+{
+  "id": "tilawah",
+  "name": "Tilawah",
+  "alternateNames": ["Tilawah app"],
+  "kind": "product",
+  "tagline": "A little more Quran, every week.",
+  "definition": "Tilawah is an online Quran school run by its teachers: learners and parents choose a teacher, recite live each week, and keep a record of what holds and what to revise.",
+  "description": "Online Quran school run by its teachers. Choose a teacher, recite live on Google Meet in your own timezone, and keep hifz and revision in one place.",
+  "primaryKeyword": "online quran school",
+  "secondaryKeywords": [
+    "online quran teacher",
+    "learn quran online",
+    "hifz tracker",
+    "quran revision schedule",
+    "quran classes for kids online"
+  ],
+  "audience": "People learning the Quran, parents who want to follow a child’s progress, and the teachers who hear them recite.",
+  "category": "EducationalApplication",
+  "platforms": ["Web browser"],
+  "pages": {
+    "pricing": "/pricing",
+    "features": "/how-it-works",
+    "download": "/apps",
+    "about": "/about",
+    "ecosystem": "/ecosystem",
+    "changelog": "https://tilawah-docs.aoneahsan.com/whats-new/",
+    "compare": "/compare",
+    "faq": "/"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "Everything for learners and parents; for a teacher, up to 30 courses, 30 active learners and 30 live sessions a month"
+    },
+    {
+      "name": "Pro",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "Unlimited courses and live sessions, up to 300 active learners"
+    },
+    {
+      "name": "Team",
+      "price": 8.99,
+      "currency": "USD",
+      "unit": "month per teacher, from 3 teachers",
+      "includes": "Unlimited courses, learners and live sessions for a school"
+    }
+  ],
+  "releaseDate": "2026-12-24",
+  "version": "2.2.0",
+  "themeColor": "#fbf9ef",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": ["https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan"]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/app-512.png",
+    "og": "/share/tilawah.png",
+    "screenshots": ["/pwa/screen-wide.png", "/pwa/screen-narrow.png"]
+  },
+  "alternatives": [
+    {
+      "name": "TutorBird",
+      "comparePath": "/compare/tutorbird",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Teachworks",
+      "comparePath": "/compare/teachworks",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "TutorCruncher",
+      "comparePath": "/compare/tutorcruncher",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Wise",
+      "comparePath": "/compare/wise",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Classcard",
+      "comparePath": "/compare/classcard",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Teach ’n Go",
+      "comparePath": "/compare/teach-n-go",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "DreamClass",
+      "comparePath": "/compare/dreamclass",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Oases Online",
+      "comparePath": "/compare/oases-online",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Sabaq",
+      "comparePath": "/compare/sabaq",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "QuranRecord",
+      "comparePath": "/compare/quranrecord",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Muntazim",
+      "comparePath": "/compare/muntazim",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "SchoolCues",
+      "comparePath": "/compare/schoolcues",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Qutor",
+      "comparePath": "/compare/qutor",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Tarteel",
+      "comparePath": "/compare/tarteel",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Quranly",
+      "comparePath": "/compare/quranly",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Bayyinah TV",
+      "comparePath": "/compare/bayyinah-tv",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "eQuranSchool",
+      "comparePath": "/compare/equranschool",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Quran for Kids",
+      "comparePath": "/compare/quran-for-kids",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Super Muslim",
+      "comparePath": "/compare/super-muslim",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Quran Sheikh",
+      "comparePath": "/compare/quran-sheikh",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Tarteele Quran",
+      "comparePath": "/compare/tarteele-quran",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Noor Academy",
+      "comparePath": "/compare/noor-academy",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Al-Kunuz",
+      "comparePath": "/compare/al-kunuz",
+      "factsCheckedOn": "2026-12-31"
+    },
+    {
+      "name": "Riwaq Al Quran",
+      "comparePath": "/compare/riwaq-al-quran",
+      "factsCheckedOn": "2026-12-31"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free for learners and parents; teachers from $0",
+      "source": "/pricing",
+      "checkedOn": "2026-12-31"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/login",
+    "/onboarding",
+    "/dashboard",
+    "/studio",
+    "/admin",
+    "/oauth",
+    "/two-step",
+    "/auth",
+    "/quran",
+    "/search"
+  ],
+  "locales": ["en"],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://tilawah.aoneahsan.com",
+      "indexNowKey": "828e7f58ba0b442a1ab25347f3cc61d9",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://tilawah-docs.aoneahsan.com",
+      "indexNowKey": "b43f40501c3c0b2882ed547ccd5d7a32",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-31"
+}

@@ -1,6 +1,6 @@
 ---
 title: Open your school
-description: Set up a teacher's profile, weekly hours and a meeting link in one evening, so families can find you and book a free trial.
+description: Set up a teacher's profile, weekly hours and a meeting link in one evening, so families can find you and book a free trial. Nobody has to approve you.
 sidebar_position: 1
 topics: [teaching, profile, availability]
 ---

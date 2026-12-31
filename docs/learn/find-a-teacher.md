@@ -1,6 +1,7 @@
 ---
 title: Find a teacher
-description: Filter teachers by subject, language and whether they are a woman or a man, then book one free trial lesson to hear how they teach.
+title_meta: Find a teacher and book a trial
+description: Filter teachers by subject, language and whether they are a woman or a man, then book one free trial lesson to hear how they teach. With what to ask them.
 sidebar_position: 1
 topics: [teachers, booking, free trial]
 ---

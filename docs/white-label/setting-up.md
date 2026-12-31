@@ -1,7 +1,7 @@
 ---
 title: Setting up your own Tilawah
 sidebar_label: Setting up
-description: What to send us for a white-label Tilawah, how your domain is connected, what you check before it opens, and who does each part.
+description: What to send us for a white-label Tilawah, how your domain is connected, what you check before it opens, and who does each part. In four short steps.
 sidebar_position: 1
 topics: [white-label, domain, branding]
 ---

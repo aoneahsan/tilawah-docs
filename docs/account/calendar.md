@@ -1,6 +1,7 @@
 ---
 title: Your calendar
-description: Show your Tilawah sessions in Google Calendar, Apple Calendar or Outlook with one private link that keeps itself up to date.
+title_meta: Your lessons in your own calendar
+description: Show your Tilawah sessions in Google Calendar, Apple Calendar or Outlook with one private link that keeps itself up to date. Make a new link at any time.
 sidebar_position: 2
 topics: [calendar, sessions]
 ---

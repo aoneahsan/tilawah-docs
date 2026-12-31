@@ -1,7 +1,7 @@
 ---
 title: Follow your children's lessons
 sidebar_label: For parents
-description: Add a child, choose what a teacher can see, follow sessions, homework and hifz on one page, and get a short report on Sundays.
+description: Add a child, choose what a teacher can see, follow sessions, homework and hifz on one page, and get a short report on Sundays. A child never signs in alone.
 sidebar_position: 8
 topics: [parents, children, family]
 ---

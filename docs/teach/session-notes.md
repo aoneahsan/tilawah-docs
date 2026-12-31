@@ -1,7 +1,7 @@
 ---
 title: Write notes, or say them
 sidebar_label: Session notes
-description: Mark each ayah held or to repeat after a lesson, set homework, or talk for a minute and let Tilawah write it down for you to check.
+description: Mark each ayah held or to repeat after a lesson, set homework, or talk for a minute and let Tilawah write it down for you to check. Families read it.
 sidebar_position: 3
 topics: [session notes, hifz, homework, spoken notes]
 ---

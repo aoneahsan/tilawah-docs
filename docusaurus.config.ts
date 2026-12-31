@@ -85,7 +85,7 @@ const config: Config = {
         blog: {
           routeBasePath: 'whats-new',
           blogTitle: 'What’s new',
-          blogDescription: 'What has changed in Tilawah and in these guides, newest first.',
+          blogDescription: 'What has changed in Tilawah and in these guides, newest first. New parts, new pages and new articles, each with a link to the guide that explains it.',
           blogSidebarTitle: 'Lately',
           showReadingTime: false,
           showLastUpdateTime: true,

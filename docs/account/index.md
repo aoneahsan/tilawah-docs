@@ -1,9 +1,10 @@
 ---
 slug: /account
 title: Your account
+title_meta: Your account and settings
 sidebar_label: Settings and timezone
 sidebar_position: 0
-description: Sign in with Google, put Tilawah on your home screen, set your timezone and text size, and choose what reaches you.
+description: Sign in with Google, put Tilawah on your home screen, set your timezone and text size, and choose what reaches you. With a link to each longer guide.
 topics: [account, settings, timezone]
 ---
 

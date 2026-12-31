@@ -1,7 +1,8 @@
 ---
 title: Read, listen and test yourself in the Quran reader
+title_meta: Read, listen and recite in the Quran reader
 sidebar_label: The Quran reader
-description: Read the Uthmani text with tajweed colours, put a few ayahs on repeat, cover the words to recite from memory, and keep your place.
+description: Read the Uthmani text with tajweed colours, put a few ayahs on repeat, cover the words to recite from memory, and keep your place. It works on a phone.
 sidebar_position: 4
 topics: [quran, tajweed, memorising]
 ---

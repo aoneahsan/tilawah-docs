@@ -1,6 +1,6 @@
 ---
 title: New guides, for a new Tilawah
-description: Tilawah has been written again from the start, and these guides with it. What you can read here, and where to begin.
+description: Tilawah has been written again from the start, and these guides with it. What you can read here, and where to begin. A first page for each reader.
 slug: new-guides
 date: 2026-12-31
 authors: [{ name: The Tilawah team }]

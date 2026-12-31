@@ -1,6 +1,7 @@
 ---
 title: Get help
-description: What to try when a session link, the microphone, a recording or sign-in fails, and how to write to the Tilawah team.
+title_meta: Get help with a lesson or sign-in
+description: What to try when a session link, the microphone, a recording or sign-in fails, and how to write to the Tilawah team. We answer within seven days.
 topics: [help, contact]
 ---
 

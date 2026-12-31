@@ -1,7 +1,7 @@
 ---
 title: Recorded courses, quizzes and certificates
 sidebar_label: Courses and certificates
-description: Join a recorded course, keep your notes beside each lesson, take the quiz as often as you like, and check whether a certificate is real.
+description: Join a recorded course, keep your notes beside each lesson, take the quiz as often as you like, and check whether a certificate is real. Joining is free.
 sidebar_position: 7
 topics: [courses, quizzes, certificates]
 ---

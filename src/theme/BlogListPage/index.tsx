@@ -1,5 +1,5 @@
 /**
- * Ejected from @docusaurus/theme-classic 3.10.2 for one change: the blog list draws no <h1> of its own, so
+ * Ejected from @docusaurus/theme-classic 3.10.2 for its title in the tab and one change: the blog list draws no <h1> of its own, so
  * `BlogListPageContent` opens with a header holding the blog's title as the page's one <h1> and its description below.
  * Wrapping cannot place it inside the blog layout, and the shared components it could wrap also draw the tag pages,
  * which have their own <h1>. Everything else is the theme's code as ejected; recheck it on every Docusaurus upgrade.
@@ -7,6 +7,7 @@
 import React, {type ReactNode} from 'react';
 import clsx from 'clsx';
 
+import {translate} from '@docusaurus/Translate';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {
   PageMetadata,
@@ -26,9 +27,9 @@ function BlogListPageMetadata(props: Props): ReactNode {
   const {
     siteConfig: {title: siteTitle},
   } = useDocusaurusContext();
-  const {blogDescription, blogTitle, permalink} = metadata;
+  const {blogDescription, permalink} = metadata;
   const isBlogOnlyMode = permalink === '/';
-  const title = isBlogOnlyMode ? siteTitle : blogTitle;
+  const title = isBlogOnlyMode ? siteTitle : translate({id: 'docs.news.tab', message: 'What’s new in Tilawah'});
   return (
     <>
       <PageMetadata title={title} description={blogDescription} />

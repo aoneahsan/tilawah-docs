@@ -1,6 +1,6 @@
 ---
 title: Two-step sign-in
-description: Add a six-digit code from your phone to Google sign-in, keep recovery codes, and get back in when you've lost the phone.
+description: Add a six-digit code from your phone to Google sign-in, keep recovery codes, and get back in when you've lost the phone. Optional for you, and worth it.
 sidebar_position: 1
 topics: [security, two-step sign-in, recovery codes]
 ---

@@ -1,7 +1,7 @@
 ---
 title: Join, move or cancel a session
 sidebar_label: Your sessions
-description: Where the meeting link appears, how to ask for another time, how to cancel one lesson or a weekly time, and where the notes are.
+description: Where the meeting link appears, how to ask for another time, how to cancel one lesson or a weekly time, and where the notes are. For learners and parents.
 sidebar_position: 2
 topics: [sessions, booking, timezone]
 ---

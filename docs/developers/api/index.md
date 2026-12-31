@@ -2,7 +2,7 @@
 slug: /developers/api
 title: How the API works
 sidebar_label: API basics
-description: The address, permissions, paging, safe retries, limits and error codes shared by every resource in the Tilawah API.
+description: The address, permissions, paging, safe retries, limits and error codes shared by every resource in the Tilawah API. Read it once before you start.
 sidebar_position: 2
 topics: [api, errors, limits]
 ---

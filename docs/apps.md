@@ -1,7 +1,8 @@
 ---
 slug: /apps
 title: Get Tilawah
-description: Where Tilawah runs today, how to put it on a phone or computer, and where its API and guides are.
+title_meta: Get Tilawah on your phone or computer
+description: Where Tilawah runs today, how to put it on a phone or computer, and where its API and guides are. With the steps for Android, iPhone and a computer.
 topics: [install, start]
 ---
 

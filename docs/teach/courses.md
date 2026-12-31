@@ -1,7 +1,7 @@
 ---
 title: Record a course and add a quiz
 sidebar_label: Courses and quizzes
-description: Turn what you repeat every week into a course of videos, recordings and sheets, with a quiz at the end and a certificate for finishing.
+description: Turn what you repeat every week into a course of videos, recordings and sheets, with a quiz at the end and a certificate for finishing. In steps.
 sidebar_position: 5
 topics: [courses, quizzes, certificates]
 ---

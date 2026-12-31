@@ -1,7 +1,7 @@
 ---
 title: Send your teacher a recording
 sidebar_label: Recordings
-description: Record a portion between lessons or upload one from your phone, and read your teacher's answer at the second where it belongs.
+description: Record a portion between lessons or upload one from your phone, and read your teacher's answer at the second where it belongs. It never replaces the lesson.
 sidebar_position: 5
 topics: [practice, recordings, homework]
 ---
