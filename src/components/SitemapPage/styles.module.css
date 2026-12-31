@@ -182,7 +182,7 @@
 
 .tag {
   padding: 0.125rem 0.625rem;
-  border-radius: 999px;
+  border-radius: var(--ifm-global-radius);
   background: color-mix(in srgb, var(--ifm-color-primary) 14%, transparent);
   font-size: 0.8125rem;
   font-weight: 600;

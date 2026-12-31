@@ -1,6 +1,7 @@
 /** Build the long AEO document from the guide pages Docusaurus actually rendered. */
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { pageUrl } from './site-dates';
 import type { SitePage, SitePagesData } from './site-pages';
 
 function decode(html: string): string {
@@ -52,7 +53,7 @@ export async function writeLlmsFull(
     ...data.posts,
   ];
   const chunks = await Promise.all(pages.map(async (page) => {
-    const url = new URL(page.permalink, siteUrl);
+    const url = pageUrl(page.permalink, siteUrl);
     const route = base && url.pathname.startsWith(`${base}/`)
       ? url.pathname.slice(base.length)
       : url.pathname;

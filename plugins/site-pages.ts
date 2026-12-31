@@ -11,7 +11,7 @@ import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/
 import { writeLlmsFull } from './llms-full';
 import { assertNoLocalPaths } from './local-paths';
 import { writeRootFeed } from './root-feed';
-import { routeKey } from './site-dates';
+import { pageUrl, routeKey } from './site-dates';
 
 /** One page as its `/sitemap` card shows it: its own title, description and tag labels. */
 export interface SitePage {
@@ -187,7 +187,7 @@ function topicsOf(frontMatter: object): string[] {
 
 /** `/llms.txt`: every page once, in the sidebar's order, with its own description. */
 function llmsIndex(data: SitePagesData, siteUrl: string, tagline: string): string {
-  const line = (page: SitePage) => `- [${page.title}](${new URL(page.permalink, siteUrl).href}): ${page.description}`;
+  const line = (page: SitePage) => `- [${page.title}](${pageUrl(page.permalink, siteUrl).href}): ${page.description}`;
   return [
     '# Tilawah docs',
     '',

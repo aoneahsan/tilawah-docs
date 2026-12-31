@@ -133,7 +133,7 @@
   min-height: 2.75rem;
   padding: 0.5rem 1.25rem;
   border: 2px solid var(--ifm-color-primary);
-  border-radius: 999px;
+  border-radius: var(--ifm-global-radius);
   font: inherit;
   font-weight: 700;
   cursor: pointer;

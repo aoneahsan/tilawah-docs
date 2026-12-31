@@ -5,6 +5,11 @@ export function routeKey(pathname: string): string {
   return pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
 }
 
+/** A page's whole address, with the slash GitHub Pages serves it under. */
+export function pageUrl(permalink: string, siteUrl: string): URL {
+  return new URL(`${permalink.replace(/\/+$/, '')}/`, siteUrl);
+}
+
 /**
  * Gives every sitemap address a true date. A page git can date keeps it; a page that lists others takes the newest date
  * of what it lists: `/sitemap` every page, `/feed` and the blog's list the posts, any other the pages under it.
