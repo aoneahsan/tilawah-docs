@@ -2742,38 +2742,28 @@ For a Friday evening: a property-trading game the family can pause and finish an
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/rentparty/](https://tilawah-docs.aoneahsan.com/ecosystem/rentparty/)
 
-Rent Party is a property-trading game a family can pause and finish days later, on one phone or online.
+A board game that waits for you. In Rent Party you buy streets and collect rent, stop when somebody has to go to bed, and finish it days later.
 
 On this page
 Rent Party
-For a Friday evening: a property-trading game the family can pause and finish another day.
+What do we play when lessons are over?
 
-### What it does​
+A board game that waits for you. In Rent Party you buy streets and collect rent, stop when somebody has to go to bed, and finish it days later. One phone can go round the table, or CPU characters fill the empty chairs. A cousin in another city joins an online room with its code. The app works out rent, auctions and mortgages, so nobody has to be the bank.
 
-- It is a property-trading game you can pause and finish days later.
+### Good to know​
 
-- Pass one phone around the table, or play against CPU characters.
-
-- Friends elsewhere join an online room with its code.
-
-- Auctions, rent, building and mortgages are worked out for you.
-
-- You can start a game in your browser without an account.
+You can start in a browser without an account.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play
 
 Visit Rent Party
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- LifeWell: So the story your aunt told you is still there, with her name on it.
-
-- Native Update: For whoever builds your mosque’s app: put a mistake right without the store’s queue.
-
-- Ahsan Mahmood: The developer who made Tilawah. He builds for clients too.
+LifeWell · Native Update · Ahsan Mahmood
 
 Last updated on Dec 31, 2026
 
@@ -2781,38 +2771,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/lifewell/](https://tilawah-docs.aoneahsan.com/ecosystem/lifewell/)
 
-LifeWell gives each person who matters a page of their own, with photos, notes and a family tree across generations.
+On a page of that person's own. LifeWell gives everybody who matters to you a page, and keeps notes and photos under the right person and day.
 
 On this page
 LifeWell
-So the story your aunt told you is still there, with her name on it.
+Where do I write down who taught my teacher?
 
-### What it does​
+On a page of that person's own. LifeWell gives everybody who matters to you a page, and keeps notes and photos under the right person and day. A family with three generations of reciters can put them in one tree and note who taught whom. Health and life stages can be kept as well, and they stay hidden until you ask for them.
 
-- Each person who matters gets a page of their own.
+### Good to know​
 
-- The family tree grows across generations.
-
-- Photos and notes stay with the people and days they belong to.
-
-- Health, mind and life stages are there only if you want them.
-
-- It runs on the web and on Android, and you can export what you keep.
+You can export everything you keep.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play
 
 Visit LifeWell
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Native Update: For whoever builds your mosque’s app: put a mistake right without the store’s queue.
-
-- Ahsan Mahmood: The developer who made Tilawah. He builds for clients too.
-
-- LabFlow: For a diagnostic lab: one record, from the sample to the released result.
+Native Update · Ahsan Mahmood · LabFlow
 
 Last updated on Dec 31, 2026
 
@@ -2820,38 +2800,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/native-update/](https://tilawah-docs.aoneahsan.com/ecosystem/native-update/)
 
-Native Update sends a signed fix to copies of a mobile app already installed, to a few people first, and can roll it back.
+Send the changed part as a signed update. Native Update delivers it to the copies people have already installed.
 
 On this page
 Native Update
-For whoever builds your mosque’s app: put a mistake right without the store’s queue.
+How do I fix my app without a store release?
 
-### What it does​
+Send the changed part as a signed update. Native Update delivers it to the copies people have already installed. Give it to a small percentage of people first and watch. If it was a mistake, roll it back. It works with Capacitor, React Native, Flutter and Android.
 
-- It sends a signed fix to the copies of your app already installed.
+### Good to know​
 
-- A release can go to a percentage of people first.
-
-- A bad release can be rolled back.
-
-- It covers Capacitor, React Native, Flutter and Android.
-
-- Every feature is on the Free plan.
+Every feature is on its Free plan. If you came here for our API, this is the same maker's tool for shipping your own app.
 
 ### Where it runs​
 
 In your browser · From npm · From pub.dev
 
 Visit Native Update
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Ahsan Mahmood: The developer who made Tilawah. He builds for clients too.
-
-- LabFlow: For a diagnostic lab: one record, from the sample to the released result.
-
-- Video Controls Plus: Slow a lecture down, loop one passage, and keep notes at the exact second.
+Ahsan Mahmood · LabFlow · Video Controls Plus
 
 Last updated on Dec 31, 2026
 
@@ -2859,38 +2829,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/](https://tilawah-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/)
 
-Ahsan Mahmood is the full-stack developer in Lahore who made Tilawah. He builds web apps, Android apps and extensions for clients.
+Yes. Ahsan Mahmood is a full-stack developer in Lahore who takes on client work from anywhere.
 
 On this page
 Ahsan Mahmood
-The developer who made Tilawah. He builds for clients too.
+Can I hire the person who made Tilawah?
 
-### What it does​
+Yes. Ahsan Mahmood is a full-stack developer in Lahore who takes on client work from anywhere. He builds web apps, Android apps and browser extensions, and has more than eight years of shipped work behind him. You get the repository with its full history, and bugs found in the first thirty days are fixed at no charge.
 
-- He is a full-stack developer in Lahore who works with clients worldwide.
+### Good to know​
 
-- He builds web apps, Android apps and browser extensions.
-
-- He has more than eight years of shipped work behind him.
-
-- He hands over the repository with its full history.
-
-- Bugs found in the first thirty days are fixed at no charge.
+If you only want Tilawah under your school's name, white-label is the shorter way.
 
 ### Where it runs​
 
 Lahore, for clients anywhere
 
 Visit aoneahsan.com
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- LabFlow: For a diagnostic lab: one record, from the sample to the released result.
-
-- Video Controls Plus: Slow a lecture down, loop one passage, and keep notes at the exact second.
-
-- ZTools: More than 500 small tools for the desk work around teaching.
+LabFlow · Video Controls Plus · ZTools
 
 Last updated on Dec 31, 2026
 
@@ -2898,38 +2858,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/labflow/](https://tilawah-docs.aoneahsan.com/ecosystem/labflow/)
 
-LabFlow follows a patient’s sample from the order to the released result, with a second person approving every result.
+A record of who approved what. LabFlow follows a patient's sample from the order to the result, and a second person approves each result before it goes out.
 
 On this page
 LabFlow
-For a diagnostic lab: one record, from the sample to the released result.
+What does a lab need that a spreadsheet can't give?
 
-### What it does​
+A record of who approved what. LabFlow follows a patient's sample from the order to the result, and a second person approves each result before it goes out. A corrected result becomes a new version, and the first one stays where it was. A critical result can't be released until somebody has recorded who was told.
 
-- It follows a patient's sample from the order to the released result.
+### Good to know​
 
-- A second person approves each result before it is released.
-
-- A corrected result becomes a new version, and the earlier one stays released.
-
-- A critical result cannot be released without a recorded escalation.
-
-- A share opens one frozen report, has an expiry and can be revoked.
+A shared report is one frozen copy with an end date, and you can take it back.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play
 
 Visit LabFlow
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Video Controls Plus: Slow a lecture down, loop one passage, and keep notes at the exact second.
-
-- ZTools: More than 500 small tools for the desk work around teaching.
-
-- windowsweep: Makes room on the laptop everyone shares, and says which folder before it starts.
+Video Controls Plus · ZTools · windowsweep
 
 Last updated on Dec 31, 2026
 
@@ -2937,38 +2887,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/video-controls-plus/](https://tilawah-docs.aoneahsan.com/ecosystem/video-controls-plus/)
 
-Video Controls Plus slows a web video down, loops one passage and keeps notes at the exact second, in your browser.
+Slow it down and write as it plays. With Video Controls Plus, each note remembers the moment of the video it belongs to.
 
 On this page
 Video Controls Plus
-Slow a lecture down, loop one passage, and keep notes at the exact second.
+How do I take notes on a long lecture?
 
-### What it does​
+Slow it down and write as it plays. With Video Controls Plus, each note remembers the moment of the video it belongs to. Mark two points and that passage repeats until you've understood it, much as the A–B loop does in our reader. Speed goes from 0.1 to 16 times, and quiet sound can be raised up to 400 per cent.
 
-- It changes the speed of a web video from 0.1 to 16 times.
+### Good to know​
 
-- It loops one passage between two points you choose.
-
-- It raises quiet audio up to 400 per cent.
-
-- Notes carry the moment in the video they were written at.
-
-- It is made for Chrome, Firefox and Edge.
+It's an extension for Chrome, Firefox and Edge on a computer.
 
 ### Where it runs​
 
 In your browser · Chrome, from the Web Store
 
 Visit Video Controls Plus
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- ZTools: More than 500 small tools for the desk work around teaching.
-
-- windowsweep: Makes room on the laptop everyone shares, and says which folder before it starts.
-
-- AchatAI: Messages for people you choose, found by username, link or QR code.
+ZTools · windowsweep · AchatAI
 
 Last updated on Dec 31, 2026
 
@@ -2976,38 +2916,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/ztools/](https://tilawah-docs.aoneahsan.com/ecosystem/ztools/)
 
-ZTools keeps more than 500 small tools in one place: converters, formatters, generators and a picker for whose turn it is.
+Convert it. ZTools has more than 500 small tools in one place, with converters and formatters among them.
 
 On this page
 ZTools
-More than 500 small tools for the desk work around teaching.
+My worksheet is in the wrong format. Now what?
 
-### What it does​
+Convert it. ZTools has more than 500 small tools in one place, with converters and formatters among them. It's handy before you add files to a course. Many tools work inside your browser, and when one has to send your file or text to a server, it tells you.
 
-- More than 500 small tools sit in one place.
+### Good to know​
 
-- Many of them do their work in your browser.
-
-- Each tool says when a file or text goes to a server.
-
-- Formatters, converters, encoders and generators are all here.
-
-- It is on the web, Google Play and the Chrome Web Store.
+There's nothing to install on a computer, though it's in Google Play and the Chrome Web Store as well.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play · Chrome, from the Web Store
 
 Visit ZTools
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- windowsweep: Makes room on the laptop everyone shares, and says which folder before it starts.
-
-- AchatAI: Messages for people you choose, found by username, link or QR code.
-
-- ClearHire: A résumé your last school can vouch for, date by date.
+windowsweep · AchatAI · ClearHire
 
 Last updated on Dec 31, 2026
 
@@ -3015,38 +2945,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/windowsweep/](https://tilawah-docs.aoneahsan.com/ecosystem/windowsweep/)
 
-windowsweep frees space on a Windows laptop and names every path before it touches one. A dry run removes nothing.
+Mostly caches and leftovers from updates. windowsweep finds them and names every path before it touches one.
 
 On this page
 windowsweep
-Makes room on the laptop everyone shares, and says which folder before it starts.
+My Windows laptop is full. What can go?
 
-### What it does​
+Mostly caches and leftovers from updates. windowsweep finds them and names every path before it touches one. Do the dry run first; it removes nothing. Documents, saved passwords and browser profiles are refused outright, and it won't choose one of your own old files for you.
 
-- It names every path before it touches one.
+### Good to know​
 
-- The dry run removes nothing.
-
-- Documents, credentials and browser profiles are refused outright.
-
-- It never picks one of your own large or old files for you.
-
-- It runs from npx or as a Windows desktop app.
+Run it with npx, or as a desktop app.
 
 ### Where it runs​
 
 Windows · From npm
 
 Visit windowsweep
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- AchatAI: Messages for people you choose, found by username, link or QR code.
-
-- ClearHire: A résumé your last school can vouch for, date by date.
-
-- NetCage: One hour, one noisy Android app, no internet for it.
+AchatAI · ClearHire · NetCage
 
 Last updated on Dec 31, 2026
 
@@ -3054,38 +2974,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/achat/](https://tilawah-docs.aoneahsan.com/ecosystem/achat/)
 
-AchatAI is a messaging app where people find you by username, link or QR code, so nobody needs your phone number.
+In AchatAI they can. People find you by a username, a link or a QR code, and nobody sees a phone number.
 
 On this page
 AchatAI
-Messages for people you choose, found by username, link or QR code.
+Can parents talk to each other without swapping numbers?
 
-### What it does​
+In AchatAI they can. People find you by a username, a link or a QR code, and nobody sees a phone number. Tilawah's own messages are between a family and a teacher. For a parents' group you need something else, and this has groups and communities beside private chats.
 
-- People find you by username, invite link or QR code.
+### Good to know​
 
-- Nobody needs your phone number.
-
-- An anonymous room opens without an account.
-
-- Personal chats, groups and communities share one app.
-
-- Messages wait while you are offline.
+A message sent while you're offline waits for you.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play
 
 Visit AchatAI
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- ClearHire: A résumé your last school can vouch for, date by date.
-
-- NetCage: One hour, one noisy Android app, no internet for it.
-
-- HabitForge: A rope that thickens each day you check in. A daily page suits it.
+ClearHire · NetCage · HabitForge
 
 Last updated on Dec 31, 2026
 
@@ -3093,38 +3003,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/clearhire/](https://tilawah-docs.aoneahsan.com/ecosystem/clearhire/)
 
-ClearHire builds a résumé whose dates a past employer can confirm, and shows the answer beside that line.
+By confirming the dates. ClearHire asks a former employer whether you worked there, with what title and when, and shows the answer beside that line.
 
 On this page
 ClearHire
-A résumé your last school can vouch for, date by date.
+How can a school vouch for a teacher's past?
 
-### What it does​
+By confirming the dates. ClearHire asks a former employer whether you worked there, with what title and when, and shows the answer beside that line. The résumé comes out as a real PDF or DOCX file. Nothing about you is public until you publish it.
 
-- A past employer can confirm the company, the title and the dates.
+### Good to know​
 
-- The answer shows beside that line of your history.
-
-- The resume builder exports real PDF and DOCX files.
-
-- The career tools are free, the salary calculator among them.
-
-- Nothing is public until you publish it.
+On Tilawah a teacher writes their own qualifications and nobody checks them, so a confirmed record is worth having.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play
 
 Visit ClearHire
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- NetCage: One hour, one noisy Android app, no internet for it.
-
-- HabitForge: A rope that thickens each day you check in. A daily page suits it.
-
-- Empora: For the family shop on WordPress: many small plugins become one.
+NetCage · HabitForge · Empora
 
 Last updated on Dec 31, 2026
 
@@ -3132,38 +3032,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/netcage/](https://tilawah-docs.aoneahsan.com/ecosystem/netcage/)
 
-NetCage refuses one Android app the internet while the rest of the phone stays online, on the days and times you set.
+Take its internet away for the hour. NetCage does that for a single Android app and leaves calls and maps alone.
 
 On this page
 NetCage
-One hour, one noisy Android app, no internet for it.
+How do I silence one app during revision?
 
-### What it does​
+Take its internet away for the hour. NetCage does that for a single Android app and leaves calls and maps alone. Set a profile for the time you revise, and the rule applies on those days by itself. It can cover Wi-Fi, mobile data or both.
 
-- It refuses one Android app the internet and leaves the rest online.
+### Good to know​
 
-- A rule can cover Wi-Fi, mobile data or both.
-
-- A profile applies its rules on the days and times you set.
-
-- It reads an address and a port, never the contents.
-
-- It does no ad blocking and no traffic inspection.
+It sees an address and a port, never what's inside. It isn't an ad blocker.
 
 ### Where it runs​
 
 Android
 
 Visit NetCage
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- HabitForge: A rope that thickens each day you check in. A daily page suits it.
-
-- Empora: For the family shop on WordPress: many small plugins become one.
-
-- Trizlink: One short link for your class page, with a QR code for the noticeboard.
+HabitForge · Empora · Trizlink
 
 Last updated on Dec 31, 2026
 
@@ -3171,38 +3061,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/habitforge/](https://tilawah-docs.aoneahsan.com/ecosystem/habitforge/)
 
-HabitForge draws your habit as a rope that thickens with each check-in and holds when you miss a day.
+In a rope. Each check-in in HabitForge thickens it, and where you stopped it frays but holds.
 
 On this page
 HabitForge
-A rope that thickens each day you check in. A daily page suits it.
+Where can I see that I kept going?
 
-### What it does​
+In a rope. Each check-in in HabitForge thickens it, and where you stopped it frays but holds. A page of Quran a day suits it. One missed day doesn't put you back to zero, which is how our revision list treats you too. Friends can join you in a challenge.
 
-- Every check-in thickens a rope you can see.
+### Good to know​
 
-- The rope frays where you stopped and holds the rest.
-
-- One missed day does not put you back to zero.
-
-- Friends can join you in a challenge.
-
-- You can leave the leaderboard whenever you like.
+If a leaderboard spoils it for you, leave the leaderboard.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play
 
 Visit HabitForge
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Empora: For the family shop on WordPress: many small plugins become one.
-
-- Trizlink: One short link for your class page, with a QR code for the noticeboard.
-
-- CallVault: For a phone call you’ll need to hear again. It stays on your Android phone.
+Empora · Trizlink · CallVault
 
 Last updated on Dec 31, 2026
 
@@ -3210,38 +3090,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/empora/](https://tilawah-docs.aoneahsan.com/ecosystem/empora/)
 
-Empora puts many WooCommerce shop modules in one WordPress plugin, and you switch on only the ones you use.
+With Empora, one. It's a single WordPress plugin for WooCommerce shops, with many small modules inside.
 
 On this page
 Empora
-For the family shop on WordPress: many small plugins become one.
+Our mosque sells books on WordPress. How many plugins is that?
 
-### What it does​
+With Empora, one. It's a single WordPress plugin for WooCommerce shops, with many small modules inside. Switch on what you need and leave the rest off. Filters, wishlists and product comparison are among the free modules, and those keep working without a licence.
 
-- It is one WordPress plugin with many shop modules inside.
+### Good to know​
 
-- A shop switches on only the modules it uses.
-
-- The free modules keep working without a licence.
-
-- Filters, wishlists and product comparison are among the free ones.
-
-- Licences and connected stores are managed from a web dashboard.
+Licences and connected shops are looked after from a web dashboard.
 
 ### Where it runs​
 
 WordPress, with WooCommerce
 
 Visit Empora
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Trizlink: One short link for your class page, with a QR code for the noticeboard.
-
-- CallVault: For a phone call you’ll need to hear again. It stays on your Android phone.
-
-- PregnancyPal: One record for before, during and after a pregnancy.
+Trizlink · CallVault · PregnancyPal
 
 Last updated on Dec 31, 2026
 
@@ -3249,38 +3119,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/trizlink/](https://tilawah-docs.aoneahsan.com/ecosystem/trizlink/)
 
-Trizlink makes a short link with an ending you choose and a QR code, and lets you change where it goes after printing.
+Shorten it and print the QR code. Trizlink lets you choose the words at the end, so people can type it too.
 
 On this page
 Trizlink
-One short link for your class page, with a QR code for the noticeboard.
+How do I put my school's link on a noticeboard?
 
-### What it does​
+Shorten it and print the QR code. Trizlink lets you choose the words at the end, so people can type it too. Point it at your teacher's profile. If that ever changes, change where the link goes, and the printed card is still right.
 
-- You choose the words at the end of a short link.
+### Good to know​
 
-- Change where a link goes and its address stays the same.
-
-- Every link has a QR code.
-
-- A bio page keeps your links together.
-
-- It is free to use on the web and Android.
+It's free on the web and on Android.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play
 
 Visit Trizlink
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- CallVault: For a phone call you’ll need to hear again. It stays on your Android phone.
-
-- PregnancyPal: One record for before, during and after a pregnancy.
-
-- macleanup: Tidies the Mac you teach from in 28 parts, each explained before it runs.
+CallVault · PregnancyPal · macleanup
 
 Last updated on Dec 31, 2026
 
@@ -3288,38 +3148,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/callvault/](https://tilawah-docs.aoneahsan.com/ecosystem/callvault/)
 
-CallVault records your own calls on an Android phone and keeps them there, with search, notes and export.
+If you're part of the call, yes, and many places say you must tell the other person first. CallVault records your own calls on an Android phone.
 
 On this page
 CallVault
-For a phone call you’ll need to hear again. It stays on your Android phone.
+Can I keep a phone call to listen to again?
 
-### What it does​
+If you're part of the call, yes, and many places say you must tell the other person first. CallVault records your own calls on an Android phone. Recordings stay on the phone. A private cloud backup exists and is off until you turn it on. You can search, add notes and export.
 
-- It records your own calls on an Android phone.
+### Good to know​
 
-- Recordings stay on the phone by default.
-
-- Private cloud backup is off until you turn it on.
-
-- You can search a recording, add notes and export it.
-
-- Every release comes with a checksum file.
+For recitation, send a recording here. Your teacher can answer that one on the exact second.
 
 ### Where it runs​
 
 Android
 
 Visit CallVault
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- PregnancyPal: One record for before, during and after a pregnancy.
-
-- macleanup: Tidies the Mac you teach from in 28 parts, each explained before it runs.
-
-- linux-cleanup: Shows what it could remove from a Linux machine before anything goes.
+PregnancyPal · macleanup · linux-cleanup
 
 Last updated on Dec 31, 2026
 
@@ -3327,38 +3177,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/pregnancypal/](https://tilawah-docs.aoneahsan.com/ecosystem/pregnancypal/)
 
-PregnancyPal is one record for before, during and after a pregnancy, and you choose what your partner can see.
+PregnancyPal keeps it in one record: visits, medication, kicks and, later on, feeds.
 
 On this page
 PregnancyPal
-One record for before, during and after a pregnancy.
+Is there one place for everything about a pregnancy?
 
-### What it does​
+PregnancyPal keeps it in one record: visits, medication, kicks and, later on, feeds. Write down a question when it comes to you and have it ready at the next visit. You decide what your partner can see.
 
-- One record covers the time before, during and after a pregnancy.
+### Good to know​
 
-- Visits, medication, kicks and feeds are kept together.
-
-- You choose what your partner can see.
-
-- It has a place for the questions you want to ask your doctor.
-
-- It suggests, and your doctor advises.
+It suggests things. Your doctor is the one who advises.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play
 
 Visit PregnancyPal
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- macleanup: Tidies the Mac you teach from in 28 parts, each explained before it runs.
-
-- linux-cleanup: Shows what it could remove from a Linux machine before anything goes.
-
-- Waylock: Puts a day of visits in order and opens the route in Google Maps. Still in testing.
+macleanup · linux-cleanup · Waylock
 
 Last updated on Dec 31, 2026
 
@@ -3366,38 +3206,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/macleanup/](https://tilawah-docs.aoneahsan.com/ecosystem/macleanup/)
 
-macleanup cleans a Mac in 28 numbered sections you can read before you run one. The dry run deletes no files.
+With macleanup you can read that first. The work is split into 28 numbered sections, and each says what it removes.
 
 On this page
 macleanup
-Tidies the Mac you teach from in 28 parts, each explained before it runs.
+What will a cleaner delete from my Mac?
 
-### What it does​
+With macleanup you can read that first. The work is split into 28 numbered sections, and each says what it removes. A dry run deletes no files, and sections that do delete ask you first unless you change that.
 
-- It cleans a Mac in 28 numbered sections.
+### Good to know​
 
-- You can read what a section removes before you run it.
-
-- The dry run deletes no files.
-
-- Sections that delete ask you first by default.
-
-- The command line has an MIT licence and no limits.
+The command line has an MIT licence and no limits.
 
 ### Where it runs​
 
 Mac · From npm
 
 Visit macleanup
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- linux-cleanup: Shows what it could remove from a Linux machine before anything goes.
-
-- Waylock: Puts a day of visits in order and opens the route in Google Maps. Still in testing.
-
-- Capacitor Auth Manager: For people who build apps: Google sign-in, written once.
+linux-cleanup · Waylock · Capacitor Auth Manager
 
 Last updated on Dec 31, 2026
 
@@ -3405,38 +3235,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/linux-cleanup/](https://tilawah-docs.aoneahsan.com/ecosystem/linux-cleanup/)
 
-linux-cleanup shows what it could remove from a Linux machine before anything goes. Scan and dry run never delete.
+Look before you clear. linux-cleanup lists the caches it could remove, and scanning never deletes.
 
 On this page
 linux-cleanup
-Shows what it could remove from a Linux machine before anything goes.
+How do I free space on an old Linux computer?
 
-### What it does​
+Look before you clear. linux-cleanup lists the caches it could remove, and scanning never deletes. After a real run the desktop app gives you a receipt of what went. Your file paths never leave the computer.
 
-- It shows which cache paths it can remove.
+### Good to know​
 
-- Scan and dry run never delete.
-
-- The desktop app gives you a receipt after a real run.
-
-- Your file paths never leave the machine.
-
-- It comes as an AppImage, a .deb and an npx command.
+Take the AppImage, the .deb or the npx command.
 
 ### Where it runs​
 
 Linux · From npm
 
 Visit linux-cleanup
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Waylock: Puts a day of visits in order and opens the route in Google Maps. Still in testing.
-
-- Capacitor Auth Manager: For people who build apps: Google sign-in, written once.
-
-- Eat This: What to put on the plate after school, and what one serving brings.
+Waylock · Capacitor Auth Manager · Eat This
 
 Last updated on Dec 31, 2026
 
@@ -3444,38 +3264,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/waylock/](https://tilawah-docs.aoneahsan.com/ecosystem/waylock/)
 
-Waylock puts a day of visits in order and opens the route in Google Maps. The Android app is still in internal testing.
+Waylock puts a day's stops in order and opens the route in Google Maps.
 
 On this page
 Waylock
-Puts a day of visits in order and opens the route in Google Maps. Still in testing.
+I visit learners at home. What order should I go in?
 
-### What it does​
+Waylock puts a day's stops in order and opens the route in Google Maps. Its guides can be read today. The Android app is still in internal testing, so you can't install it from the store yet.
 
-- It puts the stops of a day in order.
+### Good to know​
 
-- It opens the finished route in Google Maps.
-
-- Holding one stop in place is a planned control.
-
-- Its guides are open to read today.
-
-- The Android app is still in internal testing.
+Holding one stop in its place, for the learner who can only do four o'clock, is planned and not there yet.
 
 ### Where it runs​
 
 Android, in internal testing
 
 Visit Waylock
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Capacitor Auth Manager: For people who build apps: Google sign-in, written once.
-
-- Eat This: What to put on the plate after school, and what one serving brings.
-
-- SlackVault: The school office’s Slack, kept in a place the school owns.
+Capacitor Auth Manager · Eat This · SlackVault
 
 Last updated on Dec 31, 2026
 
@@ -3483,38 +3293,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/](https://tilawah-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/)
 
-Capacitor Auth Manager is an npm package with one Google sign-in call for web, Android and iOS.
+With one package for the web, Android and iOS. Capacitor Auth Manager gives your code the same calls on all three.
 
 On this page
 Capacitor Auth Manager
-For people who build apps: Google sign-in, written once.
+How do I add Google sign-in to a Capacitor app?
 
-### Does it bring Firebase with it?​
+With one package for the web, Android and iOS. Capacitor Auth Manager gives your code the same calls on all three. Tilawah signs people in with it. Google is the only provider switched on in version 4, and it works without Firebase.
 
-No, it works without it.
+### Good to know​
 
-### Which ways of signing in does it offer?​
-
-Google. It’s the only provider switched on in version 4.
-
-### Where is it?​
-
-On npm, under the name capacitor-auth-manager.
+Install capacitor-auth-manager from npm.
 
 ### Where it runs​
 
 From npm
 
 Visit Capacitor Auth Manager
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Eat This: What to put on the plate after school, and what one serving brings.
-
-- SlackVault: The school office’s Slack, kept in a place the school owns.
-
-- SMS App: The lesson moved to Friday. Tell every parent in one go, by text.
+Eat This · SlackVault · SMS App
 
 Last updated on Dec 31, 2026
 
@@ -3522,38 +3322,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/eatthis/](https://tilawah-docs.aoneahsan.com/ecosystem/eatthis/)
 
-Eat This finds food by nutrient, by how someone feels or by the time of day, and shows what one serving gives.
+Ask Eat This. It answers with foods for the moment you're in: late, tired, or short of iron.
 
 On this page
 Eat This
-What to put on the plate after school, and what one serving brings.
+What can a child eat before an evening lesson?
 
-### How much good does one plate do?​
+Ask Eat This. It answers with foods for the moment you're in: late, tired, or short of iron. For each it tells you what one serving brings, nutrient by nutrient, and it marks an inexpensive choice.
 
-It tells you what a single serving brings, nutrient by nutrient.
+### Good to know​
 
-### Does it have to be expensive?​
-
-No. There’s an inexpensive choice marked among the answers.
-
-### When is food not the answer?​
-
-It tells you when a question belongs with a doctor.
+When a question belongs with a doctor, it says so.
 
 ### Where it runs​
 
 In your browser · Android, on Google Play
 
 Visit Eat This
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- SlackVault: The school office’s Slack, kept in a place the school owns.
-
-- SMS App: The lesson moved to Friday. Tell every parent in one go, by text.
-
-- Strata Storage: For app builders: one way to store things on web, iOS and Android.
+SlackVault · SMS App · Strata Storage
 
 Last updated on Dec 31, 2026
 
@@ -3561,38 +3351,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/slackvault/](https://tilawah-docs.aoneahsan.com/ecosystem/slackvault/)
 
-SlackVault keeps a copy of a team’s Slack messages in a Firebase project the team owns, using read-only permissions.
+Yes, as a copy you own. SlackVault saves channels with their threads and reactions into a Firebase project that belongs to the school.
 
 On this page
 SlackVault
-The school office’s Slack, kept in a place the school owns.
+Can our school keep its Slack messages for good?
 
-### Could it post something by mistake?​
+Yes, as a copy you own. SlackVault saves channels with their threads and reactions into a Firebase project that belongs to the school. It can only read Slack, so it can't post or delete anything there. While the browser is open, the copy is at most a quarter of an hour behind.
 
-No. It only has permission to read Slack, so it has no way to write there or remove anything.
+### Good to know​
 
-### How fresh is the copy?​
-
-A quarter of an hour old at most while the browser is open. After a break it catches up, as far back as your Slack plan still shows.
-
-### Can we take the copy elsewhere?​
-
-Yes. Save one channel or everything, as a web page, a spreadsheet file, Markdown or JSON. There’s nothing to pay.
+Take it out as a web page, a spreadsheet file, Markdown or JSON, at no charge.
 
 ### Where it runs​
 
 As a browser extension
 
 Visit SlackVault
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- SMS App: The lesson moved to Friday. Tell every parent in one go, by text.
-
-- Strata Storage: For app builders: one way to store things on web, iOS and Android.
-
-- Rent Party: For a Friday evening: a property-trading game the family can pause and finish another day.
+SMS App · Strata Storage · Rent Party
 
 Last updated on Dec 31, 2026
 
@@ -3600,38 +3380,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/smsapp/](https://tilawah-docs.aoneahsan.com/ecosystem/smsapp/)
 
-SMS App sends one text to many Pakistani mobile numbers from your own Android phone, and nothing goes until you release it.
+By text. SMS App sends one message from your Android phone to every Pakistani mobile number on your list.
 
 On this page
 SMS App
-The lesson moved to Friday. Tell every parent in one go, by text.
+Some parents don't read email. How do I reach them?
 
-### Do I type every number?​
+By text. SMS App sends one message from your Android phone to every Pakistani mobile number on your list. Take the numbers from your contacts or a CSV file. Nothing leaves until you say go, and messages go out one at a time, so you can pause or cancel the rest.
 
-Only if you want to. They can come from your contacts or a CSV file.
+### Good to know​
 
-### Could it go out before I’m ready?​
-
-No. The list waits until you say go.
-
-### Can I stop halfway?​
-
-Yes. Messages leave one by one with a gap between them, so there’s time to pause, or to cancel the rest.
+For parents who do use Tilawah, an announcement is quicker.
 
 ### Where it runs​
 
 Android, on Google Play · In your browser
 
 Visit SMS App
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Strata Storage: For app builders: one way to store things on web, iOS and Android.
-
-- Rent Party: For a Friday evening: a property-trading game the family can pause and finish another day.
-
-- LifeWell: So the story your aunt told you is still there, with her name on it.
+Strata Storage · Rent Party · LifeWell
 
 Last updated on Dec 31, 2026
 
@@ -3639,38 +3409,28 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/ecosystem/strata-storage/](https://tilawah-docs.aoneahsan.com/ecosystem/strata-storage/)
 
-Strata Storage is an npm package with one storage API over localStorage, IndexedDB, cookies and native storage.
+With Strata Storage, a package any developer can use. It keeps settings on the device through one API.
 
 On this page
 Strata Storage
-For app builders: one way to store things on web, iOS and Android.
+How does Tilawah remember my text size?
 
-### What does it stand in front of?​
+With Strata Storage, a package any developer can use. It keeps settings on the device through one API. Behind that API are localStorage, IndexedDB, cookies and native storage. Secrets go into the iOS Keychain or behind an Android Keystore key.
 
-localStorage, IndexedDB, cookies and native storage. A developer learns one API and uses it for all of them.
+### Good to know​
 
-### Where do secrets go?​
-
-Into the iOS Keychain, or behind an Android Keystore key.
-
-### What else does it bring into a project?​
-
-Nothing. It has no dependencies.
+It brings no other packages with it.
 
 ### Where it runs​
 
 In your browser · From npm
 
 Visit Strata Storage
-We wrote more about it on Tilawah's own site.
+Tilawah's own site has a page about it too.
 
 ### See another​
 
-- Rent Party: For a Friday evening: a property-trading game the family can pause and finish another day.
-
-- LifeWell: So the story your aunt told you is still there, with her name on it.
-
-- Native Update: For whoever builds your mosque’s app: put a mistake right without the store’s queue.
+Rent Party · LifeWell · Native Update
 
 Last updated on Dec 31, 2026
 
