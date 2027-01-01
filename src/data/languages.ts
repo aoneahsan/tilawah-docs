@@ -1,4 +1,4 @@
-import languages from './languages.json';
+import languages from './language-names.json';
 
 interface Language {
   label: string;
