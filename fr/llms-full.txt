@@ -578,6 +578,8 @@ Faites-le pour chaque enfant. Ensuite, à chaque réservation, vous choisissez p
 
 Le prénom et l’âge, et seulement une fois que vous avez réservé avec cet enseignant pour votre enfant. Il voit ensuite les séances, les devoirs et le hifz de votre enfant avec lui. Les messages sur un enfant arrivent chez vous.
 
+Deux choses dépendent de vous, enseignant par enseignant. Sur votre page Famille, ouvrez Ce que voit chaque enseignant sous l’enfant et désactivez Hifz et révision ou Enregistrements. C’est immédiat, et vous pouvez les réactiver quand vous voulez. Ce que l’enseignant a écrit sur ses propres séances reste chez lui, et vous continuez à tout voir.
+
 ### Votre page de chaque semaine​
 
 Chaque enfant a une colonne : les séances de la semaine, le Sabaq, ce qui est à réviser, les devoirs et les cours. Choisissez le hifz d’un enfant pour voir les trente juz et les mots qui échappent encore.
@@ -1007,6 +1009,10 @@ Comment tout supprimer, ou le profil d’un seul enfant, ce qui part aussitôt, 
 
 Sur cette page
 Supprimer votre compte ou le profil d’un enfant
+
+### Gardez d’abord une copie​
+
+Dans Paramètres, sous Compte, choisissez Télécharger mes données. Un seul fichier ZIP est enregistré sur votre appareil : des tableaux de vos séances, notes, devoirs, hifz et messages, et vos enregistrements en fichiers audio. Dans l’application Android, vous choisissez où va le fichier.
 
 ### Tout votre compte​
 
