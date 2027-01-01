@@ -118,6 +118,14 @@
 .navbar__link {
   white-space: nowrap;
 }
+/* On a phone the name goes onto a second line before it would be cut. */
+@media (max-width: 480px) {
+  .navbar .navbar__title {
+    font-size: 1rem;
+    line-height: 1.2;
+    white-space: normal;
+  }
+}
 /* Up to a small laptop the search is its glass alone until somebody writes in it, and the way to the apps is in the footer. */
 @media (max-width: 1439px) {
   .navbar__search {
