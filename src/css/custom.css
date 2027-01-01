@@ -115,6 +115,35 @@
 .footer__link-item:hover {
   text-decoration: underline;
 }
+.navbar__link {
+  white-space: nowrap;
+}
+/* Up to a small laptop the search is its glass alone until somebody writes in it, and the way to the apps is in the footer. */
+@media (max-width: 1439px) {
+  .navbar__search {
+    display: flex;
+    justify-content: flex-end;
+    width: 2.25rem;
+    margin: 0;
+  }
+  .navbar__search-input:not(:focus) {
+    width: 2.25rem;
+    padding: 0;
+    color: transparent;
+    cursor: pointer;
+  }
+  .navbar__search-input:not(:focus)::placeholder {
+    color: transparent;
+  }
+  .navbar__search-input:focus {
+    flex: none;
+    width: 12.5rem;
+  }
+  .navbar__search [class*='searchHintContainer'],
+  .navbar__link.navbar-get {
+    display: none;
+  }
+}
 .navbar__item.navbar-open {
   margin-inline-start: 0.5rem;
   padding: 0.5rem 1rem;

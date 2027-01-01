@@ -170,7 +170,7 @@ const config: Config = {
         { to: '/developers', label: 'Developers', position: 'left' },
         { to: '/white-label', label: 'White-label', position: 'left' },
         { type: 'custom-language', position: 'right' },
-        { href: appPage('/apps', locale), label: 'Get Tilawah', position: 'right' },
+        { href: appPage('/apps', locale), label: 'Get Tilawah', position: 'right', className: 'navbar-get' },
         { href: appPage('', locale), label: 'Open Tilawah', position: 'right', className: 'navbar-open' },
       ],
     },
