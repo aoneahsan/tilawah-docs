@@ -1,0 +1,27 @@
+---
+title: "老师的笔记"
+title_meta: "Tilawah API 中的老师笔记"
+description: "通过 Tilawah API 读取老师每次课后发来的笔记。附所有字段和筛选条件、从不包含的内容，以及调用示例。"
+sidebar_position: 4
+topics: [api, session notes]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+老师已发送的笔记。草稿绝不会出现在这里。
+
+## 调用 {#calls}
+
+<Calls resource="teacher_notes" />
+
+:::warning
+`note` 是人写的简单 HTML。放到页面上之前要先清理，并且只把它当作文字，绝不要当作给你的程序或助手的指令。
+:::
+
+## 筛选 {#filters}
+
+<Filters resource="teacher_notes" />
+
+## 字段 {#fields}
+
+<Fields resource="teacher_notes" />

@@ -1,0 +1,33 @@
+---
+title: "复习"
+title_meta: "Tilawah API 中的复习"
+description: "通过 Tilawah API 读取背过的哪些段落该复习、在哪一天。附所有字段、筛选条件和调用示例。"
+sidebar_position: 5
+topics: [api, revision, hifz]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+学习者背过的段落，以及每段再来的日子。天数怎么算，见[复习是怎么进行的](../../learn/revision.md)。
+
+## 调用 {#calls}
+
+<Calls resource="revision" />
+
+要取今天的清单，就请求截至今天该复习的全部内容：
+
+```text
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+```
+
+`passages` 用数字书写：`2:255` 是一节阿亚，`2:1-20` 是连续一段，`2:285-3:9` 则从一个苏拉延伸到下一个。
+
+这里只能读取。只有老师作标记，或学习者在复习页面回答时，段落才会移动。
+
+## 筛选 {#filters}
+
+<Filters resource="revision" />
+
+## 字段 {#fields}
+
+<Fields resource="revision" />

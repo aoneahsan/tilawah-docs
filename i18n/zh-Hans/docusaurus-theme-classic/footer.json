@@ -1,0 +1,74 @@
+{
+  "link.item.label.Feed": {
+    "message": "用 RSS 收新消息"
+  },
+  "link.item.label.Sitemap": {
+    "message": "网站地图"
+  },
+  "link.item.label.What’s new": {
+    "message": "新变化"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaions 的更多产品"
+  },
+  "link.item.label.In your browser": {
+    "message": "在浏览器里"
+  },
+  "link.item.label.Learn": {
+    "message": "学习"
+  },
+  "link.item.label.Teach": {
+    "message": "教学"
+  },
+  "link.item.label.Developers": {
+    "message": "开发者"
+  },
+  "link.item.label.White-label": {
+    "message": "白标"
+  },
+  "link.title.Get Tilawah": {
+    "message": "获取 Tilawah"
+  },
+  "link.title.Guides": {
+    "message": "指南"
+  },
+  "link.title.Build": {
+    "message": "开发"
+  },
+  "link.title.This site": {
+    "message": "本网站"
+  },
+  "link.item.label.Your account": {
+    "message": "你的账户"
+  },
+  "link.item.label.Questions": {
+    "message": "常见问题"
+  },
+  "link.item.label.Get help": {
+    "message": "获取帮助"
+  },
+  "link.item.label.Moving to Tilawah": {
+    "message": "迁移到 Tilawah"
+  },
+  "link.item.label.On your home screen": {
+    "message": "在你的主屏幕上"
+  },
+  "link.item.label.Pricing": {
+    "message": "价格"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "隐私政策"
+  },
+  "link.item.label.Terms of Service": {
+    "message": "服务条款"
+  },
+  "link.item.label.About the developer": {
+    "message": "关于开发者"
+  },
+  "link.item.label.llms.txt": {
+    "message": "llms.txt"
+  },
+  "copyright": {
+    "message": "<a href=\"https://aoneahsan.com\" target=\"_blank\" rel=\"noopener\">Zaions 团队用心制作</a>"
+  }
+}

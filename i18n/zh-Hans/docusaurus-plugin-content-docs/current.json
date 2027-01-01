@@ -1,0 +1,29 @@
+{
+  "sidebar.guides.category.More from Zaions": {
+    "message": "Zaions 的更多产品"
+  },
+  "sidebar.guides.category.Learn": {
+    "message": "学习"
+  },
+  "sidebar.guides.category.Teach": {
+    "message": "教学"
+  },
+  "sidebar.guides.category.Developers": {
+    "message": "开发者"
+  },
+  "sidebar.guides.category.White-label": {
+    "message": "白标"
+  },
+  "sidebar.guides.category.Your account": {
+    "message": "你的账户"
+  },
+  "sidebar.guides.category.Moving to Tilawah": {
+    "message": "迁移到 Tilawah"
+  },
+  "version.label": {
+    "message": "下一课"
+  },
+  "sidebar.guides.category.API basics": {
+    "message": "API 基础"
+  }
+}

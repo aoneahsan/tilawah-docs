@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "新变化"
+  },
+  "description": {
+    "message": "Tilawah 和这些指南有哪些变化，最新的在最前。新功能、新页面和新文章，每条都附有讲解它的指南链接。"
+  },
+  "sidebar.title": {
+    "message": "最近"
+  }
+}

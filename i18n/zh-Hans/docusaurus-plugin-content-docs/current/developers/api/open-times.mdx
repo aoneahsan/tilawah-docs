@@ -1,0 +1,27 @@
+---
+title: "空闲时间"
+title_meta: "Tilawah API 中的空闲时间"
+description: "查找账户现有老师未来两周的空闲时间。附所有字段、筛选条件和调用示例。"
+sidebar_position: 2
+topics: [api, booking]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+这个账户现有老师在未来 14 天内的空闲时间。如果是老师自己的密钥，就是老师本人的空闲时间。
+
+跟新老师的第一节课在[名录](https://tilawah.aoneahsan.com/zh-Hans/teachers)里预约，在那里可以先了解老师。
+
+## 调用 {#calls}
+
+<Calls resource="open_times" />
+
+在你读到和提出申请之间，时间可能已经被约走。这时会返回 `409`；重新读取列表，另选一个。
+
+## 筛选 {#filters}
+
+<Filters resource="open_times" />
+
+## 字段 {#fields}
+
+<Fields resource="open_times" />

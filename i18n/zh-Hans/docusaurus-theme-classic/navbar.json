@@ -1,0 +1,23 @@
+{
+  "title": {
+    "message": "Tilawah 指南"
+  },
+  "item.label.Learn": {
+    "message": "学习"
+  },
+  "item.label.Teach": {
+    "message": "教学"
+  },
+  "item.label.Developers": {
+    "message": "开发者"
+  },
+  "item.label.White-label": {
+    "message": "白标"
+  },
+  "item.label.Get Tilawah": {
+    "message": "获取 Tilawah"
+  },
+  "item.label.Open Tilawah": {
+    "message": "打开 Tilawah"
+  }
+}

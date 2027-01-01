@@ -1,0 +1,1361 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "页面已崩溃。"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "回到顶部"
+  },
+  "theme.blog.archive.title": {
+    "message": "历史博文"
+  },
+  "theme.blog.archive.description": {
+    "message": "历史博文"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "博文列表分页导航"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "较新的博文"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "较旧的博文"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "博文分页导航"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "较新一篇"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "较旧一篇"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "查看所有标签"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "跟随设备"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "浅色模式"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "暗黑模式"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "切换浅色/暗黑模式（当前为{mode}）"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "页面路径"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "文件选项卡"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "上一页"
+  },
+  "theme.docs.paginator.next": {
+    "message": "下一页"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} 篇文档带有标签"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged}「{tagName}」"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "版本：{versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "此为 {siteTitle} {versionLabel} 版尚未发行的文档。"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "此为 {siteTitle} {versionLabel} 版的文档，现已不再积极维护。"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "最新的文档请参阅 {latestVersionLink} ({versionLabel})。"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "最新版本"
+  },
+  "theme.common.editThisPage": {
+    "message": "编辑此页"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading}的直接链接"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "于 {date} "
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "由 {user} "
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "最后{byUser}{atDate}更新"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "选择版本"
+  },
+  "theme.NotFound.title": {
+    "message": "找不到页面"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "标签："
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "关闭"
+  },
+  "theme.admonition.caution": {
+    "message": "警告"
+  },
+  "theme.admonition.danger": {
+    "message": "危险"
+  },
+  "theme.admonition.info": {
+    "message": "信息"
+  },
+  "theme.admonition.note": {
+    "message": "备注"
+  },
+  "theme.admonition.tip": {
+    "message": "提示"
+  },
+  "theme.admonition.warning": {
+    "message": "注意"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "最近博文导航"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "展开“{label}”"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "收起“{label}”"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "（在新标签页中打开）"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "主导航"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "选择语言"
+  },
+  "theme.NotFound.p1": {
+    "message": "我们找不到您要找的页面。"
+  },
+  "theme.NotFound.p2": {
+    "message": "请联系原始链接来源网站的所有者，并告知他们链接已损坏。"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "本页总览"
+  },
+  "theme.blog.post.readMore": {
+    "message": "阅读更多"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "阅读 {title} 的全文"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "阅读需 {readingTime} 分钟"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "主页面"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "复制"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "复制成功"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "复制代码到剪贴板"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "切换自动换行"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "收起侧边栏"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "收起侧边栏"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "指南目录"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "关闭导航栏"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← 回到主菜单"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "打开或关闭导航栏"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "展开列表"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "收起列表"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "展开侧边栏"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "展开侧边栏"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "没有找到结果"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "查看“{context}”以外的全部结果"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "查看“{context}”中的全部结果"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "查看全部结果"
+  },
+  "theme.SearchBar.label": {
+    "message": "搜索"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "“{query}”的搜索结果"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "在指南中搜索"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "整个网站"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "找到 {count} 个页面"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "没有找到页面"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} 篇博文"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} 含有标签「{tagName}」"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "作者"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "查看所有作者"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "该作者尚未撰写任何文章。"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "未列出页"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "此页面未列出。搜索引擎不会对其索引，只有拥有直接链接的用户才能访问。"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "草稿页"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "此页面是草稿，仅在开发环境中可见，不会包含在正式版本中。"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} 个项目"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "重试"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "跳到主要内容"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "标签"
+  },
+  "docs.api.list_of": {
+    "message": "{kind} 列表"
+  },
+  "docs.api.or_null": {
+    "message": "{kind} 或 null"
+  },
+  "docs.api.up_to": {
+    "message": "最多 {count} 个字符。"
+  },
+  "docs.api.order": {
+    "message": "排序方式：{orders}。加上减号就反过来排。"
+  },
+  "docs.ecosystem.visit": {
+    "message": "前往 {name}"
+  },
+  "docs.ecosystem.place": {
+    "message": "第 {at} 个，共 {count} 个"
+  },
+  "docs.feed.item.published": {
+    "message": "发布于 {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "用 RSS 收新消息"
+  },
+  "docs.feed.tab": {
+    "message": "新文章订阅源"
+  },
+  "docs.feed.meta.description": {
+    "message": "关于 Tilawah 和这些指南的新文章，最新的在最前。可以在这里读，也可以把地址复制到你的订阅阅读器，新文章会自己送上门。"
+  },
+  "docs.feed.intro": {
+    "message": "有哪些变化，最新的在最前。"
+  },
+  "docs.feed.rss.heading": {
+    "message": "用 RSS 订阅"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS 是一份简单的新文章列表，订阅阅读器会替你查看。把下面的链接复制过去，新文章就会自动出现在那里。"
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSS 链接"
+  },
+  "docs.feed.copy": {
+    "message": "复制链接"
+  },
+  "docs.feed.copied": {
+    "message": "已复制"
+  },
+  "docs.feed.copy_failed": {
+    "message": "没能复制。请选中链接，手动复制。"
+  },
+  "docs.feed.atom.label": {
+    "message": "Atom 订阅源"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Atom 订阅源"
+  },
+  "docs.feed.atom.hint": {
+    "message": "同样的文章，Atom 格式。"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "同样的文章，Atom 格式。"
+  },
+  "docs.feed.item.read": {
+    "message": "阅读全文"
+  },
+  "docs.feed.empty.title": {
+    "message": "还没有文章"
+  },
+  "docs.feed.empty.body": {
+    "message": "第一篇发布后，会出现在这里，也会出现在你的订阅阅读器里。"
+  },
+  "docs.compare.read": {
+    "message": "于 {day} 查阅 {pages}。如果对方网站今天写的不一样，请以对方为准。完整对比见 {site}。"
+  },
+  "docs.compare.pages": {
+    "message": "{name} 自己的页面"
+  },
+  "docs.compare.costs": {
+    "message": "{name} 的价格"
+  },
+  "docs.sitemap.title": {
+    "message": "网站地图"
+  },
+  "docs.sitemap.tab": {
+    "message": "所有指南，都在这一页"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Tilawah 的所有指南都在这一页，可以搜索：学习、教学、账户、API、白标、从其他服务迁移，以及新变化。"
+  },
+  "docs.sitemap.intro": {
+    "message": "所有指南，按你会用到的先后排列。"
+  },
+  "docs.sitemap.files.label": {
+    "message": "文件"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "同一份列表，用搜索引擎读取的格式。"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "博客新文章，供订阅阅读器使用。"
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "RSS 订阅源"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "与 feed.xml 相同的文章，放在博客的地址下。"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "全部文档的纯文本摘要，附每一页的链接。"
+  },
+  "docs.sitemap.search.label": {
+    "message": "搜索页面"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "试试“背诵”或“日历”"
+  },
+  "docs.sitemap.search.count": {
+    "message": "{count} 个页面"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "{count} 个页面符合“{query}”"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "从这里开始"
+  },
+  "Start here": {
+    "message": "从这里开始"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "新变化"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "没有页面符合“{query}”"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "换个短一点的词，或清空搜索查看全部页面。"
+  },
+  "docs.sitemap.empty.action": {
+    "message": "清空搜索"
+  },
+  "docs.news.tab": {
+    "message": "Tilawah 有什么新变化"
+  },
+  "Call": {
+    "message": "调用"
+  },
+  "What it does": {
+    "message": "作用"
+  },
+  "Needs": {
+    "message": "所需权限"
+  },
+  "Add to the address": {
+    "message": "加在地址后面"
+  },
+  "Meaning": {
+    "message": "含义"
+  },
+  "Field": {
+    "message": "字段"
+  },
+  "Kind": {
+    "message": "类型"
+  },
+  "required": {
+    "message": "必填"
+  },
+  "(opens in a new tab)": {
+    "message": "（在新标签页打开）"
+  },
+  "View": {
+    "message": "显示方式"
+  },
+  "Product": {
+    "message": "产品"
+  },
+  "What it’s for": {
+    "message": "用途"
+  },
+  "On": {
+    "message": "在哪里可用"
+  },
+  "More from Zaions": {
+    "message": "Zaions 的更多产品"
+  },
+  "Tilawah is one of the things Ahsan Mahmood and Zaions make. These are the others.": {
+    "message": "Tilawah 是 Ahsan Mahmood 和 Zaions 的作品之一，其他的在这里。"
+  },
+  "Earlier products": {
+    "message": "前面的产品"
+  },
+  "Later products": {
+    "message": "后面的产品"
+  },
+  "See all products from Zaions": {
+    "message": "查看 Zaions 的全部产品"
+  },
+  "Language": {
+    "message": "语言"
+  },
+  "Free": {
+    "message": "免费"
+  },
+  "What its pages say it has": {
+    "message": "对方页面上写着有什么"
+  },
+  "What": {
+    "message": "项目"
+  },
+  "For programs": {
+    "message": "给程序用"
+  },
+  "the API, described for machines": {
+    "message": "供机器读取的 API 说明"
+  },
+  "every page above in one file": {
+    "message": "上面所有页面，合成一个文件"
+  },
+  "Cards": {
+    "message": "卡片"
+  },
+  "List": {
+    "message": "列表"
+  },
+  "Table": {
+    "message": "表格"
+  },
+  "Play": {
+    "message": "播放"
+  },
+  "Pause": {
+    "message": "暂停"
+  },
+  "A page of them": {
+    "message": "其中一页"
+  },
+  "One of them": {
+    "message": "其中一个"
+  },
+  "Make one": {
+    "message": "新建一个"
+  },
+  "Change one": {
+    "message": "修改一个"
+  },
+  "Cancel one": {
+    "message": "取消一个"
+  },
+  "{field} on or after this value": {
+    "message": "{field} 等于或晚于此值"
+  },
+  "{field} after this value": {
+    "message": "{field} 晚于此值"
+  },
+  "{field} before this value": {
+    "message": "{field} 早于此值"
+  },
+  "{field} on or before this value": {
+    "message": "{field} 等于或早于此值"
+  },
+  "{field} exactly this value": {
+    "message": "{field} 正好等于此值"
+  },
+  "{price} a month": {
+    "message": "每月 {price}"
+  },
+  "{price} a session": {
+    "message": "每次课时 {price}"
+  },
+  "{price} an hour": {
+    "message": "每小时 {price}"
+  },
+  "{price} a student each month": {
+    "message": "每名学生每月 {price}"
+  },
+  "Yes": {
+    "message": "有"
+  },
+  "No": {
+    "message": "没有"
+  },
+  "Partly": {
+    "message": "部分支持"
+  },
+  "One tutor": {
+    "message": "一名家教"
+  },
+  "30 days free, no card": {
+    "message": "免费 30 天，无需银行卡"
+  },
+  "Each extra tutor or staff member": {
+    "message": "每增加一名家教或员工"
+  },
+  "A student portal that parents can read": {
+    "message": "家长可以查看的学生门户"
+  },
+  "Works with Zoom and Lessonspace": {
+    "message": "可配合 Zoom 和 Lessonspace"
+  },
+  "Connects through Zapier": {
+    "message": "通过 Zapier 连接"
+  },
+  "Starter": {
+    "message": "Starter"
+  },
+  "plus $0.35 for each student’s lesson": {
+    "message": "另加每名学生每节课 $0.35"
+  },
+  "Growth": {
+    "message": "Growth"
+  },
+  "plus $0.21 for each student’s lesson": {
+    "message": "另加每名学生每节课 $0.21"
+  },
+  "Premium": {
+    "message": "Premium"
+  },
+  "plus $0.08 for each student’s lesson; five branches included": {
+    "message": "另加每名学生每节课 $0.08；含五个分校"
+  },
+  "On Growth and Premium": {
+    "message": "Growth 和 Premium 提供"
+  },
+  "Pay as you go": {
+    "message": "按用量付费"
+  },
+  "from; 3.85% card fee": {
+    "message": "起；银行卡手续费 3.85%"
+  },
+  "Startup": {
+    "message": "Startup"
+  },
+  "from; 3.5% card fee": {
+    "message": "起；银行卡手续费 3.5%"
+  },
+  "Enterprise": {
+    "message": "Enterprise"
+  },
+  "from": {
+    "message": "起"
+  },
+  "Pay per session": {
+    "message": "按课时付费"
+  },
+  "200 sessions come to $160 a month": {
+    "message": "200 次课时合计每月 $160"
+  },
+  "Families can book a first consultation": {
+    "message": "家庭可以预约首次咨询"
+  },
+  "Chat between tutors, students and parents": {
+    "message": "家教、学生和家长之间的聊天"
+  },
+  "7 days free, no card": {
+    "message": "免费 7 天，无需银行卡"
+  },
+  "Business": {
+    "message": "Business"
+  },
+  "Standard, up to 100 students": {
+    "message": "Standard，最多 100 名学生"
+  },
+  "14 days free, no card": {
+    "message": "免费 14 天，无需银行卡"
+  },
+  "Pro, up to 100 students": {
+    "message": "Pro，最多 100 名学生"
+  },
+  "Standard, up to 2,000 students": {
+    "message": "Standard，最多 2000 名学生"
+  },
+  "paid yearly": {
+    "message": "按年付费"
+  },
+  "Plus, up to 300 students": {
+    "message": "Plus，最多 300 名学生"
+  },
+  "Enterprise, up to 500 students": {
+    "message": "Enterprise，最多 500 名学生"
+  },
+  "Starter, 25 students": {
+    "message": "Starter，25 名学生"
+  },
+  "Basic, 60 students": {
+    "message": "Basic，60 名学生"
+  },
+  "Standard, 100 students": {
+    "message": "Standard，100 名学生"
+  },
+  "Ultimate, 350 students": {
+    "message": "Ultimate，350 名学生"
+  },
+  "The school, with its first student": {
+    "message": "学校，含第一名学生"
+  },
+  "a base of $19.99 and $2 for the student; 30 days free": {
+    "message": "基础费 $19.99，另加该学生 $2；免费 30 天"
+  },
+  "Students 2 to 20": {
+    "message": "第 2 至 20 名学生"
+  },
+  "Students 21 to 50": {
+    "message": "第 21 至 50 名学生"
+  },
+  "Students 51 to 200": {
+    "message": "第 51 至 200 名学生"
+  },
+  "Students 201 and up": {
+    "message": "第 201 名及以上学生"
+  },
+  "Tracks each lesson; the page doesn’t say by ayah": {
+    "message": "跟踪每节课；页面未说明是否逐节经文"
+  },
+  "Parents are kept informed; the page doesn’t say how": {
+    "message": "会让家长了解情况；页面未说明方式"
+  },
+  "Every feature": {
+    "message": "全部功能"
+  },
+  "no ads": {
+    "message": "无广告"
+  },
+  "Muntazim Lite, up to 75 students": {
+    "message": "Muntazim Lite，最多 75 名学生"
+  },
+  "a flat rate; the page gives no period": {
+    "message": "固定费用；页面未说明周期"
+  },
+  "76 to 150 students": {
+    "message": "76 至 150 名学生"
+  },
+  "151 to 300 students": {
+    "message": "151 至 300 名学生"
+  },
+  "501 students and more": {
+    "message": "501 名及以上学生"
+  },
+  "An app for parents; the page doesn’t name the stores": {
+    "message": "家长应用；页面未说明在哪个商店"
+  },
+  "Connect, up to 10 students": {
+    "message": "Connect，最多 10 名学生"
+  },
+  "$468 paid yearly": {
+    "message": "按年付费 $468"
+  },
+  "Manage, up to 10 students": {
+    "message": "Manage，最多 10 名学生"
+  },
+  "$948 paid yearly": {
+    "message": "按年付费 $948"
+  },
+  "Unify, up to 10 students": {
+    "message": "Unify，最多 10 名学生"
+  },
+  "$1,788 paid yearly": {
+    "message": "按年付费 $1,788"
+  },
+  "10 credits": {
+    "message": "10 个点数"
+  },
+  "renews each month; tutors set their own hourly rate": {
+    "message": "每月续订；每小时价格由老师自定"
+  },
+  "Family, five accounts": {
+    "message": "Family，五个账户"
+  },
+  "Keeps a history of your mistakes": {
+    "message": "保存你的错误历史"
+  },
+  "The app": {
+    "message": "应用"
+  },
+  "with in-app purchases": {
+    "message": "含应用内购买"
+  },
+  "7 days free; 15% less when paid yearly": {
+    "message": "免费 7 天；按年付费便宜 15%"
+  },
+  "United Kingdom, 2 lessons a week": {
+    "message": "英国，每周 2 节课"
+  },
+  "30 minutes each": {
+    "message": "每节 30 分钟"
+  },
+  "United Kingdom, 5 lessons a week": {
+    "message": "英国，每周 5 节课"
+  },
+  "United States, 20 lessons a month": {
+    "message": "美国，每月 20 节课"
+  },
+  "30 minutes each; $60 for a brother or sister": {
+    "message": "每节 30 分钟；兄弟姐妹 $60"
+  },
+  "Saturday and Sunday": {
+    "message": "周六和周日"
+  },
+  "8 lessons of 30 minutes": {
+    "message": "8 节课，每节 30 分钟"
+  },
+  "2 weekdays a week": {
+    "message": "每周 2 个平日"
+  },
+  "3 weekdays a week": {
+    "message": "每周 3 个平日"
+  },
+  "12 lessons of 30 minutes": {
+    "message": "12 节课，每节 30 分钟"
+  },
+  "5 weekdays a week": {
+    "message": "每周 5 个平日"
+  },
+  "20 lessons of 30 minutes": {
+    "message": "20 节课，每节 30 分钟"
+  },
+  "12 classes a month": {
+    "message": "每月 12 节课"
+  },
+  "30 minutes each; shown as 40% off $96": {
+    "message": "每节 30 分钟；页面标为比 $96 便宜 40%"
+  },
+  "A progress report every month": {
+    "message": "每月一份进度报告"
+  },
+  "8 classes a month": {
+    "message": "每月 8 节课"
+  },
+  "16 classes a month": {
+    "message": "每月 16 节课"
+  },
+  "20 classes a month": {
+    "message": "每月 20 节课"
+  },
+  "2 days a week": {
+    "message": "每周 2 天"
+  },
+  "3 days a week": {
+    "message": "每周 3 天"
+  },
+  "5 days a week": {
+    "message": "每周 5 天"
+  },
+  "Hifz": {
+    "message": "背诵"
+  },
+  "One class a week": {
+    "message": "每周一节课"
+  },
+  "30 minutes; shown against a full price of $49": {
+    "message": "30 分钟；页面同时标出原价 $49"
+  },
+  "Two classes a week": {
+    "message": "每周两节课"
+  },
+  "30 minutes; full price $75": {
+    "message": "30 分钟；原价 $75"
+  },
+  "Three classes a week": {
+    "message": "每周三节课"
+  },
+  "30 minutes; full price $112": {
+    "message": "30 分钟；原价 $112"
+  },
+  "Five classes a week": {
+    "message": "每周五节课"
+  },
+  "30 minutes; full price $185": {
+    "message": "30 分钟；原价 $185"
+  },
+  "One lesson a week": {
+    "message": "每周一节课"
+  },
+  "45 minutes; five lessons, paid every five weeks": {
+    "message": "45 分钟；五节课，每五周付一次"
+  },
+  "Standard courses": {
+    "message": "标准课程"
+  },
+  "Islamic Studies for children": {
+    "message": "儿童伊斯兰研究"
+  },
+  "Advanced courses": {
+    "message": "进阶课程"
+  },
+  "Reports after each class and every quarter": {
+    "message": "每节课后和每季度的报告"
+  },
+  "A Google Meet link on every session": {
+    "message": "每次课时都有 Google Meet 链接"
+  },
+  "It installs from the website": {
+    "message": "可从网站安装"
+  },
+  "Your teacher answers your recording": {
+    "message": "老师会回复你的录音"
+  },
+  "The Quran text inside": {
+    "message": "内置古兰经经文"
+  },
+  "A hifz record by ayah": {
+    "message": "逐节的希夫兹记录"
+  },
+  "New, recent and older portions kept apart": {
+    "message": "新课、近期和旧课分开保存"
+  },
+  "Families book open times": {
+    "message": "家庭预约开放时间"
+  },
+  "Homework": {
+    "message": "作业"
+  },
+  "A view for parents": {
+    "message": "家长查看页面"
+  },
+  "Attendance": {
+    "message": "出勤"
+  },
+  "Invoices to families": {
+    "message": "给家庭开账单"
+  },
+  "Video lessons built in": {
+    "message": "内置视频课"
+  },
+  "An app in the stores": {
+    "message": "应用商店里的应用"
+  },
+  "An API": {
+    "message": "API"
+  },
+  "One-to-one lessons with a teacher": {
+    "message": "与老师一对一上课"
+  },
+  "You choose the teacher": {
+    "message": "由你选择老师"
+  },
+  "Women teachers": {
+    "message": "女老师"
+  },
+  "A free first lesson": {
+    "message": "第一节课免费"
+  },
+  "Recite alone and hear what slipped": {
+    "message": "独自诵读并听出错处"
+  },
+  "Replay a lesson": {
+    "message": "回看课程"
+  },
+  "For a Friday evening: a property-trading game the family can pause and finish another day.": {
+    "message": "适合周五晚上：一款买卖地产的游戏，全家可以暂停，改天再玩完。"
+  },
+  "In your browser": {
+    "message": "在浏览器里"
+  },
+  "Android, on Google Play": {
+    "message": "Android，Google Play 上架"
+  },
+  "So the story your aunt told you is still there, with her name on it.": {
+    "message": "让姑姑讲给你的故事一直都在，并留下她的名字。"
+  },
+  "For whoever builds your mosque’s app: put a mistake right without the store’s queue.": {
+    "message": "给开发你们清真寺应用的人：不必在商店排队，就能改正错误。"
+  },
+  "From npm": {
+    "message": "来自 npm"
+  },
+  "From pub.dev": {
+    "message": "来自 pub.dev"
+  },
+  "The developer who made Tilawah. He builds for clients too.": {
+    "message": "做出 Tilawah 的开发者。他也为客户开发。"
+  },
+  "Lahore, for clients anywhere": {
+    "message": "拉合尔，服务各地客户"
+  },
+  "For a diagnostic lab: one record, from the sample to the released result.": {
+    "message": "给诊断实验室：从样本到发布结果，一份记录贯穿始终。"
+  },
+  "Slow a lecture down, loop one passage, and keep notes at the exact second.": {
+    "message": "放慢讲课视频，循环一段，在准确的那一秒记笔记。"
+  },
+  "Chrome, from the Web Store": {
+    "message": "Chrome，来自 Web Store"
+  },
+  "More than 500 small tools for the desk work around teaching.": {
+    "message": "500 多个小工具，处理教学之外的案头工作。"
+  },
+  "Makes room on the laptop everyone shares, and says which folder before it starts.": {
+    "message": "为大家共用的笔记本电脑腾出空间，开始前先说明是哪个文件夹。"
+  },
+  "Windows": {
+    "message": "Windows"
+  },
+  "Messages for people you choose, found by username, link or QR code.": {
+    "message": "只和你选择的人发消息，用用户名、链接或二维码找到对方。"
+  },
+  "A résumé your last school can vouch for, date by date.": {
+    "message": "一份上一所学校可以逐个日期核实的简历。"
+  },
+  "One hour, one noisy Android app, no internet for it.": {
+    "message": "一小时，一个吵闹的 Android 应用，断开它的网络。"
+  },
+  "Android": {
+    "message": "Android"
+  },
+  "A rope that thickens each day you check in. A daily page suits it.": {
+    "message": "一根绳子，每打卡一天就粗一点。很适合每天读一页。"
+  },
+  "For the family shop on WordPress: many small plugins become one.": {
+    "message": "给用 WordPress 的家庭小店：许多小插件合成一个。"
+  },
+  "WordPress, with WooCommerce": {
+    "message": "WordPress，配合 WooCommerce"
+  },
+  "One short link for your class page, with a QR code for the noticeboard.": {
+    "message": "班级页面的一个短链接，附二维码，可以贴在公告栏。"
+  },
+  "For a phone call you’ll need to hear again. It stays on your Android phone.": {
+    "message": "给需要再听一遍的通话。录音留在你的 Android 手机上。"
+  },
+  "One record for before, during and after a pregnancy.": {
+    "message": "孕前、孕期和产后，一份记录。"
+  },
+  "Tidies the Mac you teach from in 28 parts, each explained before it runs.": {
+    "message": "分 28 个部分整理你教学用的 Mac，每一部分运行前都先说明。"
+  },
+  "Mac": {
+    "message": "Mac"
+  },
+  "Shows what it could remove from a Linux machine before anything goes.": {
+    "message": "在删除任何东西之前，先显示 Linux 电脑上哪些可以删。"
+  },
+  "Linux": {
+    "message": "Linux"
+  },
+  "Puts a day of visits in order and opens the route in Google Maps. Still in testing.": {
+    "message": "把一天的拜访排好顺序，并在 Google Maps 中打开路线。仍在测试。"
+  },
+  "Android, in internal testing": {
+    "message": "Android，内部测试中"
+  },
+  "For people who build apps: Google sign-in, written once.": {
+    "message": "给应用开发者：Google 登录，只写一次。"
+  },
+  "What to put on the plate after school, and what one serving brings.": {
+    "message": "放学后盘子里放什么，一份能带来什么营养。"
+  },
+  "The school office’s Slack, kept in a place the school owns.": {
+    "message": "学校办公室的 Slack 式沟通，放在学校自己拥有的地方。"
+  },
+  "As a browser extension": {
+    "message": "浏览器扩展形式"
+  },
+  "The lesson moved to Friday. Tell every parent in one go, by text.": {
+    "message": "课改到周五了。用短信一次通知所有家长。"
+  },
+  "For app builders: one way to store things on web, iOS and Android.": {
+    "message": "给应用开发者：在网页、iOS 和 Android 上用同一种方式存储。"
+  },
+  "Whether this account learns or teaches in it.": {
+    "message": "这个账户在其中是学习还是教学。"
+  },
+  "requested waits for the other side; booked is agreed.": {
+    "message": "requested 表示在等对方回复；booked 表示双方已同意。"
+  },
+  "The teacher to ask.": {
+    "message": "要向哪位老师申请。"
+  },
+  "When it starts, one of open_times. A new time counts once the other side agrees to it.": {
+    "message": "开始时间，须是 open_times 中的一个。改时间要等对方同意才算数。"
+  },
+  "single when left out. A group place cannot be asked for here.": {
+    "message": "不写就是 single。小组课名额不能在这里申请。"
+  },
+  "The child it is for. Leave it out for the account holder.": {
+    "message": "为哪个孩子申请。为账户本人申请时不用写。"
+  },
+  "What the learner wrote to the teacher when asking.": {
+    "message": "学习者申请时写给老师的话。"
+  },
+  "The teacher.": {
+    "message": "老师。"
+  },
+  "Who is learning.": {
+    "message": "学习的人。"
+  },
+  "The group class, when it is one.": {
+    "message": "如果是小组课，这里是那个小组。"
+  },
+  "The earlier time, once it has moved.": {
+    "message": "改过时间的话，这里是原来的时间。"
+  },
+  "New times waiting for an answer.": {
+    "message": "正在等待回复的新时间。"
+  },
+  "What the teacher marked afterwards.": {
+    "message": "课后老师标记的内容。"
+  },
+  "The child it is for, or null when it is for the account holder.": {
+    "message": "为哪个孩子；为账户本人时是 null。"
+  },
+  "What the teacher asked for, in their words.": {
+    "message": "老师布置了什么，用老师的原话。"
+  },
+  "The ayahs to work on. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "要练习的阿亚。每项写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。"
+  },
+  "Whether sending a recording is what finishes it.": {
+    "message": "是否要发送录音才算完成。"
+  },
+  "The day it is due.": {
+    "message": "哪天之前完成。"
+  },
+  "Whether it is finished.": {
+    "message": "是否已完成。"
+  },
+  "The session it is about.": {
+    "message": "属于哪次课时。"
+  },
+  "What the teacher wrote, as simple HTML.": {
+    "message": "老师写的内容，简单的 HTML。"
+  },
+  "The portion. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "这一段。写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。"
+  },
+  "sabqi is recent, manzil is long-term.": {
+    "message": "sabqi 是近期背的，manzil 是早已记牢的。"
+  },
+  "How many days lie between two readings of it now.": {
+    "message": "现在两次复习之间隔几天。"
+  },
+  "The next day to revise it.": {
+    "message": "下次复习的日子。"
+  },
+  "Whether part of it slipped last time.": {
+    "message": "上次是否有一部分忘了。"
+  },
+  "sabaq is new, sabqi recent, manzil long-term.": {
+    "message": "sabaq 是新课，sabqi 是近期背的，manzil 是早已记牢的。"
+  },
+  "What was recited. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "诵读了什么。每项写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。"
+  },
+  "Ayahs the teacher marked to repeat; empty when it passed. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "老师标为需重背的阿亚；通过时为空。每项写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。"
+  },
+  "What the teacher set next. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "老师接下来布置的内容。每项写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。"
+  },
+  "The day the teacher heard it.": {
+    "message": "老师听诵读的那天。"
+  },
+  "about": {
+    "message": "关于"
+  },
+  "calendar": {
+    "message": "日历"
+  },
+  "sessions": {
+    "message": "课时"
+  },
+  "privacy": {
+    "message": "隐私"
+  },
+  "deletion": {
+    "message": "删除"
+  },
+  "account": {
+    "message": "账户"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "timezone": {
+    "message": "时区"
+  },
+  "security": {
+    "message": "安全"
+  },
+  "two-step sign-in": {
+    "message": "两步验证"
+  },
+  "recovery codes": {
+    "message": "恢复码"
+  },
+  "install": {
+    "message": "安装"
+  },
+  "start": {
+    "message": "入门"
+  },
+  "api": {
+    "message": "api"
+  },
+  "homework": {
+    "message": "作业"
+  },
+  "errors": {
+    "message": "错误"
+  },
+  "limits": {
+    "message": "限额"
+  },
+  "booking": {
+    "message": "预约课时"
+  },
+  "hifz": {
+    "message": "背诵"
+  },
+  "recitation": {
+    "message": "诵读"
+  },
+  "revision": {
+    "message": "复习"
+  },
+  "session notes": {
+    "message": "课时笔记"
+  },
+  "assistants": {
+    "message": "助手"
+  },
+  "mcp": {
+    "message": "mcp"
+  },
+  "claude": {
+    "message": "claude"
+  },
+  "chatgpt": {
+    "message": "chatgpt"
+  },
+  "developers": {
+    "message": "开发者"
+  },
+  "keys": {
+    "message": "密钥"
+  },
+  "webhooks": {
+    "message": "webhook"
+  },
+  "events": {
+    "message": "事件"
+  },
+  "zaions": {
+    "message": "zaions"
+  },
+  "questions": {
+    "message": "问题"
+  },
+  "help": {
+    "message": "帮助"
+  },
+  "contact": {
+    "message": "联系"
+  },
+  "courses": {
+    "message": "课程"
+  },
+  "quizzes": {
+    "message": "小测"
+  },
+  "certificates": {
+    "message": "证书"
+  },
+  "parents": {
+    "message": "家长"
+  },
+  "children": {
+    "message": "孩子"
+  },
+  "family": {
+    "message": "家庭"
+  },
+  "teachers": {
+    "message": "老师"
+  },
+  "free trial": {
+    "message": "试课"
+  },
+  "learning": {
+    "message": "学习"
+  },
+  "quran": {
+    "message": "古兰经"
+  },
+  "tajweed": {
+    "message": "泰吉威德"
+  },
+  "memorising": {
+    "message": "记忆"
+  },
+  "practice": {
+    "message": "练习"
+  },
+  "recordings": {
+    "message": "录音"
+  },
+  "notifications": {
+    "message": "通知"
+  },
+  "reminders": {
+    "message": "提醒"
+  },
+  "email": {
+    "message": "邮件"
+  },
+  "sabaq": {
+    "message": "新课"
+  },
+  "manzil": {
+    "message": "旧课复习"
+  },
+  "moving": {
+    "message": "迁移"
+  },
+  "comparison": {
+    "message": "对比"
+  },
+  "bookings": {
+    "message": "预约管理"
+  },
+  "group classes": {
+    "message": "小组课"
+  },
+  "teaching": {
+    "message": "教学"
+  },
+  "studio": {
+    "message": "工作室"
+  },
+  "learners": {
+    "message": "学习者"
+  },
+  "announcements": {
+    "message": "通知公告"
+  },
+  "profile": {
+    "message": "资料"
+  },
+  "availability": {
+    "message": "可约时间"
+  },
+  "plans": {
+    "message": "方案"
+  },
+  "pricing": {
+    "message": "价格"
+  },
+  "team": {
+    "message": "团队"
+  },
+  "spoken notes": {
+    "message": "口述笔记"
+  },
+  "white-label": {
+    "message": "白标"
+  },
+  "licence": {
+    "message": "授权"
+  },
+  "domain": {
+    "message": "域名"
+  },
+  "branding": {
+    "message": "品牌"
+  },
+  "updates": {
+    "message": "更新"
+  },
+  "verification": {
+    "message": "核验"
+  },
+  "name": {
+    "message": "Tilawah 团队"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  }
+}

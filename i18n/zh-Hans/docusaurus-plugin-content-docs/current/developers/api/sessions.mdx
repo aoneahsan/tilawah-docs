@@ -1,0 +1,52 @@
+---
+title: "课时"
+title_meta: "Tilawah API 中的课时"
+description: "通过 API 读取、申请、改时间和取消 Tilawah 课时，附所有字段、筛选条件和每种调用的示例。时间均为 UTC。"
+sidebar_position: 1
+topics: [api, sessions]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+课时是两个人的约定，所以由 API 提出，由对方回答。提出申请会生成一个**请求**，老师接受后才算预约成功。
+
+## 调用 {#calls}
+
+<Calls resource="sessions" />
+
+## 申请课时 {#ask}
+
+从[空闲时间](./open-times.mdx)里取一个，连同老师一起发送：
+
+```bash
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: thursday-lesson-2027-01-07" \
+  -d '{
+    "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+    "starts_at": "2027-01-07T16:30:00Z",
+    "kind": "single",
+    "note": "She has finished Al-Mulk to ayah 10."
+  }'
+```
+
+这里的预约规则和页面上一样：每位学习者跟每位老师只有一次免费试课，而且只能约老师开放的时间。
+
+<Fields resource="sessions" sent />
+
+## 改时间 {#move}
+
+用 `PATCH` 发送新的 `starts_at`。在对方同意之前，课时保持原来的时间；新的时间先放在 `proposed_times` 里。
+
+## 取消一个 {#cancel}
+
+`DELETE` 会为双方取消，并通知对方。密钥需要 `sessions:delete` 权限。
+
+## 筛选 {#filters}
+
+<Filters resource="sessions" />
+
+## 字段 {#fields}
+
+<Fields resource="sessions" />

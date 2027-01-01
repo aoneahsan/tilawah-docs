@@ -1,0 +1,25 @@
+---
+title: "诵读记录"
+title_meta: "Tilawah API 中的诵读记录"
+description: "通过 Tilawah API 读取老师听了哪些段落、哪些需重背、接下来布置了什么。附所有字段、筛选条件和调用示例。"
+sidebar_position: 6
+topics: [api, hifz, recitation]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+老师每次听完一段并作标记的记录。
+
+## 调用 {#calls}
+
+<Calls resource="recitations" />
+
+`to_repeat` 为空，就表示这一段通过了。那一刻也会向你的 webhook 发送 [`portion.passed`](../webhooks.md#events)。
+
+## 筛选 {#filters}
+
+<Filters resource="recitations" />
+
+## 字段 {#fields}
+
+<Fields resource="recitations" />
