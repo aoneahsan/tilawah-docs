@@ -1,0 +1,34 @@
+---
+title: "ہوم ورک"
+title_meta: "Tilawah API میں ہوم ورک"
+description: "Tilawah API سے کسی اکاؤنٹ اور اس کے بچوں کا ہوم ورک پڑھیں اور اسے مکمل درج کریں۔ ہر فیلڈ، ہر فلٹر اور ہر درخواست کی مثال کے ساتھ۔"
+sidebar_position: 3
+topics: [api, homework]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+اسباق کے بیچ استاد نے کیا مانگا۔
+
+## درخواستیں {#calls}
+
+<Calls resource="homework" />
+
+## مکمل درج کریں {#done}
+
+```bash
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "done": true }'
+```
+
+صرف `done` فیلڈ بدلی جا سکتی ہے۔ جس ہوم ورک میں `needs_recording` ہو وہ [ریکارڈنگ](../../learn/recordings.md) ہی سے مکمل ہوتا ہے، جو مشق کے صفحے سے بھیجی جاتی ہے۔
+
+## فلٹرز {#filters}
+
+<Filters resource="homework" />
+
+## فیلڈز {#fields}
+
+<Fields resource="homework" />

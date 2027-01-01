@@ -1,0 +1,27 @@
+---
+title: "خالی اوقات"
+title_meta: "Tilawah API میں خالی اوقات"
+description: "اکاؤنٹ جن اساتذہ سے سیکھتا ہے، ان کے اگلے دو ہفتوں کے خالی اوقات تلاش کریں۔ ہر فیلڈ، فلٹر اور درخواست کی مثال کے ساتھ۔"
+sidebar_position: 2
+topics: [api, booking]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+اگلے 14 دنوں کے خالی اوقات، ان اساتذہ کے ساتھ جن سے یہ اکاؤنٹ پہلے سے سیکھتا ہے۔ استاد کی اپنی کلید ہو تو یہ ان کے اپنے خالی اوقات ہیں۔
+
+نئے استاد کے ساتھ پہلا سبق [اساتذہ کی فہرست](https://tilawah.aoneahsan.com/ur/teachers) سے بک ہوتا ہے، جہاں پہلے ان کے بارے میں پڑھا جا سکتا ہے۔
+
+## درخواستیں {#calls}
+
+<Calls resource="open_times" />
+
+آپ کے پڑھنے اور مانگنے کے بیچ کوئی وقت جا سکتا ہے۔ تب `409` آتا ہے؛ فہرست پھر پڑھیں اور دوسرا وقت لیں۔
+
+## فلٹرز {#filters}
+
+<Filters resource="open_times" />
+
+## فیلڈز {#fields}
+
+<Fields resource="open_times" />

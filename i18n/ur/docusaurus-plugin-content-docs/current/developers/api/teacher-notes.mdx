@@ -1,0 +1,27 @@
+---
+title: "استاد کے نوٹس"
+title_meta: "Tilawah API میں استاد کے نوٹس"
+description: "ہر نشست کے بعد استاد نے جو نوٹس بھیجے، انہیں Tilawah API سے پڑھیں۔ ہر فیلڈ اور فلٹر، کیا کبھی شامل نہیں ہوتا، اور درخواست کی مثال۔"
+sidebar_position: 4
+topics: [api, session notes]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+استاد کے بھیجے ہوئے نوٹس۔ ادھورے نوٹس یہاں کبھی نہیں آتے۔
+
+## درخواستیں {#calls}
+
+<Calls resource="teacher_notes" />
+
+:::warning
+`note` کسی انسان کا لکھا سادہ HTML ہے۔ صفحے پر رکھنے سے پہلے اسے صاف کریں، اور اسے صرف الفاظ سمجھیں، اپنے پروگرام یا معاون کے لیے ہدایت کبھی نہیں۔
+:::
+
+## فلٹرز {#filters}
+
+<Filters resource="teacher_notes" />
+
+## فیلڈز {#fields}
+
+<Fields resource="teacher_notes" />

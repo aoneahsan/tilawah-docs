@@ -1,0 +1,1361 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "یہ صفحہ نہیں کھل سکا۔"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "اوپر واپس جائیں"
+  },
+  "theme.blog.archive.title": {
+    "message": "پرانی تحریریں"
+  },
+  "theme.blog.archive.description": {
+    "message": "پرانی تحریریں"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "بلاگ لسٹ پیج نیویگیشن"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "نئی تحریریں"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "پرانی تحریریں"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "بلاگ پوسٹ پیج نیویگیشن"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "نئی پوسٹ"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "پرانی پوسٹ"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "تمام ٹیگز دیکھیں"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "آلے کے مطابق"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "ہلکا رنگ"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "گہرا رنگ"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ہلکا یا گہرا رنگ چنیں (ابھی {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "آپ یہاں ہیں"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "ڈاکس کے صفحات"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "پچھلا"
+  },
+  "theme.docs.paginator.next": {
+    "message": "اگلا"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} صفحہ|{count} صفحات"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "”{tagName}“ والے {nDocsTagged}"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "ورژن: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "یہ {siteTitle} {versionLabel} ورژن کی غیر جاری شدہ دستاویزات ہیں۔"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "یہ {siteTitle} {versionLabel} کی دستاویزات ہیں، جن کی اب فعال طور پر دیکھ بھال نہیں کی جاتی۔"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "تازہ ترین دستاویزات کے لیے، {latestVersionLink} ({versionLabel}) دیکھیں۔"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "تازہ ترین ورژن"
+  },
+  "theme.common.editThisPage": {
+    "message": "اس صفحے کی تدوین کریں"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} کا براہ راست لنک"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " بتاریخ {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " از {user}"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخری بار اپ ڈیٹ کیا گیا {atDate}{byUser}"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "ورژن"
+  },
+  "theme.NotFound.title": {
+    "message": "صفحہ نہیں ملا"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "ٹیگز:"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "بند کریں"
+  },
+  "theme.admonition.caution": {
+    "message": "احتیاط"
+  },
+  "theme.admonition.danger": {
+    "message": "خطرہ"
+  },
+  "theme.admonition.info": {
+    "message": "معلومات"
+  },
+  "theme.admonition.note": {
+    "message": "نوٹ"
+  },
+  "theme.admonition.tip": {
+    "message": "مشورہ"
+  },
+  "theme.admonition.warning": {
+    "message": "خبردار"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "بلاگ کی حالیہ پوسٹس کی نیویگیشن"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "حصہ ”{label}“ کھولیں"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "حصہ ”{label}“ بند کریں"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(نئے ٹیب میں کھلتا ہے)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "مرکزی مینو"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "زبانیں"
+  },
+  "theme.NotFound.p1": {
+    "message": "ہم وہ تلاش نہیں کر سکے جو آپ ڈھونڈ رہے تھے۔"
+  },
+  "theme.NotFound.p2": {
+    "message": "براہ کرم اس سائٹ کے مالک سے رابطہ کریں جس نے آپ کو اصل URL کا لنک دیا تھا اور انہیں بتائیں کہ ان کا لنک کام نہیں کر رہا۔"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "اس صفحے پر"
+  },
+  "theme.blog.post.readMore": {
+    "message": "مزید پڑھیں"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title} کے بارے میں مزید پڑھیں"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "ایک منٹ کا مطالعہ|{readingTime} منٹ کا مطالعہ"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "مرکزی صفحہ"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "کاپی کریں"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "کاپی کر لیا گیا"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "کوڈ کلپ بورڈ پر کاپی کریں"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "لمبی سطریں موڑیں یا نہ موڑیں"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "سائڈبار سمیٹیں"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "سائڈبار سمیٹیں"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "رہنما صفحات کی فہرست"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "مینو بند کریں"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← مین مینو پر واپس جائیں"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "مینو کھولیں یا بند کریں"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "فہرست کھولیں"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "فہرست بند کریں"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "سائڈبار پھیلائیں"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "سائڈبار پھیلائیں"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "کچھ نہیں ملا"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "”{context}“ سے باہر کے تمام نتائج"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "”{context}“ کے تمام نتائج"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "تمام نتائج"
+  },
+  "theme.SearchBar.label": {
+    "message": "تلاش کریں"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "”{query}“ کے نتائج"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "رہنما صفحات میں تلاش"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "پوری سائٹ میں"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} صفحہ|{count} صفحات"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "کوئی صفحہ نہیں ملا"
+  },
+  "theme.blog.post.plurals": {
+    "message": "ایک پوسٹ|{count} پوسٹس"
+  },
+  "theme.blog.tagTitle": {
+    "message": "\"{tagName}\" کے ساتھ ٹیگ کردہ {nPosts}"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "مصنفین"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "تمام مصنفین دیکھیں"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "اس مصنف نے ابھی تک کوئی پوسٹ نہیں لکھی۔"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "غیر فہرست شدہ صفحہ"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "یہ صفحہ غیر فہرست شدہ ہے۔ سرچ انجن اسے انڈیکس نہیں کریں گے، اور صرف وہ صارفین جن کے پاس براہ راست لنک ہے وہ اسے دیکھ سکتے ہیں۔"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "ڈرافٹ صفحہ"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "یہ صفحہ ایک ڈرافٹ ہے۔ یہ صرف ڈیولپمنٹ میں نظر آئے گا اور پروڈکشن بلڈ سے خارج کر دیا جائے گا۔"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} صفحہ|{count} صفحات"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "دوبارہ کوشش کریں"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "مین مواد پر جائیں"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "ٹیگز"
+  },
+  "docs.api.list_of": {
+    "message": "{kind} کی فہرست"
+  },
+  "docs.api.or_null": {
+    "message": "{kind}، یا null"
+  },
+  "docs.api.up_to": {
+    "message": "{count} حروف تک۔"
+  },
+  "docs.api.order": {
+    "message": "ترتیب: {orders}۔ منفی کا نشان اسے الٹ دیتا ہے۔"
+  },
+  "docs.ecosystem.visit": {
+    "message": "{name} پر جائیں"
+  },
+  "docs.ecosystem.place": {
+    "message": "{count} میں سے {at}"
+  },
+  "docs.feed.item.published": {
+    "message": "{published_date} کو شائع ہوا"
+  },
+  "docs.feed.title": {
+    "message": "نئی خبریں RSS سے"
+  },
+  "docs.feed.tab": {
+    "message": "نئی تحریروں کی فیڈ"
+  },
+  "docs.feed.meta.description": {
+    "message": "Tilawah اور ان رہنما صفحات کے بارے میں نئی تحریریں، سب سے نئی پہلے۔ یہیں پڑھیں، یا پتا اپنے فیڈ ریڈر میں ڈال دیں تاکہ ہر نئی تحریر خود آپ تک پہنچے۔"
+  },
+  "docs.feed.intro": {
+    "message": "کیا بدلا، سب سے نیا پہلے۔"
+  },
+  "docs.feed.rss.heading": {
+    "message": "RSS سے ساتھ رہیں"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS نئی تحریروں کی سادہ فہرست ہے جسے فیڈ ریڈر ایپس آپ کے لیے دیکھتی رہتی ہیں۔ نیچے والا لنک اپنی ایپ میں ڈالیں، نئی تحریریں وہاں خود نظر آئیں گی۔"
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSS لنک"
+  },
+  "docs.feed.copy": {
+    "message": "لنک کاپی کریں"
+  },
+  "docs.feed.copied": {
+    "message": "کاپی ہو گیا"
+  },
+  "docs.feed.copy_failed": {
+    "message": "کاپی نہیں ہو سکا۔ لنک منتخب کر کے خود کاپی کریں۔"
+  },
+  "docs.feed.atom.label": {
+    "message": "Atom فیڈ"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Atom فیڈ"
+  },
+  "docs.feed.atom.hint": {
+    "message": "یہی تحریریں Atom میں۔"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "یہی تحریریں Atom میں۔"
+  },
+  "docs.feed.item.read": {
+    "message": "تحریر پڑھیں"
+  },
+  "docs.feed.empty.title": {
+    "message": "ابھی کوئی تحریر نہیں"
+  },
+  "docs.feed.empty.body": {
+    "message": "پہلی تحریر شائع ہوتے ہی یہاں اور آپ کے فیڈ ریڈر میں نظر آئے گی۔"
+  },
+  "docs.compare.read": {
+    "message": "{pages} پر {day} کو پڑھا گیا۔ اگر آج ان کی سائٹ کچھ اور کہے تو اسی کو درست مانیں۔ پورا موازنہ {site} پر ہے۔"
+  },
+  "docs.compare.pages": {
+    "message": "{name} کے اپنے صفحات"
+  },
+  "docs.compare.costs": {
+    "message": "{name} کی قیمت"
+  },
+  "docs.sitemap.title": {
+    "message": "سائٹ کا نقشہ"
+  },
+  "docs.sitemap.tab": {
+    "message": "تمام رہنما صفحات، ایک جگہ"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Tilawah کے تمام رہنما صفحات ایک جگہ، تلاش کے ساتھ: سیکھنا، سکھانا، آپ کا اکاؤنٹ، API، وائٹ لیبل، دوسری سروسز سے آنا اور نیا کیا ہے۔"
+  },
+  "docs.sitemap.intro": {
+    "message": "ہر رہنما صفحہ، اسی ترتیب سے جس میں اس کی ضرورت پڑتی ہے۔"
+  },
+  "docs.sitemap.files.label": {
+    "message": "فائلیں"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "یہی فہرست، اس شکل میں جسے سرچ انجن پڑھتے ہیں۔"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "بلاگ کی نئی تحریریں، آپ کی فیڈ ریڈر ایپ کے لیے۔"
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "RSS فیڈ"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "feed.xml والی ہی تحریریں، بلاگ کے پتے پر۔"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "رہنما صفحات کا سادہ متن میں خلاصہ، ہر صفحے کے لنک کے ساتھ۔"
+  },
+  "docs.sitemap.search.label": {
+    "message": "صفحات تلاش کریں"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "مثلاً ”حفظ“ یا ”کیلنڈر“"
+  },
+  "docs.sitemap.search.count": {
+    "message": "{count} صفحہ|{count} صفحات"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "”{query}“ سے {count} صفحہ ملا|”{query}“ سے {count} صفحات ملے"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "یہاں سے شروع کریں"
+  },
+  "Start here": {
+    "message": "یہاں سے شروع کریں"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "نیا کیا ہے"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "”{query}“ سے کوئی صفحہ نہیں ملا"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "کوئی چھوٹا لفظ آزمائیں، یا تمام صفحات دیکھنے کے لیے تلاش مٹا دیں۔"
+  },
+  "docs.sitemap.empty.action": {
+    "message": "تلاش مٹائیں"
+  },
+  "docs.news.tab": {
+    "message": "Tilawah میں نیا کیا ہے"
+  },
+  "Call": {
+    "message": "درخواست"
+  },
+  "What it does": {
+    "message": "کیا کرتی ہے"
+  },
+  "Needs": {
+    "message": "اجازت"
+  },
+  "Add to the address": {
+    "message": "پتے میں شامل کریں"
+  },
+  "Meaning": {
+    "message": "مطلب"
+  },
+  "Field": {
+    "message": "خانہ"
+  },
+  "Kind": {
+    "message": "قسم"
+  },
+  "required": {
+    "message": "لازمی"
+  },
+  "(opens in a new tab)": {
+    "message": "(نئے ٹیب میں کھلے گا)"
+  },
+  "View": {
+    "message": "منظر"
+  },
+  "Product": {
+    "message": "پروڈکٹ"
+  },
+  "What it’s for": {
+    "message": "کس کام کا"
+  },
+  "On": {
+    "message": "کہاں دستیاب ہے"
+  },
+  "More from Zaions": {
+    "message": "Zaions کی مزید مصنوعات"
+  },
+  "Tilawah is one of the things Ahsan Mahmood and Zaions make. These are the others.": {
+    "message": "Tilawah ان چیزوں میں سے ایک ہے جو Ahsan Mahmood اور Zaions بناتے ہیں۔ باقی یہ ہیں۔"
+  },
+  "Earlier products": {
+    "message": "پچھلے پروڈکٹس"
+  },
+  "Later products": {
+    "message": "اگلے پروڈکٹس"
+  },
+  "See all products from Zaions": {
+    "message": "Zaions کے تمام پروڈکٹس دیکھیں"
+  },
+  "Language": {
+    "message": "زبان"
+  },
+  "Free": {
+    "message": "مفت"
+  },
+  "What its pages say it has": {
+    "message": "ان کے صفحات کیا کہتے ہیں"
+  },
+  "What": {
+    "message": "کیا"
+  },
+  "For programs": {
+    "message": "پروگراموں کے لیے"
+  },
+  "the API, described for machines": {
+    "message": "مشینوں کے لیے API کی تفصیل"
+  },
+  "every page above in one file": {
+    "message": "اوپر کے تمام صفحات ایک ہی فائل میں"
+  },
+  "Cards": {
+    "message": "کارڈز"
+  },
+  "List": {
+    "message": "فہرست"
+  },
+  "Table": {
+    "message": "جدول"
+  },
+  "Play": {
+    "message": "چلائیں"
+  },
+  "Pause": {
+    "message": "روکیں"
+  },
+  "A page of them": {
+    "message": "ان کا ایک صفحہ"
+  },
+  "One of them": {
+    "message": "کوئی ایک"
+  },
+  "Make one": {
+    "message": "ایک بنائیں"
+  },
+  "Change one": {
+    "message": "ایک بدلیں"
+  },
+  "Cancel one": {
+    "message": "ایک منسوخ کریں"
+  },
+  "{field} on or after this value": {
+    "message": "{field} اس قدر پر یا اس کے بعد"
+  },
+  "{field} after this value": {
+    "message": "{field} اس قدر کے بعد"
+  },
+  "{field} before this value": {
+    "message": "{field} اس قدر سے پہلے"
+  },
+  "{field} on or before this value": {
+    "message": "{field} اس قدر پر یا اس سے پہلے"
+  },
+  "{field} exactly this value": {
+    "message": "{field} بالکل یہی قدر"
+  },
+  "{price} a month": {
+    "message": "{price} ماہانہ"
+  },
+  "{price} a session": {
+    "message": "{price} فی نشست"
+  },
+  "{price} an hour": {
+    "message": "{price} فی گھنٹہ"
+  },
+  "{price} a student each month": {
+    "message": "{price} فی طالب علم ہر مہینے"
+  },
+  "Yes": {
+    "message": "ہاں"
+  },
+  "No": {
+    "message": "نہیں"
+  },
+  "Partly": {
+    "message": "جزوی طور پر"
+  },
+  "One tutor": {
+    "message": "ایک ٹیوٹر"
+  },
+  "30 days free, no card": {
+    "message": "30 دن مفت، کارڈ نہیں چاہیے"
+  },
+  "Each extra tutor or staff member": {
+    "message": "ہر اضافی ٹیوٹر یا عملے کا رکن"
+  },
+  "A student portal that parents can read": {
+    "message": "طالب علم کا پورٹل جسے سرپرست پڑھ سکتے ہیں"
+  },
+  "Works with Zoom and Lessonspace": {
+    "message": "Zoom اور Lessonspace کے ساتھ چلتا ہے"
+  },
+  "Connects through Zapier": {
+    "message": "Zapier سے جڑتا ہے"
+  },
+  "Starter": {
+    "message": "Starter"
+  },
+  "plus $0.35 for each student’s lesson": {
+    "message": "ساتھ میں ہر طالب علم کے سبق پر $0.35"
+  },
+  "Growth": {
+    "message": "Growth"
+  },
+  "plus $0.21 for each student’s lesson": {
+    "message": "ساتھ میں ہر طالب علم کے سبق پر $0.21"
+  },
+  "Premium": {
+    "message": "Premium"
+  },
+  "plus $0.08 for each student’s lesson; five branches included": {
+    "message": "ساتھ میں ہر طالب علم کے سبق پر $0.08؛ پانچ شاخیں شامل"
+  },
+  "On Growth and Premium": {
+    "message": "Growth اور Premium پر"
+  },
+  "Pay as you go": {
+    "message": "جتنا استعمال، اتنی ادائیگی"
+  },
+  "from; 3.85% card fee": {
+    "message": "سے شروع؛ کارڈ فیس 3.85%"
+  },
+  "Startup": {
+    "message": "Startup"
+  },
+  "from; 3.5% card fee": {
+    "message": "سے شروع؛ کارڈ فیس 3.5%"
+  },
+  "Enterprise": {
+    "message": "Enterprise"
+  },
+  "from": {
+    "message": "سے شروع"
+  },
+  "Pay per session": {
+    "message": "فی نشست ادائیگی"
+  },
+  "200 sessions come to $160 a month": {
+    "message": "200 نشستیں ہر مہینے $160 بنتی ہیں"
+  },
+  "Families can book a first consultation": {
+    "message": "خاندان پہلی گفتگو بک کر سکتے ہیں"
+  },
+  "Chat between tutors, students and parents": {
+    "message": "ٹیوٹرز، طلبہ اور سرپرستوں کے درمیان چیٹ"
+  },
+  "7 days free, no card": {
+    "message": "7 دن مفت، کارڈ نہیں چاہیے"
+  },
+  "Business": {
+    "message": "Business"
+  },
+  "Standard, up to 100 students": {
+    "message": "Standard، ‏100 طلبہ تک"
+  },
+  "14 days free, no card": {
+    "message": "14 دن مفت، کارڈ نہیں چاہیے"
+  },
+  "Pro, up to 100 students": {
+    "message": "Pro، ‏100 طلبہ تک"
+  },
+  "Standard, up to 2,000 students": {
+    "message": "Standard، ‏2,000 طلبہ تک"
+  },
+  "paid yearly": {
+    "message": "سالانہ ادائیگی پر"
+  },
+  "Plus, up to 300 students": {
+    "message": "Plus، ‏300 طلبہ تک"
+  },
+  "Enterprise, up to 500 students": {
+    "message": "Enterprise، ‏500 طلبہ تک"
+  },
+  "Starter, 25 students": {
+    "message": "Starter، ‏25 طلبہ"
+  },
+  "Basic, 60 students": {
+    "message": "Basic، ‏60 طلبہ"
+  },
+  "Standard, 100 students": {
+    "message": "Standard، ‏100 طلبہ"
+  },
+  "Ultimate, 350 students": {
+    "message": "Ultimate، ‏350 طلبہ"
+  },
+  "The school, with its first student": {
+    "message": "اسکول، پہلے طالب علم کے ساتھ"
+  },
+  "a base of $19.99 and $2 for the student; 30 days free": {
+    "message": "بنیادی $19.99 اور طالب علم کے $2؛ 30 دن مفت"
+  },
+  "Students 2 to 20": {
+    "message": "طلبہ 2 سے 20"
+  },
+  "Students 21 to 50": {
+    "message": "طلبہ 21 سے 50"
+  },
+  "Students 51 to 200": {
+    "message": "طلبہ 51 سے 200"
+  },
+  "Students 201 and up": {
+    "message": "طلبہ 201 اور اس سے آگے"
+  },
+  "Tracks each lesson; the page doesn’t say by ayah": {
+    "message": "ہر سبق درج کرتا ہے؛ صفحہ نہیں بتاتا کہ آیت کے حساب سے یا نہیں"
+  },
+  "Parents are kept informed; the page doesn’t say how": {
+    "message": "سرپرستوں کو باخبر رکھا جاتا ہے؛ صفحہ نہیں بتاتا کہ کیسے"
+  },
+  "Every feature": {
+    "message": "ہر سہولت"
+  },
+  "no ads": {
+    "message": "اشتہار نہیں"
+  },
+  "Muntazim Lite, up to 75 students": {
+    "message": "Muntazim Lite، ‏75 طلبہ تک"
+  },
+  "a flat rate; the page gives no period": {
+    "message": "مقررہ شرح؛ صفحہ مدت نہیں بتاتا"
+  },
+  "76 to 150 students": {
+    "message": "76 سے 150 طلبہ"
+  },
+  "151 to 300 students": {
+    "message": "151 سے 300 طلبہ"
+  },
+  "501 students and more": {
+    "message": "501 طلبہ اور اس سے زیادہ"
+  },
+  "An app for parents; the page doesn’t name the stores": {
+    "message": "سرپرستوں کی ایپ؛ صفحہ اسٹور کا نام نہیں بتاتا"
+  },
+  "Connect, up to 10 students": {
+    "message": "Connect، ‏10 طلبہ تک"
+  },
+  "$468 paid yearly": {
+    "message": "$468 سالانہ ادائیگی"
+  },
+  "Manage, up to 10 students": {
+    "message": "Manage، ‏10 طلبہ تک"
+  },
+  "$948 paid yearly": {
+    "message": "$948 سالانہ ادائیگی"
+  },
+  "Unify, up to 10 students": {
+    "message": "Unify، ‏10 طلبہ تک"
+  },
+  "$1,788 paid yearly": {
+    "message": "$1,788 سالانہ ادائیگی"
+  },
+  "10 credits": {
+    "message": "10 کریڈٹ"
+  },
+  "renews each month; tutors set their own hourly rate": {
+    "message": "ہر مہینے نیا ہوتا ہے؛ ٹیوٹر گھنٹے کی شرح خود طے کرتے ہیں"
+  },
+  "Family, five accounts": {
+    "message": "Family، پانچ اکاؤنٹس"
+  },
+  "Keeps a history of your mistakes": {
+    "message": "آپ کی غلطیوں کی تاریخ رکھتی ہے"
+  },
+  "The app": {
+    "message": "ایپ"
+  },
+  "with in-app purchases": {
+    "message": "ایپ کے اندر خریداری کے ساتھ"
+  },
+  "7 days free; 15% less when paid yearly": {
+    "message": "7 دن مفت؛ سالانہ ادائیگی پر 15% کم"
+  },
+  "United Kingdom, 2 lessons a week": {
+    "message": "برطانیہ، ہفتے میں 2 اسباق"
+  },
+  "30 minutes each": {
+    "message": "ہر ایک 30 منٹ"
+  },
+  "United Kingdom, 5 lessons a week": {
+    "message": "برطانیہ، ہفتے میں 5 اسباق"
+  },
+  "United States, 20 lessons a month": {
+    "message": "امریکہ، مہینے میں 20 اسباق"
+  },
+  "30 minutes each; $60 for a brother or sister": {
+    "message": "ہر ایک 30 منٹ؛ بھائی یا بہن کے لیے $60"
+  },
+  "Saturday and Sunday": {
+    "message": "ہفتہ اور اتوار"
+  },
+  "8 lessons of 30 minutes": {
+    "message": "30 منٹ کے 8 اسباق"
+  },
+  "2 weekdays a week": {
+    "message": "ہفتے میں کام کے 2 دن"
+  },
+  "3 weekdays a week": {
+    "message": "ہفتے میں کام کے 3 دن"
+  },
+  "12 lessons of 30 minutes": {
+    "message": "30 منٹ کے 12 اسباق"
+  },
+  "5 weekdays a week": {
+    "message": "ہفتے میں کام کے 5 دن"
+  },
+  "20 lessons of 30 minutes": {
+    "message": "30 منٹ کے 20 اسباق"
+  },
+  "12 classes a month": {
+    "message": "مہینے میں 12 کلاسیں"
+  },
+  "30 minutes each; shown as 40% off $96": {
+    "message": "ہر ایک 30 منٹ؛ $96 سے 40% کم دکھایا گیا"
+  },
+  "A progress report every month": {
+    "message": "ہر مہینے پیش رفت کی رپورٹ"
+  },
+  "8 classes a month": {
+    "message": "مہینے میں 8 کلاسیں"
+  },
+  "16 classes a month": {
+    "message": "مہینے میں 16 کلاسیں"
+  },
+  "20 classes a month": {
+    "message": "مہینے میں 20 کلاسیں"
+  },
+  "2 days a week": {
+    "message": "ہفتے میں 2 دن"
+  },
+  "3 days a week": {
+    "message": "ہفتے میں 3 دن"
+  },
+  "5 days a week": {
+    "message": "ہفتے میں 5 دن"
+  },
+  "Hifz": {
+    "message": "حفظ"
+  },
+  "One class a week": {
+    "message": "ہفتے میں ایک کلاس"
+  },
+  "30 minutes; shown against a full price of $49": {
+    "message": "30 منٹ؛ پوری قیمت $49 کے مقابل دکھایا گیا"
+  },
+  "Two classes a week": {
+    "message": "ہفتے میں دو کلاسیں"
+  },
+  "30 minutes; full price $75": {
+    "message": "30 منٹ؛ پوری قیمت $75"
+  },
+  "Three classes a week": {
+    "message": "ہفتے میں تین کلاسیں"
+  },
+  "30 minutes; full price $112": {
+    "message": "30 منٹ؛ پوری قیمت $112"
+  },
+  "Five classes a week": {
+    "message": "ہفتے میں پانچ کلاسیں"
+  },
+  "30 minutes; full price $185": {
+    "message": "30 منٹ؛ پوری قیمت $185"
+  },
+  "One lesson a week": {
+    "message": "ہفتے میں ایک سبق"
+  },
+  "45 minutes; five lessons, paid every five weeks": {
+    "message": "45 منٹ؛ پانچ اسباق، ہر پانچ ہفتے بعد ادائیگی"
+  },
+  "Standard courses": {
+    "message": "عام کورسز"
+  },
+  "Islamic Studies for children": {
+    "message": "بچوں کے لیے اسلامیات"
+  },
+  "Advanced courses": {
+    "message": "اعلیٰ کورسز"
+  },
+  "Reports after each class and every quarter": {
+    "message": "ہر کلاس کے بعد اور ہر سہ ماہی رپورٹ"
+  },
+  "A Google Meet link on every session": {
+    "message": "ہر نشست پر Google Meet لنک"
+  },
+  "It installs from the website": {
+    "message": "ویب سائٹ سے انسٹال ہوتا ہے"
+  },
+  "Your teacher answers your recording": {
+    "message": "استاد آپ کی ریکارڈنگ کا جواب دیتے ہیں"
+  },
+  "The Quran text inside": {
+    "message": "قرآن کا متن اندر ہی"
+  },
+  "A hifz record by ayah": {
+    "message": "آیت کے حساب سے حفظ کا ریکارڈ"
+  },
+  "New, recent and older portions kept apart": {
+    "message": "نئے، حالیہ اور پرانے حصے الگ الگ"
+  },
+  "Families book open times": {
+    "message": "خاندان کھلے اوقات بک کرتے ہیں"
+  },
+  "Homework": {
+    "message": "ہوم ورک"
+  },
+  "A view for parents": {
+    "message": "سرپرستوں کے لیے صفحہ"
+  },
+  "Attendance": {
+    "message": "حاضری"
+  },
+  "Invoices to families": {
+    "message": "خاندانوں کو بل"
+  },
+  "Video lessons built in": {
+    "message": "ویڈیو اسباق اندر ہی"
+  },
+  "An app in the stores": {
+    "message": "اسٹورز میں ایپ"
+  },
+  "An API": {
+    "message": "API"
+  },
+  "One-to-one lessons with a teacher": {
+    "message": "استاد کے ساتھ انفرادی اسباق"
+  },
+  "You choose the teacher": {
+    "message": "استاد آپ چنتے ہیں"
+  },
+  "Women teachers": {
+    "message": "خواتین اساتذہ"
+  },
+  "A free first lesson": {
+    "message": "پہلا سبق مفت"
+  },
+  "Recite alone and hear what slipped": {
+    "message": "اکیلے سنائیں اور جو رہ گیا وہ جانیں"
+  },
+  "Replay a lesson": {
+    "message": "سبق دوبارہ دیکھیں"
+  },
+  "For a Friday evening: a property-trading game the family can pause and finish another day.": {
+    "message": "جمعے کی شام کے لیے: جائیداد کے لین دین کا کھیل، جسے خاندان روک کر کسی اور دن مکمل کر سکتا ہے۔"
+  },
+  "In your browser": {
+    "message": "آپ کے براؤزر میں"
+  },
+  "Android, on Google Play": {
+    "message": "Android، ‏Google Play پر"
+  },
+  "So the story your aunt told you is still there, with her name on it.": {
+    "message": "تاکہ آپ کی خالہ کی سنائی ہوئی کہانی ان کے نام کے ساتھ باقی رہے۔"
+  },
+  "For whoever builds your mosque’s app: put a mistake right without the store’s queue.": {
+    "message": "آپ کی مسجد کی ایپ بنانے والے کے لیے: اسٹور کی قطار کے بغیر غلطی درست کریں۔"
+  },
+  "From npm": {
+    "message": "npm سے"
+  },
+  "From pub.dev": {
+    "message": "pub.dev سے"
+  },
+  "The developer who made Tilawah. He builds for clients too.": {
+    "message": "Tilawah بنانے والے ڈویلپر۔ وہ کلائنٹس کے لیے بھی کام کرتے ہیں۔"
+  },
+  "Lahore, for clients anywhere": {
+    "message": "لاہور، کہیں کے بھی کلائنٹس کے لیے"
+  },
+  "For a diagnostic lab: one record, from the sample to the released result.": {
+    "message": "تشخیصی لیب کے لیے: نمونے سے جاری شدہ رپورٹ تک ایک ہی ریکارڈ۔"
+  },
+  "Slow a lecture down, loop one passage, and keep notes at the exact second.": {
+    "message": "لیکچر آہستہ کریں، ایک حصہ دہرائیں، اور ٹھیک اسی سیکنڈ پر نوٹ لکھیں۔"
+  },
+  "Chrome, from the Web Store": {
+    "message": "Chrome، ‏Web Store سے"
+  },
+  "More than 500 small tools for the desk work around teaching.": {
+    "message": "پڑھانے کے آس پاس کے دفتری کام کے لیے 500 سے زیادہ چھوٹے ٹولز۔"
+  },
+  "Makes room on the laptop everyone shares, and says which folder before it starts.": {
+    "message": "سب کے مشترکہ لیپ ٹاپ پر جگہ بناتا ہے، اور شروع کرنے سے پہلے فولڈر بتاتا ہے۔"
+  },
+  "Windows": {
+    "message": "Windows"
+  },
+  "Messages for people you choose, found by username, link or QR code.": {
+    "message": "آپ کے چنے ہوئے لوگوں کے لیے پیغامات، جو یوزر نیم، لنک یا QR کوڈ سے ملتے ہیں۔"
+  },
+  "A résumé your last school can vouch for, date by date.": {
+    "message": "ایسا سی وی جس کی ہر تاریخ کی تصدیق آپ کا پچھلا اسکول کر سکے۔"
+  },
+  "One hour, one noisy Android app, no internet for it.": {
+    "message": "ایک گھنٹہ، شور کرنے والی ایک Android ایپ، اور اس کے لیے انٹرنیٹ بند۔"
+  },
+  "Android": {
+    "message": "Android"
+  },
+  "A rope that thickens each day you check in. A daily page suits it.": {
+    "message": "ایک رسی جو ہر درج دن کے ساتھ موٹی ہوتی ہے۔ روز کے ایک صفحے کے لیے مناسب۔"
+  },
+  "For the family shop on WordPress: many small plugins become one.": {
+    "message": "WordPress پر خاندانی دکان کے لیے: کئی چھوٹے پلگ اِن ایک بن جاتے ہیں۔"
+  },
+  "WordPress, with WooCommerce": {
+    "message": "WordPress، ‏WooCommerce کے ساتھ"
+  },
+  "One short link for your class page, with a QR code for the noticeboard.": {
+    "message": "آپ کی کلاس کے صفحے کا ایک مختصر لنک، نوٹس بورڈ کے لیے QR کوڈ کے ساتھ۔"
+  },
+  "For a phone call you’ll need to hear again. It stays on your Android phone.": {
+    "message": "اس فون کال کے لیے جسے دوبارہ سننا پڑے گا۔ وہ آپ کے Android فون پر رہتی ہے۔"
+  },
+  "One record for before, during and after a pregnancy.": {
+    "message": "حمل سے پہلے، اس کے دوران اور بعد کا ایک ریکارڈ۔"
+  },
+  "Tidies the Mac you teach from in 28 parts, each explained before it runs.": {
+    "message": "جس Mac سے آپ پڑھاتے ہیں اسے 28 حصوں میں سنوارتا ہے، ہر حصہ چلنے سے پہلے سمجھایا جاتا ہے۔"
+  },
+  "Mac": {
+    "message": "Mac"
+  },
+  "Shows what it could remove from a Linux machine before anything goes.": {
+    "message": "Linux مشین سے کچھ ہٹنے سے پہلے دکھاتا ہے کہ کیا ہٹایا جا سکتا ہے۔"
+  },
+  "Linux": {
+    "message": "Linux"
+  },
+  "Puts a day of visits in order and opens the route in Google Maps. Still in testing.": {
+    "message": "دن بھر کی ملاقاتیں ترتیب میں رکھتا ہے اور Google Maps میں راستہ کھولتا ہے۔ ابھی آزمائش میں۔"
+  },
+  "Android, in internal testing": {
+    "message": "Android، اندرونی آزمائش میں"
+  },
+  "For people who build apps: Google sign-in, written once.": {
+    "message": "ایپ بنانے والوں کے لیے: Google سائن اِن، ایک ہی بار لکھا ہوا۔"
+  },
+  "What to put on the plate after school, and what one serving brings.": {
+    "message": "اسکول کے بعد پلیٹ میں کیا رکھیں، اور ایک حصے سے کیا ملتا ہے۔"
+  },
+  "The school office’s Slack, kept in a place the school owns.": {
+    "message": "اسکول کے دفتر کا Slack، ایسی جگہ جو اسکول کی اپنی ہے۔"
+  },
+  "As a browser extension": {
+    "message": "براؤزر ایکسٹینشن کے طور پر"
+  },
+  "The lesson moved to Friday. Tell every parent in one go, by text.": {
+    "message": "سبق جمعے پر چلا گیا۔ تمام سرپرستوں کو ایک ساتھ SMS سے بتائیں۔"
+  },
+  "For app builders: one way to store things on web, iOS and Android.": {
+    "message": "ایپ بنانے والوں کے لیے: ویب، iOS اور Android پر چیزیں رکھنے کا ایک طریقہ۔"
+  },
+  "Whether this account learns or teaches in it.": {
+    "message": "اس نشست میں یہ اکاؤنٹ سیکھتا ہے یا سکھاتا ہے۔"
+  },
+  "requested waits for the other side; booked is agreed.": {
+    "message": "requested دوسرے فریق کے انتظار میں ہے؛ booked طے ہو چکی ہے۔"
+  },
+  "The teacher to ask.": {
+    "message": "جس استاد سے مانگنا ہے۔"
+  },
+  "When it starts, one of open_times. A new time counts once the other side agrees to it.": {
+    "message": "شروع ہونے کا وقت، open_times میں سے ایک۔ نیا وقت تبھی مانا جاتا ہے جب دوسرا فریق ہاں کہے۔"
+  },
+  "single when left out. A group place cannot be asked for here.": {
+    "message": "نہ لکھیں تو single۔ گروپ کلاس کی جگہ یہاں سے نہیں مانگی جا سکتی۔"
+  },
+  "The child it is for. Leave it out for the account holder.": {
+    "message": "جس بچے کے لیے ہے۔ اکاؤنٹ والے کے اپنے لیے ہو تو چھوڑ دیں۔"
+  },
+  "What the learner wrote to the teacher when asking.": {
+    "message": "مانگتے وقت سیکھنے والے نے استاد کو کیا لکھا۔"
+  },
+  "The teacher.": {
+    "message": "استاد۔"
+  },
+  "Who is learning.": {
+    "message": "کون سیکھ رہا ہے۔"
+  },
+  "The group class, when it is one.": {
+    "message": "گروپ کلاس، اگر نشست اس کی ہے۔"
+  },
+  "The earlier time, once it has moved.": {
+    "message": "وقت بدلا ہو تو پہلے والا وقت۔"
+  },
+  "New times waiting for an answer.": {
+    "message": "جواب کے انتظار میں نئے اوقات۔"
+  },
+  "What the teacher marked afterwards.": {
+    "message": "بعد میں استاد نے کیا درج کیا۔"
+  },
+  "The child it is for, or null when it is for the account holder.": {
+    "message": "جس بچے کے لیے ہے؛ اکاؤنٹ والے کے اپنے لیے ہو تو null۔"
+  },
+  "What the teacher asked for, in their words.": {
+    "message": "استاد نے کیا مانگا، انہی کے الفاظ میں۔"
+  },
+  "The ayahs to work on. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "جن آیات پر کام کرنا ہے۔ ہر ایک سورت:آیت کی شکل میں، جیسے 2:255 یا 2:1-20 یا 2:285-3:9۔"
+  },
+  "Whether sending a recording is what finishes it.": {
+    "message": "کیا ریکارڈنگ بھیجنے ہی سے یہ مکمل ہوتا ہے۔"
+  },
+  "The day it is due.": {
+    "message": "جس دن تک دینا ہے۔"
+  },
+  "Whether it is finished.": {
+    "message": "مکمل ہوا یا نہیں۔"
+  },
+  "The session it is about.": {
+    "message": "کس نشست کا ہے۔"
+  },
+  "What the teacher wrote, as simple HTML.": {
+    "message": "استاد نے کیا لکھا، سادہ HTML میں۔"
+  },
+  "The portion. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "حصہ۔ سورت:آیت کی شکل میں، جیسے 2:255 یا 2:1-20 یا 2:285-3:9۔"
+  },
+  "sabqi is recent, manzil is long-term.": {
+    "message": "sabqi حال کا ہے، manzil پرانا پکا۔"
+  },
+  "How many days lie between two readings of it now.": {
+    "message": "اب دو بار دہرانے کے بیچ کتنے دن ہیں۔"
+  },
+  "The next day to revise it.": {
+    "message": "دہرانے کا اگلا دن۔"
+  },
+  "Whether part of it slipped last time.": {
+    "message": "پچھلی بار اس کا کوئی حصہ رہ گیا یا نہیں۔"
+  },
+  "sabaq is new, sabqi recent, manzil long-term.": {
+    "message": "sabaq نیا، sabqi حال کا، manzil پرانا پکا۔"
+  },
+  "What was recited. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "کیا پڑھا گیا۔ ہر ایک سورت:آیت کی شکل میں، جیسے 2:255 یا 2:1-20 یا 2:285-3:9۔"
+  },
+  "Ayahs the teacher marked to repeat; empty when it passed. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "وہ آیات جو استاد نے دہرانے کو کہیں؛ سب پکا ہو تو خالی۔ ہر ایک سورت:آیت کی شکل میں، جیسے 2:255 یا 2:1-20 یا 2:285-3:9۔"
+  },
+  "What the teacher set next. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "استاد نے آگے کیا دیا۔ ہر ایک سورت:آیت کی شکل میں، جیسے 2:255 یا 2:1-20 یا 2:285-3:9۔"
+  },
+  "The day the teacher heard it.": {
+    "message": "جس دن استاد نے سنا۔"
+  },
+  "about": {
+    "message": "تعارف"
+  },
+  "calendar": {
+    "message": "کیلنڈر"
+  },
+  "sessions": {
+    "message": "نشستیں"
+  },
+  "privacy": {
+    "message": "رازداری"
+  },
+  "deletion": {
+    "message": "حذف کرنا"
+  },
+  "account": {
+    "message": "اکاؤنٹ"
+  },
+  "settings": {
+    "message": "ترتیبات"
+  },
+  "timezone": {
+    "message": "ٹائم زون"
+  },
+  "security": {
+    "message": "سیکیورٹی"
+  },
+  "two-step sign-in": {
+    "message": "دو مرحلوں والا سائن اِن"
+  },
+  "recovery codes": {
+    "message": "ریکوری کوڈ"
+  },
+  "install": {
+    "message": "انسٹال"
+  },
+  "start": {
+    "message": "آغاز"
+  },
+  "api": {
+    "message": "api"
+  },
+  "homework": {
+    "message": "ہوم ورک"
+  },
+  "errors": {
+    "message": "خرابیاں"
+  },
+  "limits": {
+    "message": "حدیں"
+  },
+  "booking": {
+    "message": "بکنگ"
+  },
+  "hifz": {
+    "message": "حفظ"
+  },
+  "recitation": {
+    "message": "تلاوت"
+  },
+  "revision": {
+    "message": "دہرائی"
+  },
+  "session notes": {
+    "message": "نشست کے نوٹس"
+  },
+  "assistants": {
+    "message": "معاونین"
+  },
+  "mcp": {
+    "message": "mcp"
+  },
+  "claude": {
+    "message": "claude"
+  },
+  "chatgpt": {
+    "message": "chatgpt"
+  },
+  "developers": {
+    "message": "ڈیویلپرز"
+  },
+  "keys": {
+    "message": "کلیدیں"
+  },
+  "webhooks": {
+    "message": "ویب ہُکس"
+  },
+  "events": {
+    "message": "واقعات"
+  },
+  "zaions": {
+    "message": "zaions"
+  },
+  "questions": {
+    "message": "سوالات"
+  },
+  "help": {
+    "message": "مدد"
+  },
+  "contact": {
+    "message": "رابطہ"
+  },
+  "courses": {
+    "message": "کورسز"
+  },
+  "quizzes": {
+    "message": "کوئز"
+  },
+  "certificates": {
+    "message": "اسناد"
+  },
+  "parents": {
+    "message": "سرپرست"
+  },
+  "children": {
+    "message": "بچے"
+  },
+  "family": {
+    "message": "خاندان"
+  },
+  "teachers": {
+    "message": "اساتذہ"
+  },
+  "free trial": {
+    "message": "آزمائش"
+  },
+  "learning": {
+    "message": "سیکھنا"
+  },
+  "quran": {
+    "message": "قرآن"
+  },
+  "tajweed": {
+    "message": "تجوید"
+  },
+  "memorising": {
+    "message": "یاد کرنا"
+  },
+  "practice": {
+    "message": "مشق"
+  },
+  "recordings": {
+    "message": "ریکارڈنگز"
+  },
+  "notifications": {
+    "message": "اطلاعات"
+  },
+  "reminders": {
+    "message": "یاد دہانیاں"
+  },
+  "email": {
+    "message": "ای میل"
+  },
+  "sabaq": {
+    "message": "سبق"
+  },
+  "manzil": {
+    "message": "منزل"
+  },
+  "moving": {
+    "message": "سروس بدلنا"
+  },
+  "comparison": {
+    "message": "موازنہ"
+  },
+  "bookings": {
+    "message": "بکنگز"
+  },
+  "group classes": {
+    "message": "گروپ کلاسیں"
+  },
+  "teaching": {
+    "message": "سکھانا"
+  },
+  "studio": {
+    "message": "اسٹوڈیو"
+  },
+  "learners": {
+    "message": "سیکھنے والے"
+  },
+  "announcements": {
+    "message": "اعلانات"
+  },
+  "profile": {
+    "message": "پروفائل"
+  },
+  "availability": {
+    "message": "دستیاب اوقات"
+  },
+  "plans": {
+    "message": "پلانز"
+  },
+  "pricing": {
+    "message": "قیمتیں"
+  },
+  "team": {
+    "message": "ٹیم"
+  },
+  "spoken notes": {
+    "message": "بول کر نوٹس"
+  },
+  "white-label": {
+    "message": "وائٹ لیبل"
+  },
+  "licence": {
+    "message": "لائسنس"
+  },
+  "domain": {
+    "message": "ڈومین"
+  },
+  "branding": {
+    "message": "شناخت"
+  },
+  "updates": {
+    "message": "اپ ڈیٹس"
+  },
+  "verification": {
+    "message": "جانچ"
+  },
+  "name": {
+    "message": "Tilawah ٹیم"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  }
+}

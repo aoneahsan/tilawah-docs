@@ -1,0 +1,23 @@
+{
+  "title": {
+    "message": "Tilawah رہنما"
+  },
+  "item.label.Learn": {
+    "message": "سیکھیں"
+  },
+  "item.label.Teach": {
+    "message": "پڑھائیں"
+  },
+  "item.label.Developers": {
+    "message": "ڈیویلپرز"
+  },
+  "item.label.White-label": {
+    "message": "وائٹ لیبل"
+  },
+  "item.label.Get Tilawah": {
+    "message": "Tilawah حاصل کریں"
+  },
+  "item.label.Open Tilawah": {
+    "message": "Tilawah کھولیں"
+  }
+}

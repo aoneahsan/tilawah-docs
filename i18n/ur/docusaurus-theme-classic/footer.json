@@ -1,0 +1,74 @@
+{
+  "link.item.label.Feed": {
+    "message": "نئی خبریں RSS سے"
+  },
+  "link.item.label.Sitemap": {
+    "message": "سائٹ کا نقشہ"
+  },
+  "link.item.label.What’s new": {
+    "message": "نیا کیا ہے"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaions کی مزید مصنوعات"
+  },
+  "link.item.label.In your browser": {
+    "message": "آپ کے براؤزر میں"
+  },
+  "link.item.label.Learn": {
+    "message": "سیکھیں"
+  },
+  "link.item.label.Teach": {
+    "message": "پڑھائیں"
+  },
+  "link.item.label.Developers": {
+    "message": "ڈیویلپرز"
+  },
+  "link.item.label.White-label": {
+    "message": "وائٹ لیبل"
+  },
+  "link.title.Get Tilawah": {
+    "message": "Tilawah حاصل کریں"
+  },
+  "link.title.Guides": {
+    "message": "رہنما"
+  },
+  "link.title.Build": {
+    "message": "بنائیں"
+  },
+  "link.title.This site": {
+    "message": "یہ سائٹ"
+  },
+  "link.item.label.Your account": {
+    "message": "آپ کا اکاؤنٹ"
+  },
+  "link.item.label.Questions": {
+    "message": "سوالات"
+  },
+  "link.item.label.Get help": {
+    "message": "مدد لیں"
+  },
+  "link.item.label.Moving to Tilawah": {
+    "message": "Tilawah پر آنا"
+  },
+  "link.item.label.On your home screen": {
+    "message": "آپ کی ہوم اسکرین پر"
+  },
+  "link.item.label.Pricing": {
+    "message": "قیمتیں"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "رازداری کی پالیسی"
+  },
+  "link.item.label.Terms of Service": {
+    "message": "سروس کی شرائط"
+  },
+  "link.item.label.About the developer": {
+    "message": "ڈویلپر کے بارے میں"
+  },
+  "link.item.label.llms.txt": {
+    "message": "llms.txt"
+  },
+  "copyright": {
+    "message": "<a href=\"https://aoneahsan.com\" target=\"_blank\" rel=\"noopener\">Zaions ٹیم نے محبت سے بنایا</a>"
+  }
+}

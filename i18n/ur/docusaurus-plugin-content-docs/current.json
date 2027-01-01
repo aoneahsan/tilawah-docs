@@ -1,0 +1,29 @@
+{
+  "sidebar.guides.category.More from Zaions": {
+    "message": "Zaions کی مزید مصنوعات"
+  },
+  "sidebar.guides.category.Learn": {
+    "message": "سیکھیں"
+  },
+  "sidebar.guides.category.Teach": {
+    "message": "پڑھائیں"
+  },
+  "sidebar.guides.category.Developers": {
+    "message": "ڈیویلپرز"
+  },
+  "sidebar.guides.category.White-label": {
+    "message": "وائٹ لیبل"
+  },
+  "sidebar.guides.category.Your account": {
+    "message": "آپ کا اکاؤنٹ"
+  },
+  "sidebar.guides.category.Moving to Tilawah": {
+    "message": "Tilawah پر آنا"
+  },
+  "version.label": {
+    "message": "اگلا"
+  },
+  "sidebar.guides.category.API basics": {
+    "message": "API کی بنیادی باتیں"
+  }
+}

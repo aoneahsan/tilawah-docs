@@ -1,0 +1,25 @@
+---
+title: "سنے گئے حصے"
+title_meta: "Tilawah API میں سنے گئے حصے"
+description: "استاد نے کون سے حصے سنے، کیا دہرانا ہے اور آگے کیا دیا، یہ Tilawah API سے پڑھیں۔ ہر فیلڈ، فلٹر اور درخواست کی مثال کے ساتھ۔"
+sidebar_position: 6
+topics: [api, hifz, recitation]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+ہر وہ موقع جب استاد نے کوئی حصہ سنا اور نشان لگائے۔
+
+## درخواستیں {#calls}
+
+<Calls resource="recitations" />
+
+`to_repeat` خالی ہو تو حصہ پاس ہے۔ اسی لمحے [`portion.passed`](../webhooks.md#events) آپ کے ویب ہُکس کو بھی جاتا ہے۔
+
+## فلٹرز {#filters}
+
+<Filters resource="recitations" />
+
+## فیلڈز {#fields}
+
+<Fields resource="recitations" />

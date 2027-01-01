@@ -1,0 +1,33 @@
+---
+title: "دہرائی"
+title_meta: "Tilawah API میں دہرائی"
+description: "یاد کیے ہوئے کون سے حصے کس دن دہرانے ہیں، یہ Tilawah API سے پڑھیں۔ ہر فیلڈ، فلٹر اور درخواست کی مثال کے ساتھ۔"
+sidebar_position: 5
+topics: [api, revision, hifz]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+سیکھنے والے نے جو حصے یاد کیے، اور ہر ایک کس دن لوٹتا ہے۔ دنوں کا حساب [دہرائی کیسے چلتی ہے](../../learn/revision.md) میں ہے۔
+
+## درخواستیں {#calls}
+
+<Calls resource="revision" />
+
+آج کی فہرست کے لیے وہ سب مانگیں جس کی باری آج تک ہے:
+
+```text
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+```
+
+`passages` ہندسوں میں لکھے جاتے ہیں: `2:255` ایک آیت ہے، `2:1-20` مسلسل آیات، اور `2:285-3:9` ایک سورت سے اگلی تک جاتا ہے۔
+
+اسے صرف پڑھا جا سکتا ہے۔ حصہ تب آگے پیچھے ہوتا ہے جب استاد اس پر نشان لگائیں، یا سیکھنے والا دہرائی کے صفحے پر جواب دے۔
+
+## فلٹرز {#filters}
+
+<Filters resource="revision" />
+
+## فیلڈز {#fields}
+
+<Fields resource="revision" />

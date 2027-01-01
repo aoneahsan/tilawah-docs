@@ -1,0 +1,52 @@
+---
+title: "نشستیں"
+title_meta: "Tilawah API میں نشستیں"
+description: "Tilawah کی نشستیں API سے پڑھیں، مانگیں، وقت بدلیں اور منسوخ کریں۔ ہر فیلڈ، فلٹر اور ہر درخواست کی مثال کے ساتھ۔ اوقات UTC میں ہیں۔"
+sidebar_position: 1
+topics: [api, sessions]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+نشست دو لوگوں کے بیچ کا معاہدہ ہے، اس لیے API مانگتی ہے اور دوسرا فریق جواب دیتا ہے۔ مانگنے سے ایک **درخواست** بنتی ہے۔ استاد کے قبول کرنے پر وہ بک ہوتی ہے۔
+
+## درخواستیں {#calls}
+
+<Calls resource="sessions" />
+
+## نشست مانگیں {#ask}
+
+[خالی اوقات](./open-times.mdx) میں سے ایک لیں اور استاد کے ساتھ بھیجیں:
+
+```bash
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: thursday-lesson-2027-01-07" \
+  -d '{
+    "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+    "starts_at": "2027-01-07T16:30:00Z",
+    "kind": "single",
+    "note": "She has finished Al-Mulk to ayah 10."
+  }'
+```
+
+بکنگ کے قاعدے یہاں بھی وہی ہیں جو صفحے پر: ہر سیکھنے والے کو ہر استاد کے ساتھ ایک مفت آزمائش، اور صرف استاد کے کھلے اوقات۔
+
+<Fields resource="sessions" sent />
+
+## وقت بدلیں {#move}
+
+`PATCH` سے نیا `starts_at` بھیجیں۔ دوسرے فریق کے ہاں کہنے تک نشست اپنے وقت پر رہتی ہے؛ تب تک نیا وقت `proposed_times` میں ہے۔
+
+## ایک منسوخ کریں {#cancel}
+
+`DELETE` اسے دونوں کے لیے منسوخ کرتا ہے اور دوسرے فریق کو بتاتا ہے۔ کلید کے پاس `sessions:delete` ہونی چاہیے۔
+
+## فلٹرز {#filters}
+
+<Filters resource="sessions" />
+
+## فیلڈز {#fields}
+
+<Fields resource="sessions" />
