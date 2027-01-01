@@ -6,7 +6,7 @@ description: "Tilawahが今どこで動くか、スマートフォンやパソ�
 topics: [install, start]
 ---
 
-## ブラウザで {#web}
+## ブラウザーで {#web}
 
 スマートフォンかパソコンのChrome、Edge、Safari、Firefoxで[tilawah.aoneahsan.com](https://tilawah.aoneahsan.com/ja)を開いてください。ダウンロードするものはありません。
 

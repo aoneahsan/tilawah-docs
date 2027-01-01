@@ -16,7 +16,7 @@ Você precisa de um app autenticador, como o Google Authenticator ou o 1Password
 3. Digite os seis números que o app mostra.
 4. Guarde os dez códigos de recuperação em lugar seguro. Você só os vê desta vez.
 
-Um navegador de confiança pode pular o código por sete dias. Deixe isso desligado em um computador que você divide.
+Um navegador de confiança pode pular o código por 30 dias. Deixe isso desligado em um computador que você divide.
 
 ## Você perdeu o celular {#lost}
 

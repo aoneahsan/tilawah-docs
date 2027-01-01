@@ -16,7 +16,7 @@ Necesitas una app de autenticación, como Google Authenticator o 1Password. Toma
 3. Escribe los seis dígitos que muestra la app.
 4. Guarda los diez códigos de recuperación en un lugar seguro. Solo los ves esta vez.
 
-Un navegador de confianza puede saltarse el código durante siete días. No lo actives en una computadora que compartes.
+Un navegador de confianza puede saltarse el código durante 30 días. No lo actives en una computadora que compartes.
 
 ## Perdiste tu celular {#lost}
 

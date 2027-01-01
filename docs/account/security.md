@@ -16,7 +16,7 @@ You need an authenticator app, such as Google Authenticator or 1Password. It tak
 3. Type the six digits the app shows.
 4. Keep the ten recovery codes somewhere safe. You see them only this once.
 
-A browser you trust can skip the code for seven days. Leave that off on a computer you share.
+A browser you trust can skip the code for 30 days. Leave that off on a computer you share.
 
 ## You've lost your phone {#lost}
 

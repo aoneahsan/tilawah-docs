@@ -16,7 +16,7 @@ Il vous faut une appli d’authentification, comme Google Authenticator ou 1Pass
 3. Tapez les six chiffres affichés par l’appli.
 4. Gardez les dix codes de secours en lieu sûr. Vous ne les voyez que cette fois.
 
-Un navigateur de confiance peut se passer du code pendant sept jours. Laissez cette option coupée sur un ordinateur que vous partagez.
+Un navigateur de confiance peut se passer du code pendant 30 jours. Laissez cette option coupée sur un ordinateur que vous partagez.
 
 ## Vous avez perdu votre téléphone {#lost}
 
