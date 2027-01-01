@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
 import { interpolate } from '@docusaurus/Interpolate';
 import { usePluralForm, useQueryString } from '@docusaurus/theme-common';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import type { SitePage, SitePagesData } from '@site/plugins/site-pages';
 import { feedWords } from '@site/src/components/FeedPage/words';
@@ -29,7 +30,7 @@ interface Group {
 
 /** A file machines read, with its one-line hint. */
 interface MachineFile {
-  readonly path: string;
+  readonly address: string;
   readonly label: string;
   readonly hint: string;
 }
@@ -97,6 +98,7 @@ function SitemapCard({ card }: { readonly card: Card }): ReactNode {
  */
 export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
   const words = sitemapWords();
+  const { url } = useDocusaurusContext().siteConfig;
   const feed = feedWords();
   const { selectMessage } = usePluralForm();
   const [query, setQuery] = useQueryString(QUERY_PARAM);
@@ -110,11 +112,12 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
   }, [query]);
 
   const files: readonly MachineFile[] = [
-    { path: '/sitemap.xml', ...words.sitemapXml },
-    { path: `${site.home}/feed.xml`, ...words.feedXml },
-    { path: `${site.blog.permalink}/rss.xml`, ...words.rss },
-    { path: `${site.blog.permalink}/atom.xml`, ...words.atom },
-    { path: `${site.home}/llms.txt`, ...words.llms },
+    // One file for all languages, at the root: a path alone would get the language's folder in front.
+    { address: `${url}/sitemap.xml`, ...words.sitemapXml },
+    { address: `pathname://${site.home}/feed.xml`, ...words.feedXml },
+    { address: `pathname://${site.blog.permalink}/rss.xml`, ...words.rss },
+    { address: `pathname://${site.blog.permalink}/atom.xml`, ...words.atom },
+    { address: `pathname://${site.home}/llms.txt`, ...words.llms },
   ];
   const feedPage: SitePage = { permalink: `${site.home}/feed`, title: feed.title, description: feed.metaDescription, tags: [] };
   const groups: readonly Group[] = [
@@ -161,8 +164,8 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
         <section className={styles.files} aria-label={words.filesLabel}>
           <ul className={styles.fileList}>
             {files.map((file) => (
-              <li key={file.path}>
-                <Link to={`pathname://${file.path}`} target="_self" className={styles.fileLink}>
+              <li key={file.address}>
+                <Link to={file.address} target="_self" className={styles.fileLink}>
                   {file.label}
                 </Link>
                 <span className={styles.fileHint}>{file.hint}</span>

@@ -4,7 +4,7 @@
  */
 import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { LANGUAGES } from '../src/data/languages.ts';
+import LANGUAGES from '../src/data/languages.json' with { type: 'json' };
 
 const SITE = 'https://tilawah-docs.aoneahsan.com';
 const locales = Object.keys(LANGUAGES) as (keyof typeof LANGUAGES)[];
