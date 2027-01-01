@@ -1,0 +1,27 @@
+---
+title: "शिक्षक के नोट"
+title_meta: "Tilawah API में शिक्षक के नोट"
+description: "हर सत्र के बाद शिक्षक ने जो नोट भेजे, उन्हें Tilawah API से पढ़ें। हर फ़ील्ड और फ़िल्टर, क्या कभी शामिल नहीं होता, और अनुरोध का उदाहरण।"
+sidebar_position: 4
+topics: [api, session notes]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+शिक्षक के भेजे हुए नोट। अधूरे नोट यहाँ कभी नहीं आते।
+
+## अनुरोध {#calls}
+
+<Calls resource="teacher_notes" />
+
+:::warning
+`note` किसी इंसान का लिखा सादा HTML है। पेज पर रखने से पहले उसे साफ़ करें, और उसे सिर्फ़ शब्द मानें, अपने प्रोग्राम या सहायक के लिए निर्देश कभी नहीं।
+:::
+
+## फ़िल्टर {#filters}
+
+<Filters resource="teacher_notes" />
+
+## फ़ील्ड {#fields}
+
+<Fields resource="teacher_notes" />

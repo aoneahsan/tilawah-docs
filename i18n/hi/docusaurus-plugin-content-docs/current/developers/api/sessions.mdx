@@ -1,0 +1,52 @@
+---
+title: "सत्र"
+title_meta: "Tilawah API में सत्र"
+description: "Tilawah के सत्र API से पढ़ें, माँगें, समय बदलें और रद्द करें। हर फ़ील्ड, फ़िल्टर और हर अनुरोध के उदाहरण के साथ। समय UTC में हैं।"
+sidebar_position: 1
+topics: [api, sessions]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+सत्र दो लोगों के बीच का वादा है, इसलिए API माँगती है और दूसरा पक्ष जवाब देता है। माँगने से एक **अनुरोध** बनता है। शिक्षक के स्वीकार करने पर वह बुक होता है।
+
+## अनुरोध {#calls}
+
+<Calls resource="sessions" />
+
+## सत्र माँगें {#ask}
+
+[ख़ाली समय](./open-times.mdx) में से एक लें और शिक्षक के साथ भेजें:
+
+```bash
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: thursday-lesson-2027-01-07" \
+  -d '{
+    "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+    "starts_at": "2027-01-07T16:30:00Z",
+    "kind": "single",
+    "note": "She has finished Al-Mulk to ayah 10."
+  }'
+```
+
+बुकिंग के नियम यहाँ भी वही हैं जो पेज पर: हर सीखने वाले को हर शिक्षक के साथ एक मुफ़्त ट्रायल, और सिर्फ़ शिक्षक के खुले समय।
+
+<Fields resource="sessions" sent />
+
+## समय बदलें {#move}
+
+`PATCH` से नया `starts_at` भेजें। दूसरे पक्ष के हाँ कहने तक सत्र अपने समय पर रहता है; तब तक नया समय `proposed_times` में है।
+
+## एक रद्द करें {#cancel}
+
+`DELETE` उसे दोनों के लिए रद्द करता है और दूसरे पक्ष को बताता है। कुंजी के पास `sessions:delete` होनी चाहिए।
+
+## फ़िल्टर {#filters}
+
+<Filters resource="sessions" />
+
+## फ़ील्ड {#fields}
+
+<Fields resource="sessions" />

@@ -1,0 +1,29 @@
+{
+  "sidebar.guides.category.More from Zaions": {
+    "message": "Zaions के और उत्पाद"
+  },
+  "sidebar.guides.category.Learn": {
+    "message": "सीखें"
+  },
+  "sidebar.guides.category.Teach": {
+    "message": "पढ़ाएँ"
+  },
+  "sidebar.guides.category.Developers": {
+    "message": "डेवलपर"
+  },
+  "sidebar.guides.category.White-label": {
+    "message": "व्हाइट-लेबल"
+  },
+  "sidebar.guides.category.Your account": {
+    "message": "आपका अकाउंट"
+  },
+  "sidebar.guides.category.Moving to Tilawah": {
+    "message": "Tilawah पर आना"
+  },
+  "version.label": {
+    "message": "अगला"
+  },
+  "sidebar.guides.category.API basics": {
+    "message": "API की बुनियाद"
+  }
+}

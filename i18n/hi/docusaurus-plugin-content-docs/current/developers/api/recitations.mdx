@@ -1,0 +1,25 @@
+---
+title: "सुने गए हिस्से"
+title_meta: "Tilawah API में सुने गए हिस्से"
+description: "शिक्षक ने कौन-से हिस्से सुने, क्या दोहराना है और आगे क्या दिया, यह Tilawah API से पढ़ें। हर फ़ील्ड, फ़िल्टर और अनुरोध के उदाहरण के साथ।"
+sidebar_position: 6
+topics: [api, hifz, recitation]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+हर वह मौक़ा जब शिक्षक ने कोई हिस्सा सुना और निशान लगाए।
+
+## अनुरोध {#calls}
+
+<Calls resource="recitations" />
+
+`to_repeat` ख़ाली हो तो हिस्सा पास है। उसी पल [`portion.passed`](../webhooks.md#events) आपके वेबहुक को भी जाता है।
+
+## फ़िल्टर {#filters}
+
+<Filters resource="recitations" />
+
+## फ़ील्ड {#fields}
+
+<Fields resource="recitations" />

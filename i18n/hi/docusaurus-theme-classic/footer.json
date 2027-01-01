@@ -1,0 +1,74 @@
+{
+  "link.item.label.Feed": {
+    "message": "नई ख़बरें RSS से"
+  },
+  "link.item.label.Sitemap": {
+    "message": "साइटमैप"
+  },
+  "link.item.label.What’s new": {
+    "message": "नया क्या है"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaions के और उत्पाद"
+  },
+  "link.item.label.In your browser": {
+    "message": "आपके ब्राउज़र में"
+  },
+  "link.item.label.Learn": {
+    "message": "सीखें"
+  },
+  "link.item.label.Teach": {
+    "message": "पढ़ाएँ"
+  },
+  "link.item.label.Developers": {
+    "message": "डेवलपर"
+  },
+  "link.item.label.White-label": {
+    "message": "व्हाइट-लेबल"
+  },
+  "link.title.Get Tilawah": {
+    "message": "Tilawah पाएँ"
+  },
+  "link.title.Guides": {
+    "message": "गाइड"
+  },
+  "link.title.Build": {
+    "message": "बनाएँ"
+  },
+  "link.title.This site": {
+    "message": "यह साइट"
+  },
+  "link.item.label.Your account": {
+    "message": "आपका अकाउंट"
+  },
+  "link.item.label.Questions": {
+    "message": "सवाल"
+  },
+  "link.item.label.Get help": {
+    "message": "मदद लें"
+  },
+  "link.item.label.Moving to Tilawah": {
+    "message": "Tilawah पर आना"
+  },
+  "link.item.label.On your home screen": {
+    "message": "आपकी होम स्क्रीन पर"
+  },
+  "link.item.label.Pricing": {
+    "message": "क़ीमत"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "निजता नीति"
+  },
+  "link.item.label.Terms of Service": {
+    "message": "सेवा की शर्तें"
+  },
+  "link.item.label.About the developer": {
+    "message": "डेवलपर के बारे में"
+  },
+  "link.item.label.llms.txt": {
+    "message": "llms.txt"
+  },
+  "copyright": {
+    "message": "<a href=\"https://aoneahsan.com\" target=\"_blank\" rel=\"noopener\">Zaions टीम ने प्यार से बनाया</a>"
+  }
+}

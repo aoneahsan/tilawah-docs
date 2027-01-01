@@ -1,0 +1,34 @@
+---
+title: "होमवर्क"
+title_meta: "Tilawah API में होमवर्क"
+description: "Tilawah API से किसी अकाउंट और उसके बच्चों का होमवर्क पढ़ें और उसे पूरा दर्ज करें। हर फ़ील्ड, हर फ़िल्टर और हर अनुरोध के उदाहरण के साथ।"
+sidebar_position: 3
+topics: [api, homework]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+पाठों के बीच शिक्षक ने क्या माँगा।
+
+## अनुरोध {#calls}
+
+<Calls resource="homework" />
+
+## पूरा दर्ज करें {#done}
+
+```bash
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "done": true }'
+```
+
+सिर्फ़ `done` फ़ील्ड बदला जा सकता है। जिस होमवर्क में `needs_recording` हो वह [रिकॉर्डिंग](../../learn/recordings.md) से ही पूरा होता है, जो अभ्यास पेज से भेजी जाती है।
+
+## फ़िल्टर {#filters}
+
+<Filters resource="homework" />
+
+## फ़ील्ड {#fields}
+
+<Fields resource="homework" />

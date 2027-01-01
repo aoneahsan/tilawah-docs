@@ -1,0 +1,27 @@
+---
+title: "ख़ाली समय"
+title_meta: "Tilawah API में ख़ाली समय"
+description: "अकाउंट जिन शिक्षकों से सीखता है, उनके अगले दो हफ़्ते के ख़ाली समय ढूँढें। हर फ़ील्ड, फ़िल्टर और अनुरोध के उदाहरण के साथ।"
+sidebar_position: 2
+topics: [api, booking]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+अगले 14 दिनों के ख़ाली समय, उन शिक्षकों के साथ जिनसे यह अकाउंट पहले से सीखता है। शिक्षक की अपनी कुंजी हो तो ये उनके अपने ख़ाली समय हैं।
+
+नए शिक्षक के साथ पहला पाठ [शिक्षकों की सूची](https://tilawah.aoneahsan.com/hi/teachers) से बुक होता है, जहाँ पहले उनके बारे में पढ़ा जा सकता है।
+
+## अनुरोध {#calls}
+
+<Calls resource="open_times" />
+
+आपके पढ़ने और माँगने के बीच कोई समय जा सकता है। तब `409` आता है; सूची फिर पढ़ें और दूसरा समय लें।
+
+## फ़िल्टर {#filters}
+
+<Filters resource="open_times" />
+
+## फ़ील्ड {#fields}
+
+<Fields resource="open_times" />

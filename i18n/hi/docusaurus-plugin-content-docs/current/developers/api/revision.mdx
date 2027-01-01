@@ -1,0 +1,33 @@
+---
+title: "दोहराई"
+title_meta: "Tilawah API में दोहराई"
+description: "याद किए कौन-से हिस्से किस दिन दोहराने हैं, यह Tilawah API से पढ़ें। हर फ़ील्ड, फ़िल्टर और अनुरोध के उदाहरण के साथ।"
+sidebar_position: 5
+topics: [api, revision, hifz]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+सीखने वाले ने जो हिस्से याद किए, और हर एक किस दिन लौटता है। दिनों का हिसाब [दोहराई कैसे चलती है](../../learn/revision.md) में है।
+
+## अनुरोध {#calls}
+
+<Calls resource="revision" />
+
+आज की सूची के लिए वह सब माँगें जो आज तक का बाक़ी है:
+
+```text
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+```
+
+`passages` अंकों में लिखे जाते हैं: `2:255` एक आयत है, `2:1-20` लगातार आयतें, और `2:285-3:9` एक सूरह से अगली तक जाता है।
+
+इसे सिर्फ़ पढ़ा जा सकता है। हिस्सा तब आगे-पीछे होता है जब शिक्षक उस पर निशान लगाएँ, या सीखने वाला दोहराई पेज पर जवाब दे।
+
+## फ़िल्टर {#filters}
+
+<Filters resource="revision" />
+
+## फ़ील्ड {#fields}
+
+<Fields resource="revision" />
