@@ -20,6 +20,8 @@ Você pode fazer isso para cada filho. Depois, ao reservar, você escolhe para q
 
 O nome e a idade, e só depois que você reserva com esse professor para o seu filho. A partir daí ele vê as sessões, as tarefas e o hifz do seu filho com ele. Mensagens sobre uma criança vão para você.
 
+Duas coisas dependem de você, professor por professor. Na sua página **Família**, abra **O que cada professor vê** abaixo da criança e desative **Hifz e revisão** ou **Gravações**. Vale na hora, e você pode ativar de novo quando quiser. O que o professor escreveu sobre as próprias sessões fica com ele, e você continua vendo tudo.
+
 ## Sua página de cada semana {#week}
 
 Cada filho tem uma coluna: as sessões desta semana, o Sabaq, o que há para revisar, as tarefas e os cursos. Escolha o hifz de um filho para ver [os trinta juz](./revision.md#map) e as palavras que continuam escapando.

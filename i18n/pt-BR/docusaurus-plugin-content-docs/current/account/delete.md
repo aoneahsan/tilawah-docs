@@ -6,6 +6,10 @@ sidebar_position: 3
 topics: [privacy, deletion]
 ---
 
+## Antes, guarde uma cópia {#copy}
+
+Em **Configurações**, dentro de **Conta**, escolha **Baixar meus dados**. Um único arquivo ZIP fica salvo no seu aparelho: tabelas com suas sessões, notas, tarefas, hifz e mensagens, e suas gravações em arquivos de som. No app Android, você escolhe para onde o arquivo vai.
+
 ## Sua conta inteira {#account}
 
 1. Abra **Configurações**, depois **Conta**.

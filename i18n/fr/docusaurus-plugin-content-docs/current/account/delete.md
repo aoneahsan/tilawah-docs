@@ -6,6 +6,10 @@ sidebar_position: 3
 topics: [privacy, deletion]
 ---
 
+## Gardez d’abord une copie {#copy}
+
+Dans **Paramètres**, sous **Compte**, choisissez **Télécharger mes données**. Un seul fichier ZIP est enregistré sur votre appareil : des tableaux de vos séances, notes, devoirs, hifz et messages, et vos enregistrements en fichiers audio. Dans l’application Android, vous choisissez où va le fichier.
+
 ## Tout votre compte {#account}
 
 1. Ouvrez **Paramètres**, puis **Compte**.

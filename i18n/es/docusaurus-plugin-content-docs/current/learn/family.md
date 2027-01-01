@@ -20,6 +20,8 @@ Puedes hacerlo con cada hijo. Desde entonces, al reservar eliges para quién es 
 
 El nombre y la edad, y solo cuando ya has reservado con ese docente para tu hijo. Después ve las sesiones, las tareas y el hifz de tu hijo con él. Los mensajes sobre un niño te llegan a ti.
 
+Dos cosas dependen de ti, docente por docente. En tu página **Familia**, abre **Lo que ve cada docente** debajo del niño y desactiva **Hifz y repaso** o **Grabaciones**. Se aplica al instante y puedes volver a activarlo cuando quieras. Lo que el docente escribió sobre sus propias sesiones se queda con él, y tú sigues viéndolo todo.
+
 ## Tu página de cada semana {#week}
 
 Cada hijo tiene una columna: las sesiones de esta semana, el Sabaq, lo que toca repasar, las tareas y los cursos. Elige el hifz de un hijo para ver [los treinta yuz](./revision.md#map) y las palabras que se siguen escapando.

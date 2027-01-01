@@ -6,6 +6,10 @@ sidebar_position: 3
 topics: [privacy, deletion]
 ---
 
+## Take a copy first {#copy}
+
+In **Settings**, under **Account**, choose **Download my data**. One ZIP file is saved on your device: tables of your sessions, notes, homework, hifz and messages, and your recordings as sound files. In the Android app you choose where the file goes.
+
 ## Your whole account {#account}
 
 1. Open **Settings**, then **Account**.

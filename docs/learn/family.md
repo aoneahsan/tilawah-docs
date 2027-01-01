@@ -20,6 +20,8 @@ You can do this for each child. From then on you choose who a session is for whe
 
 A first name and an age, and only once you've booked that teacher for the child. After that they see the child's sessions, homework and hifz with them. Messages about a child go to you.
 
+Two things are up to you, teacher by teacher. On your **Family** page, open **What each teacher sees** under the child and turn **Hifz and revision** or **Recordings** off. It takes effect at once, and you can turn it back on whenever you like. What the teacher wrote about their own sessions stays with them, and you keep seeing everything.
+
 ## Your page each week {#week}
 
 Every child has a column: sessions this week, the Sabaq, what's due for revision, homework and courses. Choose a child's hifz to see [the thirty Juz](./revision.md#map) and the words that keep slipping.

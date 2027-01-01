@@ -20,6 +20,8 @@ Faites-le pour chaque enfant. Ensuite, à chaque réservation, vous choisissez p
 
 Le prénom et l’âge, et seulement une fois que vous avez réservé avec cet enseignant pour votre enfant. Il voit ensuite les séances, les devoirs et le hifz de votre enfant avec lui. Les messages sur un enfant arrivent chez vous.
 
+Deux choses dépendent de vous, enseignant par enseignant. Sur votre page **Famille**, ouvrez **Ce que voit chaque enseignant** sous l’enfant et désactivez **Hifz et révision** ou **Enregistrements**. C’est immédiat, et vous pouvez les réactiver quand vous voulez. Ce que l’enseignant a écrit sur ses propres séances reste chez lui, et vous continuez à tout voir.
+
 ## Votre page de chaque semaine {#week}
 
 Chaque enfant a une colonne : les séances de la semaine, le Sabaq, ce qui est à réviser, les devoirs et les cours. Choisissez le hifz d’un enfant pour voir [les trente juz](./revision.md#map) et les mots qui échappent encore.

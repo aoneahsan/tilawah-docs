@@ -6,6 +6,10 @@ sidebar_position: 3
 topics: [privacy, deletion]
 ---
 
+## Guarda antes una copia {#copy}
+
+En **Configuración**, dentro de **Cuenta**, elige **Descargar mis datos**. Se guarda un solo archivo ZIP en tu dispositivo: tablas con tus sesiones, notas, tareas, hifz y mensajes, y tus grabaciones como archivos de sonido. En la app de Android eliges adónde va el archivo.
+
 ## Tu cuenta entera {#account}
 
 1. Abre **Configuración**, luego **Cuenta**.
