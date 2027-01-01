@@ -2,7 +2,7 @@
 
 **Last Updated:** 2027-01-01
 
-Node 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`), Yarn 4.18.1 (`packageManager`, `.yarnrc.yml`:
+Node 26.15.1 LTS (`.nvmrc`), Yarn 4.19.0 (`packageManager`, `.yarnrc.yml`:
 `nodeLinker: node-modules`, `npmMinimalAgeGate: 0`). Upgrade with `npx -y npm-check-updates -u --reject typescript`,
 latest stable, then `yarn typecheck` and `yarn build`. This file is excluded from the published site
 (`docusaurus.config.ts` → docs `exclude`).
@@ -12,6 +12,7 @@ latest stable, then `yarn typecheck` and `yarn build`. This file is excluded fro
 | `@docusaurus/core`, `faster`, `preset-classic`, `theme-common` | 3.10.2 | runtime | The site generator, its fast build, docs, blog, sitemap and theme |
 | `@easyops-cn/docusaurus-search-local` | ^0.55.3 | runtime | Search in the browser, from an index made at build time |
 | `@fontsource-variable/readex-pro`, `reem-kufi` | ^6.0.2 | runtime | The app's two typefaces, served from this site |
+| `@fontsource-variable/noto-naskh-arabic`, `noto-nastaliq-urdu`, `noto-sans-arabic`, `noto-sans-devanagari`, `noto-sans-jp`, `noto-sans-sc`, `onest` | ^6.0.1, ^6.0.2 | runtime | One typeface for each script the other nine languages need; a reader downloads only their own |
 | `@mdx-js/react` | ^3.1.1 | runtime | MDX pages |
 | `prism-react-renderer` | ^2.4.1 | runtime | Code colours |
 | `react`, `react-dom` | ^19.3.1 | runtime | The pages themselves |
@@ -33,7 +34,10 @@ latest stable, then `yarn typecheck` and `yarn build`. This file is excluded fro
   so a move to 7 needs no config change.
 - `build` sets `NODE_OPTIONS=--no-experimental-webstorage`: Docusaurus' SSG touches Node 26's disabled `localStorage`
   and prints an ExperimentalWarning. Upstream has no option; re-check on each Docusaurus minor and remove the flag
-  when a build without it prints nothing.
+  when a build without it prints nothing. The flag is set in `plugins/build-languages.mts`.
+- Each language is built in a process of its own (`plugins/build-languages.mts`): `@easyops-cn/docusaurus-search-local`
+  0.55.3 loads its language once a process, so one run for all would index the later languages as English and stop at
+  Chinese. Re-check on each release of it.
 - `markdown.mdx1Compat.headingIds` stays on: `future.v4` turns it off, and every page writes its section ids as `{#id}`.
 
 ## History

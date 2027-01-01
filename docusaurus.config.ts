@@ -49,7 +49,12 @@ const config: Config = {
   onBrokenAnchors: 'throw',
   onDuplicateRoutes: 'throw',
   markdown: { format: 'detect', mdx1Compat: { comments: false, admonitions: false, headingIds: true }, hooks: { onBrokenMarkdownLinks: 'throw', onBrokenMarkdownImages: 'throw' } },
-  i18n: { defaultLocale: 'en', locales: Object.keys(LANGUAGES), localeConfigs: LANGUAGES },
+  i18n: {
+    defaultLocale: 'en',
+    locales: Object.keys(LANGUAGES),
+    // Said outright, because a language that is built alone would otherwise be put at the root.
+    localeConfigs: Object.fromEntries(Object.entries(LANGUAGES).map(([tag, words]) => [tag, { ...words, baseUrl: tag === 'en' ? '/' : `/${tag}/` }])),
+  },
 
   headTags: [
     { tagName: 'link', attributes: { rel: 'icon', href: '/favicon.ico', sizes: '32x32' } },

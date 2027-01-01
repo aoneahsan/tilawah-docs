@@ -1,6 +1,6 @@
 # Tilawah docs
 
-**Last Updated:** 2026-12-31
+**Last Updated:** 2027-01-01
 
 Public Docusaurus site at `https://tilawah-docs.aoneahsan.com`. 🔴 **Everything in this repository is public**: no
 secret, account detail, private plan or open security finding, in a page, a comment or a commit message.
@@ -21,6 +21,16 @@ secret, account detail, private plan or open security finding, in a page, a comm
 - `static/openapi.json` is a copy of the live description. Fetch it again when the API changes.
 - Links to our own sites are followed; every other outside link is `nofollow`. `src/theme/MDXComponents/A.tsx` does it.
 - A page that moves gets a redirect in the same commit; no published address is dropped.
+
+## Ten languages
+
+- The list and its order: `src/data/languages.ts`. English is at the root, the others under `/<code>/`.
+- Pages: `i18n/<code>/docusaurus-plugin-content-docs/current/`, the same paths as `docs/`. Words in components and data:
+  `i18n/<code>/code.json`, keyed by the English. A changed English sentence is changed in all ten in the same commit.
+- Words, register and names that stay in Latin script follow `docs/i18n/GLOSSARY.md` in the app's repository. No machine
+  translation service.
+- `yarn build` builds the languages one after the other; `node plugins/build-languages.mts ja ur` does only those two,
+  into the pages already in `build/`. `yarn build` afterwards, before publishing: it joins the sitemaps and checks.
 
 ## Where things are
 

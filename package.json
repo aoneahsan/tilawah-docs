@@ -11,7 +11,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node plugins/join-sitemaps.mts && node seo/finish.mjs build docs && node plugins/seo-contract.mts",
+    "build": "node plugins/build-languages.mts && node plugins/join-sitemaps.mts && node seo/finish.mjs build docs && node plugins/seo-contract.mts",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
     "typecheck": "tsc"

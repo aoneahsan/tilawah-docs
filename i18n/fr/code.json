@@ -1357,5 +1357,8 @@
   },
   "docs.sitemap.file.llms.label": {
     "message": "llms.txt"
+  },
+  "Numbers, words and science for the days without a lesson, two minutes at a time.": {
+    "message": "Des nombres, des mots et des sciences pour les jours sans leçon, deux minutes à la fois."
   }
 }

@@ -1357,5 +1357,8 @@
   },
   "docs.sitemap.file.llms.label": {
     "message": "llms.txt"
+  },
+  "Numbers, words and science for the days without a lesson, two minutes at a time.": {
+    "message": "没有课的日子，学点数字、词语和科学，一次两分钟。"
   }
 }

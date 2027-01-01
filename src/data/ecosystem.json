@@ -248,6 +248,16 @@
   "main": null
  },
  {
+  "id": "learnquest",
+  "name": "LearnQuest",
+  "url": "https://learnqai.aoneahsan.com",
+  "visit": "LearnQuest",
+  "runs": [
+   "In your browser"
+  ],
+  "line": "Numbers, words and science for the days without a lesson, two minutes at a time."
+ },
+ {
   "id": "slackvault",
   "name": "SlackVault",
   "url": "https://slackvault.aoneahsan.com",
