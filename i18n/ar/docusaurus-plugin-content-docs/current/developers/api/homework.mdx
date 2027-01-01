@@ -1,0 +1,34 @@
+---
+title: "الواجب"
+title_meta: "الواجبات في واجهة Tilawah API"
+description: "قراءة واجبات الحساب وأطفاله وتعليمها منجزة عبر Tilawah API. مع كل حقل وعامل تصفية ومثال لكل طلب."
+sidebar_position: 3
+topics: [api, homework]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+ما طلبه المعلّم بين الدروس.
+
+## الطلبات {#calls}
+
+<Calls resource="homework" />
+
+## تعليمه منجزًا {#done}
+
+```bash
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "done": true }'
+```
+
+الحقل `done` وحده قابل للتغيير. والواجب الذي فيه `needs_recording` يكتمل [بالتسجيل نفسه](../../learn/recordings.md) المُرسَل من صفحة التدريب.
+
+## عوامل التصفية {#filters}
+
+<Filters resource="homework" />
+
+## الحقول {#fields}
+
+<Fields resource="homework" />

@@ -1,0 +1,33 @@
+---
+title: "المراجعة"
+title_meta: "المراجعة في Tilawah API"
+description: "قراءة المقاطع المحفوظة التي حان وقت مراجعتها وفي أي يوم عبر Tilawah API. مع كل حقل وعامل تصفية ومثال للطلب."
+sidebar_position: 5
+topics: [api, revision, hifz]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+المقاطع التي حفظها المتعلّم، واليوم الذي يعود فيه كل منها. وتشرح [كيف تعمل المراجعة](../../learn/revision.md) هذه الأيام.
+
+## الطلبات {#calls}
+
+<Calls resource="revision" />
+
+لقائمة اليوم، يُطلب كل ما حان حتى اليوم:
+
+```text
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+```
+
+تُكتب `passages` أرقامًا: `2:255` آية واحدة، و`2:1-20` مقطع متصل، و`2:285-3:9` يمتد من سورة إلى التي تليها.
+
+هذا للقراءة فقط. يتحرك المقطع حين يعلّمه المعلّم، أو حين يجيب المتعلّم في صفحة المراجعة.
+
+## عوامل التصفية {#filters}
+
+<Filters resource="revision" />
+
+## الحقول {#fields}
+
+<Fields resource="revision" />

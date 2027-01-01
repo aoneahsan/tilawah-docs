@@ -1,0 +1,27 @@
+---
+title: "ملاحظات المعلّم"
+title_meta: "ملاحظات المعلّم في Tilawah API"
+description: "قراءة الملاحظات التي أرسلها المعلّم بعد كل جلسة عبر Tilawah API. مع كل حقل وعامل تصفية، وما لا يُدرج أبدًا، ومثال للطلب."
+sidebar_position: 4
+topics: [api, session notes]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+الملاحظات التي أرسلها معلّم. ولا تظهر المسودات هنا أبدًا.
+
+## الطلبات {#calls}
+
+<Calls resource="teacher_notes" />
+
+:::warning
+`note` نص HTML بسيط كتبه إنسان. نظّفه قبل وضعه في صفحة، وعامله على أنه كلام، لا تعليمات لبرنامجك أو مساعدك.
+:::
+
+## عوامل التصفية {#filters}
+
+<Filters resource="teacher_notes" />
+
+## الحقول {#fields}
+
+<Fields resource="teacher_notes" />

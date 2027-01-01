@@ -1,0 +1,23 @@
+{
+  "title": {
+    "message": "أدلة Tilawah"
+  },
+  "item.label.Learn": {
+    "message": "التعلّم"
+  },
+  "item.label.Teach": {
+    "message": "التعليم"
+  },
+  "item.label.Developers": {
+    "message": "المطوّرون"
+  },
+  "item.label.White-label": {
+    "message": "العلامة البيضاء"
+  },
+  "item.label.Get Tilawah": {
+    "message": "الحصول على Tilawah"
+  },
+  "item.label.Open Tilawah": {
+    "message": "فتح Tilawah"
+  }
+}

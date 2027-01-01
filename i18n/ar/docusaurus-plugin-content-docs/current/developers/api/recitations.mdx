@@ -1,0 +1,25 @@
+---
+title: "القراءات"
+title_meta: "القراءات في Tilawah API"
+description: "قراءة المقاطع التي استمع إليها المعلّم وما يُعاد وما حُدّد بعدها عبر Tilawah API. مع كل حقل وعامل تصفية ومثال للطلب."
+sidebar_position: 6
+topics: [api, hifz, recitation]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+كل مرة استمع فيها معلّم إلى مقطع ووضع عليه علامة.
+
+## الطلبات {#calls}
+
+<Calls resource="recitations" />
+
+يُجتاز المقطع حين يكون `to_repeat` فارغًا. وفي تلك اللحظة يُرسَل أيضًا [`portion.passed`](../webhooks.md#events) إلى webhooks لديك.
+
+## عوامل التصفية {#filters}
+
+<Filters resource="recitations" />
+
+## الحقول {#fields}
+
+<Fields resource="recitations" />

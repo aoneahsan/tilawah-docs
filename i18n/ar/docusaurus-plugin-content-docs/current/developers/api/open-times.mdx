@@ -1,0 +1,27 @@
+---
+title: "الأوقات المتاحة"
+title_meta: "الأوقات المتاحة في Tilawah API"
+description: "العثور على أوقات متاحة في الأسبوعين القادمين لدى المعلّمين الذين يتعلّم معهم الحساب. مع كل حقل وعامل تصفية ومثال للطلب."
+sidebar_position: 2
+topics: [api, booking]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+الأوقات المتاحة في الأيام الأربعة عشر القادمة لدى معلّمين يتعلّم معهم هذا الحساب. وبمفتاح المعلّم نفسه فهي أوقاته المتاحة.
+
+يُحجز الدرس الأول مع معلّم جديد من [الدليل](https://tilawah.aoneahsan.com/ar/teachers)، حيث يمكن القراءة عنه أولًا.
+
+## الطلبات {#calls}
+
+<Calls resource="open_times" />
+
+قد يُحجز الوقت بين قراءتك له وطلبه. عندها يأتي `409`؛ فتُقرأ القائمة من جديد ويُؤخذ غيره.
+
+## عوامل التصفية {#filters}
+
+<Filters resource="open_times" />
+
+## الحقول {#fields}
+
+<Fields resource="open_times" />

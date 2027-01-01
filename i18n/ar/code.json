@@ -1,0 +1,1361 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "هذه الصفحة لا تستجيب."
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "إنتقل للأعلى"
+  },
+  "theme.blog.archive.title": {
+    "message": "أرشيف"
+  },
+  "theme.blog.archive.description": {
+    "message": "أرشيف"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "التنقل في صفحة قائمة المدونة"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "أحدث الإدخالات"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "أقدم الإدخالات"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "التنقل في صفحة مقالات المدونة"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "أحدث المقالات"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "أقدم المقالات"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "عرض كل الوسوم"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "حسب الجهاز"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "الوضع الفاتح"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "الوضع الداكن"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "التبديل بين الوضع الداكن والفاتح (الحالي {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "التنقل التفصيلي"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "صفحة التوثيق"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "السابق"
+  },
+  "theme.docs.paginator.next": {
+    "message": "التالي"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "مستند موسوم واحد|{count} مستندات موسومة"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} مستند موسوم بـ \"{tagName}\""
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "الإصدار: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "هذه الوثائق لم يتم طرحها بَعـد للإصدار {siteTitle} {versionLabel}."
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "هذه هي وثائق {siteTitle} {versionLabel}، التي لم تعد تتم صيانتها بشكل نشط."
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "للحصول على أحدث الوثائق، راجع {latestVersionLink} ({versionLabel})."
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "احدث إصدار"
+  },
+  "theme.common.editThisPage": {
+    "message": "تعديل هذه الصفحة"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "إرتباط مُبـاشر بالعنوان {heading}"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " في {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " بواسطة {user}"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخر تحديث {atDate}{byUser}"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "الإصدارات"
+  },
+  "theme.NotFound.title": {
+    "message": "الصفحة غير موجودة"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "الوسوم:"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "إغلاق"
+  },
+  "theme.admonition.caution": {
+    "message": "حذر"
+  },
+  "theme.admonition.danger": {
+    "message": "خطر"
+  },
+  "theme.admonition.info": {
+    "message": "معلومات"
+  },
+  "theme.admonition.note": {
+    "message": "ملاحظة"
+  },
+  "theme.admonition.tip": {
+    "message": "تلميح"
+  },
+  "theme.admonition.warning": {
+    "message": "تنبيه"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "أحدث مُشـاركات المدونة"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "فتح قسم «{label}»"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "إغلاق قسم «{label}»"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(يُفتح في علامة تبويب جديدة)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "القائمة الرئيسية"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "اللُغـات"
+  },
+  "theme.NotFound.p1": {
+    "message": "لم نتمكن من العثور على ما كنت تبحث عنه."
+  },
+  "theme.NotFound.p2": {
+    "message": "يُـرجى الإتصال بمالك الموقع الذي ربطك بعنوان URL الأصلي وإخباره بأن الارتباط الخاص به مُعطل."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "مُحتويات هذه الصفحة"
+  },
+  "theme.blog.post.readMore": {
+    "message": "اقرأ المزيد"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "اقرأ المزيد {title}"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "{readingTime} دقائق قراءة|{readingTime} دقائق قراءة"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "الرئيسية"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "نسخ"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "تم النسخ"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "نسخ الرمز إلى الحافظة"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "تبديل التفاف النص"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "طي الشريط الجانبي"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "طي الشريط الجانبي"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "قائمة الأدلة"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "إغلاق قائمة التنقل"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "→ العودة إلى القائمة الرئيسية"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "فتح قائمة التنقل أو إغلاقها"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "فتح القائمة"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "إغلاق القائمة"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "توسيع الشريط الجانبي"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "توسيع الشريط الجانبي"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "لا توجد نتائج"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "كل النتائج خارج «{context}»"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "كل النتائج في «{context}»"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "كل النتائج"
+  },
+  "theme.SearchBar.label": {
+    "message": "بحث"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "نتائج البحث عن «{query}»"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "بحث في الأدلة"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "في الموقع كله"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "لا صفحات|صفحة واحدة|صفحتان|{count} صفحات|{count} صفحة|{count} صفحة"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "لم توجد صفحات"
+  },
+  "theme.blog.post.plurals": {
+    "message": "مقالة واحدة|{count} مقالات"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} موسومة بـ \"{tagName}\""
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Authors"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "View All Authors"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "This author has not written any posts yet."
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Unlisted page"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it."
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Draft page"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build."
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} مواد"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "المُحاولة مجددًا"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "إنتقل إلى المحتوى الرئيسي"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "الوسوم"
+  },
+  "docs.api.list_of": {
+    "message": "قائمة {kind}"
+  },
+  "docs.api.or_null": {
+    "message": "{kind} أو null"
+  },
+  "docs.api.up_to": {
+    "message": "حتى {count} من الأحرف."
+  },
+  "docs.api.order": {
+    "message": "الترتيب: {orders}. علامة الناقص تعكسه."
+  },
+  "docs.ecosystem.visit": {
+    "message": "زيارة {name}"
+  },
+  "docs.ecosystem.place": {
+    "message": "{at} من {count}"
+  },
+  "docs.feed.item.published": {
+    "message": "نُشر في {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "الجديد عبر RSS"
+  },
+  "docs.feed.tab": {
+    "message": "خلاصة المقالات الجديدة"
+  },
+  "docs.feed.meta.description": {
+    "message": "مقالات جديدة عن Tilawah وعن هذه الأدلة، الأحدث أولًا. تُقرأ هنا، أو يُنسخ العنوان إلى قارئ الخلاصات فيصلك كل جديد."
+  },
+  "docs.feed.intro": {
+    "message": "ما الذي تغيّر، الأحدث أولًا."
+  },
+  "docs.feed.rss.heading": {
+    "message": "المتابعة عبر RSS"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS قائمة بسيطة بالمقالات الجديدة تتفقّدها تطبيقات قراءة الخلاصات نيابة عنك. بعد نسخ الرابط أدناه إلى تطبيقك تظهر المقالات الجديدة فيه من تلقاء نفسها."
+  },
+  "docs.feed.rss.link_label": {
+    "message": "رابط RSS"
+  },
+  "docs.feed.copy": {
+    "message": "نسخ الرابط"
+  },
+  "docs.feed.copied": {
+    "message": "نُسخ"
+  },
+  "docs.feed.copy_failed": {
+    "message": "تعذّر النسخ. يمكن تحديد الرابط ونسخه يدويًا."
+  },
+  "docs.feed.atom.label": {
+    "message": "خلاصة Atom"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "خلاصة Atom"
+  },
+  "docs.feed.atom.hint": {
+    "message": "المقالات نفسها بصيغة Atom."
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "المقالات نفسها بصيغة Atom."
+  },
+  "docs.feed.item.read": {
+    "message": "قراءة المقال"
+  },
+  "docs.feed.empty.title": {
+    "message": "لا مقالات بعد"
+  },
+  "docs.feed.empty.body": {
+    "message": "يظهر أول مقال هنا وفي قارئ الخلاصات لديك عند نشره."
+  },
+  "docs.compare.read": {
+    "message": "قُرئ في {pages} يوم {day}. إن قالت صفحاتهم اليوم شيئًا آخر فالعبرة بها. والمقارنة الكاملة في {site}."
+  },
+  "docs.compare.pages": {
+    "message": "صفحات {name} نفسها"
+  },
+  "docs.compare.costs": {
+    "message": "كم يكلّف {name}"
+  },
+  "docs.sitemap.title": {
+    "message": "خريطة الموقع"
+  },
+  "docs.sitemap.tab": {
+    "message": "كل الأدلة في صفحة واحدة"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "كل أدلة Tilawah في صفحة واحدة مع بحث: التعلّم، والتعليم، وحسابك، وAPI، والعلامة الخاصة، والانتقال من خدمات أخرى، وما الجديد."
+  },
+  "docs.sitemap.intro": {
+    "message": "كل الأدلة بالترتيب الذي ستحتاجه."
+  },
+  "docs.sitemap.files.label": {
+    "message": "الملفات"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "القائمة نفسها بالصيغة التي تقرؤها محركات البحث."
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "مقالات المدونة الجديدة لتطبيق قراءة الخلاصات."
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "خلاصة RSS"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "المقالات نفسها الموجودة في feed.xml، على عنوان المدونة."
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "ملخّص نصي بسيط للأدلة، فيه رابط إلى كل صفحة."
+  },
+  "docs.sitemap.search.label": {
+    "message": "بحث عن صفحة"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "مثلًا «حفظ» أو «تقويم»"
+  },
+  "docs.sitemap.search.count": {
+    "message": "لا صفحات|صفحة واحدة|صفحتان|{count} صفحات|{count} صفحة|{count} صفحة"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "لا صفحات تطابق «{query}»|صفحة واحدة تطابق «{query}»|صفحتان تطابقان «{query}»|{count} صفحات تطابق «{query}»|{count} صفحة تطابق «{query}»|{count} صفحة تطابق «{query}»"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "ابدأ هنا"
+  },
+  "Start here": {
+    "message": "ابدأ هنا"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "ما الجديد"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "لا صفحات تطابق «{query}»"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "جرّب كلمة أقصر، أو امسح البحث لعرض كل الصفحات."
+  },
+  "docs.sitemap.empty.action": {
+    "message": "مسح البحث"
+  },
+  "docs.news.tab": {
+    "message": "ما الجديد في Tilawah"
+  },
+  "Call": {
+    "message": "الطلب"
+  },
+  "What it does": {
+    "message": "ماذا يفعل"
+  },
+  "Needs": {
+    "message": "يحتاج إلى"
+  },
+  "Add to the address": {
+    "message": "يُضاف إلى العنوان"
+  },
+  "Meaning": {
+    "message": "المعنى"
+  },
+  "Field": {
+    "message": "الحقل"
+  },
+  "Kind": {
+    "message": "النوع"
+  },
+  "required": {
+    "message": "مطلوب"
+  },
+  "(opens in a new tab)": {
+    "message": "(يفتح في علامة تبويب جديدة)"
+  },
+  "View": {
+    "message": "طريقة العرض"
+  },
+  "Product": {
+    "message": "المنتج"
+  },
+  "What it’s for": {
+    "message": "فيمَ يُستخدم"
+  },
+  "On": {
+    "message": "متاح على"
+  },
+  "More from Zaions": {
+    "message": "المزيد من Zaions"
+  },
+  "Tilawah is one of the things Ahsan Mahmood and Zaions make. These are the others.": {
+    "message": "Tilawah واحد مما يصنعه Ahsan Mahmood وZaions. وهذه البقية."
+  },
+  "Earlier products": {
+    "message": "المنتجات السابقة"
+  },
+  "Later products": {
+    "message": "المنتجات التالية"
+  },
+  "See all products from Zaions": {
+    "message": "رؤية كل منتجات Zaions"
+  },
+  "Language": {
+    "message": "اللغة"
+  },
+  "Free": {
+    "message": "مجاني"
+  },
+  "What its pages say it has": {
+    "message": "ما تذكره صفحاتهم"
+  },
+  "What": {
+    "message": "ما هو"
+  },
+  "For programs": {
+    "message": "للبرامج"
+  },
+  "the API, described for machines": {
+    "message": "واجهة API موصوفة للآلات"
+  },
+  "every page above in one file": {
+    "message": "كل الصفحات أعلاه في ملف واحد"
+  },
+  "Cards": {
+    "message": "بطاقات"
+  },
+  "List": {
+    "message": "قائمة"
+  },
+  "Table": {
+    "message": "جدول"
+  },
+  "Play": {
+    "message": "تشغيل"
+  },
+  "Pause": {
+    "message": "إيقاف مؤقت"
+  },
+  "A page of them": {
+    "message": "صفحة من القائمة"
+  },
+  "One of them": {
+    "message": "عنصر واحد"
+  },
+  "Make one": {
+    "message": "إنشاء واحد"
+  },
+  "Change one": {
+    "message": "تعديل واحد"
+  },
+  "Cancel one": {
+    "message": "إلغاء واحد"
+  },
+  "{field} on or after this value": {
+    "message": "{field} يساوي هذه القيمة أو بعدها"
+  },
+  "{field} after this value": {
+    "message": "{field} بعد هذه القيمة"
+  },
+  "{field} before this value": {
+    "message": "{field} قبل هذه القيمة"
+  },
+  "{field} on or before this value": {
+    "message": "{field} يساوي هذه القيمة أو قبلها"
+  },
+  "{field} exactly this value": {
+    "message": "{field} يساوي هذه القيمة تمامًا"
+  },
+  "{price} a month": {
+    "message": "{price} شهريًا"
+  },
+  "{price} a session": {
+    "message": "{price} للجلسة"
+  },
+  "{price} an hour": {
+    "message": "{price} للساعة"
+  },
+  "{price} a student each month": {
+    "message": "{price} لكل طالب شهريًا"
+  },
+  "Yes": {
+    "message": "نعم"
+  },
+  "No": {
+    "message": "لا"
+  },
+  "Partly": {
+    "message": "جزئيًا"
+  },
+  "One tutor": {
+    "message": "مدرّس واحد"
+  },
+  "30 days free, no card": {
+    "message": "30 يومًا مجانًا دون بطاقة"
+  },
+  "Each extra tutor or staff member": {
+    "message": "كل مدرّس أو موظف إضافي"
+  },
+  "A student portal that parents can read": {
+    "message": "بوابة للطالب يقرؤها أولياء الأمور"
+  },
+  "Works with Zoom and Lessonspace": {
+    "message": "يعمل مع Zoom وLessonspace"
+  },
+  "Connects through Zapier": {
+    "message": "يتصل عبر Zapier"
+  },
+  "Starter": {
+    "message": "Starter"
+  },
+  "plus $0.35 for each student’s lesson": {
+    "message": "مع $0.35 عن درس كل طالب"
+  },
+  "Growth": {
+    "message": "Growth"
+  },
+  "plus $0.21 for each student’s lesson": {
+    "message": "مع $0.21 عن درس كل طالب"
+  },
+  "Premium": {
+    "message": "Premium"
+  },
+  "plus $0.08 for each student’s lesson; five branches included": {
+    "message": "مع $0.08 عن درس كل طالب؛ وتشمل خمسة فروع"
+  },
+  "On Growth and Premium": {
+    "message": "في Growth وPremium"
+  },
+  "Pay as you go": {
+    "message": "الدفع بحسب الاستخدام"
+  },
+  "from; 3.85% card fee": {
+    "message": "يبدأ من؛ رسوم البطاقة 3.85%"
+  },
+  "Startup": {
+    "message": "Startup"
+  },
+  "from; 3.5% card fee": {
+    "message": "يبدأ من؛ رسوم البطاقة 3.5%"
+  },
+  "Enterprise": {
+    "message": "Enterprise"
+  },
+  "from": {
+    "message": "يبدأ من"
+  },
+  "Pay per session": {
+    "message": "الدفع بالجلسة"
+  },
+  "200 sessions come to $160 a month": {
+    "message": "200 جلسة تساوي $160 شهريًا"
+  },
+  "Families can book a first consultation": {
+    "message": "يمكن للعائلات حجز استشارة أولى"
+  },
+  "Chat between tutors, students and parents": {
+    "message": "محادثة بين المدرّسين والطلاب وأولياء الأمور"
+  },
+  "7 days free, no card": {
+    "message": "7 أيام مجانًا دون بطاقة"
+  },
+  "Business": {
+    "message": "Business"
+  },
+  "Standard, up to 100 students": {
+    "message": "Standard، حتى 100 طالب"
+  },
+  "14 days free, no card": {
+    "message": "14 يومًا مجانًا دون بطاقة"
+  },
+  "Pro, up to 100 students": {
+    "message": "Pro، حتى 100 طالب"
+  },
+  "Standard, up to 2,000 students": {
+    "message": "Standard، حتى 2000 طالب"
+  },
+  "paid yearly": {
+    "message": "بدفع سنوي"
+  },
+  "Plus, up to 300 students": {
+    "message": "Plus، حتى 300 طالب"
+  },
+  "Enterprise, up to 500 students": {
+    "message": "Enterprise، حتى 500 طالب"
+  },
+  "Starter, 25 students": {
+    "message": "Starter، 25 طالبًا"
+  },
+  "Basic, 60 students": {
+    "message": "Basic، 60 طالبًا"
+  },
+  "Standard, 100 students": {
+    "message": "Standard، 100 طالب"
+  },
+  "Ultimate, 350 students": {
+    "message": "Ultimate، 350 طالبًا"
+  },
+  "The school, with its first student": {
+    "message": "المدرسة مع أول طالب"
+  },
+  "a base of $19.99 and $2 for the student; 30 days free": {
+    "message": "أساس قدره $19.99 و$2 عن الطالب؛ 30 يومًا مجانًا"
+  },
+  "Students 2 to 20": {
+    "message": "الطلاب من 2 إلى 20"
+  },
+  "Students 21 to 50": {
+    "message": "الطلاب من 21 إلى 50"
+  },
+  "Students 51 to 200": {
+    "message": "الطلاب من 51 إلى 200"
+  },
+  "Students 201 and up": {
+    "message": "الطلاب من 201 فما فوق"
+  },
+  "Tracks each lesson; the page doesn’t say by ayah": {
+    "message": "يتابع كل درس؛ ولا تذكر الصفحة إن كان بالآية"
+  },
+  "Parents are kept informed; the page doesn’t say how": {
+    "message": "يُطلَع أولياء الأمور؛ ولا تذكر الصفحة كيف"
+  },
+  "Every feature": {
+    "message": "كل الميزات"
+  },
+  "no ads": {
+    "message": "بلا إعلانات"
+  },
+  "Muntazim Lite, up to 75 students": {
+    "message": "Muntazim Lite، حتى 75 طالبًا"
+  },
+  "a flat rate; the page gives no period": {
+    "message": "سعر ثابت؛ ولا تذكر الصفحة المدة"
+  },
+  "76 to 150 students": {
+    "message": "من 76 إلى 150 طالبًا"
+  },
+  "151 to 300 students": {
+    "message": "من 151 إلى 300 طالب"
+  },
+  "501 students and more": {
+    "message": "501 طالب فأكثر"
+  },
+  "An app for parents; the page doesn’t name the stores": {
+    "message": "تطبيق لأولياء الأمور؛ ولا تسمّي الصفحة المتاجر"
+  },
+  "Connect, up to 10 students": {
+    "message": "Connect، حتى 10 طلاب"
+  },
+  "$468 paid yearly": {
+    "message": "$468 بدفع سنوي"
+  },
+  "Manage, up to 10 students": {
+    "message": "Manage، حتى 10 طلاب"
+  },
+  "$948 paid yearly": {
+    "message": "$948 بدفع سنوي"
+  },
+  "Unify, up to 10 students": {
+    "message": "Unify، حتى 10 طلاب"
+  },
+  "$1,788 paid yearly": {
+    "message": "$1,788 بدفع سنوي"
+  },
+  "10 credits": {
+    "message": "10 نقاط رصيد"
+  },
+  "renews each month; tutors set their own hourly rate": {
+    "message": "يتجدد كل شهر؛ ويحدد كل معلّم سعر ساعته"
+  },
+  "Family, five accounts": {
+    "message": "Family، خمسة حسابات"
+  },
+  "Keeps a history of your mistakes": {
+    "message": "يحفظ سجلًا بأخطائك"
+  },
+  "The app": {
+    "message": "التطبيق"
+  },
+  "with in-app purchases": {
+    "message": "مع مشتريات داخل التطبيق"
+  },
+  "7 days free; 15% less when paid yearly": {
+    "message": "7 أيام مجانًا؛ أقل بنسبة 15% عند الدفع السنوي"
+  },
+  "United Kingdom, 2 lessons a week": {
+    "message": "المملكة المتحدة، درسان في الأسبوع"
+  },
+  "30 minutes each": {
+    "message": "30 دقيقة لكل درس"
+  },
+  "United Kingdom, 5 lessons a week": {
+    "message": "المملكة المتحدة، 5 دروس في الأسبوع"
+  },
+  "United States, 20 lessons a month": {
+    "message": "الولايات المتحدة، 20 درسًا في الشهر"
+  },
+  "30 minutes each; $60 for a brother or sister": {
+    "message": "30 دقيقة لكل درس؛ $60 للأخ أو الأخت"
+  },
+  "Saturday and Sunday": {
+    "message": "السبت والأحد"
+  },
+  "8 lessons of 30 minutes": {
+    "message": "8 دروس مدة كل منها 30 دقيقة"
+  },
+  "2 weekdays a week": {
+    "message": "يومان من أيام العمل في الأسبوع"
+  },
+  "3 weekdays a week": {
+    "message": "3 من أيام العمل في الأسبوع"
+  },
+  "12 lessons of 30 minutes": {
+    "message": "12 درسًا مدة كل منها 30 دقيقة"
+  },
+  "5 weekdays a week": {
+    "message": "5 من أيام العمل في الأسبوع"
+  },
+  "20 lessons of 30 minutes": {
+    "message": "20 درسًا مدة كل منها 30 دقيقة"
+  },
+  "12 classes a month": {
+    "message": "12 حصة في الشهر"
+  },
+  "30 minutes each; shown as 40% off $96": {
+    "message": "30 دقيقة لكل حصة؛ معروض على أنه أقل بنسبة 40% من $96"
+  },
+  "A progress report every month": {
+    "message": "تقرير تقدّم كل شهر"
+  },
+  "8 classes a month": {
+    "message": "8 حصص في الشهر"
+  },
+  "16 classes a month": {
+    "message": "16 حصة في الشهر"
+  },
+  "20 classes a month": {
+    "message": "20 حصة في الشهر"
+  },
+  "2 days a week": {
+    "message": "يومان في الأسبوع"
+  },
+  "3 days a week": {
+    "message": "3 أيام في الأسبوع"
+  },
+  "5 days a week": {
+    "message": "5 أيام في الأسبوع"
+  },
+  "Hifz": {
+    "message": "الحفظ"
+  },
+  "One class a week": {
+    "message": "حصة واحدة في الأسبوع"
+  },
+  "30 minutes; shown against a full price of $49": {
+    "message": "30 دقيقة؛ معروض مقابل سعر كامل قدره $49"
+  },
+  "Two classes a week": {
+    "message": "حصتان في الأسبوع"
+  },
+  "30 minutes; full price $75": {
+    "message": "30 دقيقة؛ السعر الكامل $75"
+  },
+  "Three classes a week": {
+    "message": "ثلاث حصص في الأسبوع"
+  },
+  "30 minutes; full price $112": {
+    "message": "30 دقيقة؛ السعر الكامل $112"
+  },
+  "Five classes a week": {
+    "message": "خمس حصص في الأسبوع"
+  },
+  "30 minutes; full price $185": {
+    "message": "30 دقيقة؛ السعر الكامل $185"
+  },
+  "One lesson a week": {
+    "message": "درس واحد في الأسبوع"
+  },
+  "45 minutes; five lessons, paid every five weeks": {
+    "message": "45 دقيقة؛ خمسة دروس تُدفع كل خمسة أسابيع"
+  },
+  "Standard courses": {
+    "message": "الدورات القياسية"
+  },
+  "Islamic Studies for children": {
+    "message": "دراسات إسلامية للأطفال"
+  },
+  "Advanced courses": {
+    "message": "الدورات المتقدمة"
+  },
+  "Reports after each class and every quarter": {
+    "message": "تقارير بعد كل حصة وكل ربع سنة"
+  },
+  "A Google Meet link on every session": {
+    "message": "رابط Google Meet لكل جلسة"
+  },
+  "It installs from the website": {
+    "message": "يُثبَّت من الموقع"
+  },
+  "Your teacher answers your recording": {
+    "message": "معلّمك يرد على تسجيلك"
+  },
+  "The Quran text inside": {
+    "message": "نص القرآن داخله"
+  },
+  "A hifz record by ayah": {
+    "message": "سجل حفظ بالآية"
+  },
+  "New, recent and older portions kept apart": {
+    "message": "فصل المقاطع الجديدة والقريبة والبعيدة"
+  },
+  "Families book open times": {
+    "message": "حجز العائلات للأوقات المفتوحة"
+  },
+  "Homework": {
+    "message": "الواجب"
+  },
+  "A view for parents": {
+    "message": "صفحة لأولياء الأمور"
+  },
+  "Attendance": {
+    "message": "الحضور"
+  },
+  "Invoices to families": {
+    "message": "فواتير للعائلات"
+  },
+  "Video lessons built in": {
+    "message": "دروس فيديو مدمجة"
+  },
+  "An app in the stores": {
+    "message": "تطبيق في المتاجر"
+  },
+  "An API": {
+    "message": "واجهة API"
+  },
+  "One-to-one lessons with a teacher": {
+    "message": "دروس فردية مع معلّم"
+  },
+  "You choose the teacher": {
+    "message": "اختيار المعلّم لك"
+  },
+  "Women teachers": {
+    "message": "معلّمات"
+  },
+  "A free first lesson": {
+    "message": "درس أول مجاني"
+  },
+  "Recite alone and hear what slipped": {
+    "message": "التلاوة منفردًا وسماع ما تعثّر"
+  },
+  "Replay a lesson": {
+    "message": "إعادة مشاهدة الدرس"
+  },
+  "For a Friday evening: a property-trading game the family can pause and finish another day.": {
+    "message": "لأمسية الجمعة: لعبة لتداول العقارات يمكن للعائلة إيقافها وإكمالها في يوم آخر."
+  },
+  "In your browser": {
+    "message": "في متصفحك"
+  },
+  "Android, on Google Play": {
+    "message": "Android، على Google Play"
+  },
+  "So the story your aunt told you is still there, with her name on it.": {
+    "message": "لتبقى القصة التي روتها عمتك محفوظة وعليها اسمها."
+  },
+  "For whoever builds your mosque’s app: put a mistake right without the store’s queue.": {
+    "message": "لمن يبني تطبيق مسجدك: إصلاح الخطأ دون انتظار دور المتجر."
+  },
+  "From npm": {
+    "message": "من npm"
+  },
+  "From pub.dev": {
+    "message": "من pub.dev"
+  },
+  "The developer who made Tilawah. He builds for clients too.": {
+    "message": "المطوّر الذي صنع Tilawah. ويعمل للعملاء أيضًا."
+  },
+  "Lahore, for clients anywhere": {
+    "message": "لاهور، لعملاء في أي مكان"
+  },
+  "For a diagnostic lab: one record, from the sample to the released result.": {
+    "message": "لمختبر تشخيصي: سجل واحد، من العيّنة إلى النتيجة الصادرة."
+  },
+  "Slow a lecture down, loop one passage, and keep notes at the exact second.": {
+    "message": "إبطاء محاضرة، وتكرار مقطع واحد، وتدوين الملاحظات عند الثانية نفسها."
+  },
+  "Chrome, from the Web Store": {
+    "message": "Chrome، من Web Store"
+  },
+  "More than 500 small tools for the desk work around teaching.": {
+    "message": "أكثر من 500 أداة صغيرة لأعمال المكتب المحيطة بالتعليم."
+  },
+  "Makes room on the laptop everyone shares, and says which folder before it starts.": {
+    "message": "يوفّر مساحة على الحاسوب الذي يتشاركه الجميع، ويذكر المجلد قبل أن يبدأ."
+  },
+  "Windows": {
+    "message": "Windows"
+  },
+  "Messages for people you choose, found by username, link or QR code.": {
+    "message": "رسائل لمن تختارهم، تجدهم باسم المستخدم أو برابط أو برمز QR."
+  },
+  "A résumé your last school can vouch for, date by date.": {
+    "message": "سيرة ذاتية يمكن لمدرستك السابقة تأكيدها، تاريخًا بتاريخ."
+  },
+  "One hour, one noisy Android app, no internet for it.": {
+    "message": "ساعة واحدة، وتطبيق Android مزعج واحد، بلا إنترنت له."
+  },
+  "Android": {
+    "message": "Android"
+  },
+  "A rope that thickens each day you check in. A daily page suits it.": {
+    "message": "حبل يزداد سُمكًا كل يوم تسجّل فيه. يناسب صفحة يومية."
+  },
+  "For the family shop on WordPress: many small plugins become one.": {
+    "message": "لمتجر العائلة على WordPress: إضافات صغيرة كثيرة تصبح واحدة."
+  },
+  "WordPress, with WooCommerce": {
+    "message": "WordPress، مع WooCommerce"
+  },
+  "One short link for your class page, with a QR code for the noticeboard.": {
+    "message": "رابط قصير واحد لصفحة حصتك، مع رمز QR للوحة الإعلانات."
+  },
+  "For a phone call you’ll need to hear again. It stays on your Android phone.": {
+    "message": "لمكالمة ستحتاج إلى سماعها مجددًا. تبقى على هاتفك Android."
+  },
+  "One record for before, during and after a pregnancy.": {
+    "message": "سجل واحد لما قبل الحمل وأثناءه وبعده."
+  },
+  "Tidies the Mac you teach from in 28 parts, each explained before it runs.": {
+    "message": "يرتّب جهاز Mac الذي تُعلّم منه في 28 جزءًا، يُشرح كل منها قبل تشغيله."
+  },
+  "Mac": {
+    "message": "Mac"
+  },
+  "Shows what it could remove from a Linux machine before anything goes.": {
+    "message": "يعرض ما يمكن إزالته من جهاز Linux قبل إزالة أي شيء."
+  },
+  "Linux": {
+    "message": "Linux"
+  },
+  "Puts a day of visits in order and opens the route in Google Maps. Still in testing.": {
+    "message": "يرتّب زيارات اليوم ويفتح المسار في Google Maps. ما زال قيد الاختبار."
+  },
+  "Android, in internal testing": {
+    "message": "Android، في اختبار داخلي"
+  },
+  "For people who build apps: Google sign-in, written once.": {
+    "message": "لمن يبني التطبيقات: تسجيل الدخول عبر Google، يُكتب مرة واحدة."
+  },
+  "What to put on the plate after school, and what one serving brings.": {
+    "message": "ماذا تضع في الطبق بعد المدرسة، وماذا تقدّم الحصة الواحدة."
+  },
+  "The school office’s Slack, kept in a place the school owns.": {
+    "message": "مراسلات مكتب المدرسة على طريقة Slack، في مكان تملكه المدرسة."
+  },
+  "As a browser extension": {
+    "message": "كإضافة متصفح"
+  },
+  "The lesson moved to Friday. Tell every parent in one go, by text.": {
+    "message": "انتقل الدرس إلى الجمعة. أخبر كل أولياء الأمور دفعة واحدة برسالة نصية."
+  },
+  "For app builders: one way to store things on web, iOS and Android.": {
+    "message": "لمن يبني التطبيقات: طريقة واحدة للتخزين على الويب وiOS وAndroid."
+  },
+  "Whether this account learns or teaches in it.": {
+    "message": "هل يتعلّم هذا الحساب في الجلسة أم يعلّم."
+  },
+  "requested waits for the other side; booked is agreed.": {
+    "message": "requested تنتظر الطرف الآخر؛ وbooked متفق عليها."
+  },
+  "The teacher to ask.": {
+    "message": "المعلّم الذي يُطلب منه."
+  },
+  "When it starts, one of open_times. A new time counts once the other side agrees to it.": {
+    "message": "وقت البدء، وهو أحد open_times. ولا يُعتمد الوقت الجديد إلا بعد موافقة الطرف الآخر."
+  },
+  "single when left out. A group place cannot be asked for here.": {
+    "message": "single إن لم يُذكر شيء. ولا يمكن طلب مقعد في حصة جماعية من هنا."
+  },
+  "The child it is for. Leave it out for the account holder.": {
+    "message": "الطفل المقصود. يُترك فارغًا إن كان لصاحب الحساب."
+  },
+  "What the learner wrote to the teacher when asking.": {
+    "message": "ما كتبه المتعلّم للمعلّم عند الطلب."
+  },
+  "The teacher.": {
+    "message": "المعلّم."
+  },
+  "Who is learning.": {
+    "message": "من يتعلّم."
+  },
+  "The group class, when it is one.": {
+    "message": "الحصة الجماعية، إن كانت كذلك."
+  },
+  "The earlier time, once it has moved.": {
+    "message": "الوقت السابق، إن نُقلت."
+  },
+  "New times waiting for an answer.": {
+    "message": "أوقات جديدة تنتظر الرد."
+  },
+  "What the teacher marked afterwards.": {
+    "message": "ما وضعه المعلّم من علامات بعدها."
+  },
+  "The child it is for, or null when it is for the account holder.": {
+    "message": "الطفل المقصود، أو null إن كان لصاحب الحساب."
+  },
+  "What the teacher asked for, in their words.": {
+    "message": "ما طلبه المعلّم، بكلماته."
+  },
+  "The ayahs to work on. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "الآيات المطلوب العمل عليها. تُكتب كل منها سورة:آية، مثل 2:255 أو 2:1-20 أو 2:285-3:9."
+  },
+  "Whether sending a recording is what finishes it.": {
+    "message": "هل يكتمل الواجب بإرسال تسجيل."
+  },
+  "The day it is due.": {
+    "message": "يوم التسليم."
+  },
+  "Whether it is finished.": {
+    "message": "هل اكتمل."
+  },
+  "The session it is about.": {
+    "message": "الجلسة التي يخصّها."
+  },
+  "What the teacher wrote, as simple HTML.": {
+    "message": "ما كتبه المعلّم، بصيغة HTML بسيطة."
+  },
+  "The portion. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "المقطع. يُكتب سورة:آية، مثل 2:255 أو 2:1-20 أو 2:285-3:9."
+  },
+  "sabqi is recent, manzil is long-term.": {
+    "message": "sabqi هو القريب، وmanzil هو البعيد."
+  },
+  "How many days lie between two readings of it now.": {
+    "message": "عدد الأيام الفاصلة الآن بين مراجعتين."
+  },
+  "The next day to revise it.": {
+    "message": "يوم المراجعة التالي."
+  },
+  "Whether part of it slipped last time.": {
+    "message": "هل تفلّت جزء منه في المرة الماضية."
+  },
+  "sabaq is new, sabqi recent, manzil long-term.": {
+    "message": "sabaq هو الجديد، وsabqi القريب، وmanzil البعيد."
+  },
+  "What was recited. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "ما قُرئ. يُكتب سورة:آية، مثل 2:255 أو 2:1-20 أو 2:285-3:9."
+  },
+  "Ayahs the teacher marked to repeat; empty when it passed. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "الآيات التي علّمها المعلّم للإعادة؛ وتكون فارغة إذا ثبت كل شيء. تُكتب سورة:آية، مثل 2:255 أو 2:1-20 أو 2:285-3:9."
+  },
+  "What the teacher set next. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "ما حدّده المعلّم بعدها. يُكتب سورة:آية، مثل 2:255 أو 2:1-20 أو 2:285-3:9."
+  },
+  "The day the teacher heard it.": {
+    "message": "اليوم الذي استمع فيه المعلّم."
+  },
+  "about": {
+    "message": "من نحن"
+  },
+  "calendar": {
+    "message": "التقويم"
+  },
+  "sessions": {
+    "message": "الجلسات"
+  },
+  "privacy": {
+    "message": "الخصوصية"
+  },
+  "deletion": {
+    "message": "الحذف"
+  },
+  "account": {
+    "message": "الحساب"
+  },
+  "settings": {
+    "message": "الإعدادات"
+  },
+  "timezone": {
+    "message": "المنطقة الزمنية"
+  },
+  "security": {
+    "message": "الأمان"
+  },
+  "two-step sign-in": {
+    "message": "الدخول بخطوتين"
+  },
+  "recovery codes": {
+    "message": "رموز الاسترداد"
+  },
+  "install": {
+    "message": "التثبيت"
+  },
+  "start": {
+    "message": "البداية"
+  },
+  "api": {
+    "message": "api"
+  },
+  "homework": {
+    "message": "الواجب"
+  },
+  "errors": {
+    "message": "الأخطاء"
+  },
+  "limits": {
+    "message": "الحدود"
+  },
+  "booking": {
+    "message": "الحجز"
+  },
+  "hifz": {
+    "message": "الحفظ"
+  },
+  "recitation": {
+    "message": "القراءة على المعلّم"
+  },
+  "revision": {
+    "message": "المراجعة"
+  },
+  "session notes": {
+    "message": "ملاحظات الجلسة"
+  },
+  "assistants": {
+    "message": "المساعدون"
+  },
+  "mcp": {
+    "message": "mcp"
+  },
+  "claude": {
+    "message": "claude"
+  },
+  "chatgpt": {
+    "message": "chatgpt"
+  },
+  "developers": {
+    "message": "المطوّرون"
+  },
+  "keys": {
+    "message": "المفاتيح"
+  },
+  "webhooks": {
+    "message": "webhooks"
+  },
+  "events": {
+    "message": "الأحداث"
+  },
+  "zaions": {
+    "message": "zaions"
+  },
+  "questions": {
+    "message": "الأسئلة"
+  },
+  "help": {
+    "message": "المساعدة"
+  },
+  "contact": {
+    "message": "التواصل"
+  },
+  "courses": {
+    "message": "الدورات"
+  },
+  "quizzes": {
+    "message": "الاختبارات القصيرة"
+  },
+  "certificates": {
+    "message": "الشهادات"
+  },
+  "parents": {
+    "message": "أولياء الأمور"
+  },
+  "children": {
+    "message": "الأطفال"
+  },
+  "family": {
+    "message": "العائلة"
+  },
+  "teachers": {
+    "message": "المعلّمون"
+  },
+  "free trial": {
+    "message": "تجربة مجانية"
+  },
+  "learning": {
+    "message": "التعلّم"
+  },
+  "quran": {
+    "message": "القرآن"
+  },
+  "tajweed": {
+    "message": "التجويد"
+  },
+  "memorising": {
+    "message": "حفظ القرآن"
+  },
+  "practice": {
+    "message": "التدريب"
+  },
+  "recordings": {
+    "message": "التسجيلات"
+  },
+  "notifications": {
+    "message": "الإشعارات"
+  },
+  "reminders": {
+    "message": "التذكيرات"
+  },
+  "email": {
+    "message": "البريد الإلكتروني"
+  },
+  "sabaq": {
+    "message": "الحفظ الجديد"
+  },
+  "manzil": {
+    "message": "المراجعة البعيدة"
+  },
+  "moving": {
+    "message": "الانتقال"
+  },
+  "comparison": {
+    "message": "المقارنة"
+  },
+  "bookings": {
+    "message": "الحجوزات"
+  },
+  "group classes": {
+    "message": "الحصص الجماعية"
+  },
+  "teaching": {
+    "message": "التعليم"
+  },
+  "studio": {
+    "message": "مساحة المعلّم"
+  },
+  "learners": {
+    "message": "المتعلّمون"
+  },
+  "announcements": {
+    "message": "الإعلانات"
+  },
+  "profile": {
+    "message": "الملف الشخصي"
+  },
+  "availability": {
+    "message": "المواعيد"
+  },
+  "plans": {
+    "message": "الخطط"
+  },
+  "pricing": {
+    "message": "الأسعار"
+  },
+  "team": {
+    "message": "الفريق"
+  },
+  "spoken notes": {
+    "message": "الملاحظات المُملاة"
+  },
+  "white-label": {
+    "message": "العلامة الخاصة"
+  },
+  "licence": {
+    "message": "الترخيص"
+  },
+  "domain": {
+    "message": "النطاق"
+  },
+  "branding": {
+    "message": "الهوية"
+  },
+  "updates": {
+    "message": "التحديثات"
+  },
+  "verification": {
+    "message": "التحقق"
+  },
+  "name": {
+    "message": "فريق Tilawah"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  }
+}

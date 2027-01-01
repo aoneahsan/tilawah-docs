@@ -1,0 +1,52 @@
+---
+title: "الجلسات"
+title_meta: "الجلسات في Tilawah API"
+description: "قراءة جلسات Tilawah وطلبها ونقلها وإلغاؤها عبر الواجهة، مع كل حقل وعامل تصفية ومثال لكل طلب. الأوقات بتوقيت UTC."
+sidebar_position: 1
+topics: [api, sessions]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+الجلسة اتفاق بين شخصين، فالواجهة تطلب والطرف الآخر يجيب. وطلب جلسة يُنشئ **طلبًا**. وتصبح محجوزة حين يقبلها المعلّم.
+
+## الطلبات {#calls}
+
+<Calls resource="sessions" />
+
+## طلب جلسة {#ask}
+
+يُؤخذ وقت من [الأوقات المتاحة](./open-times.mdx) ويُرسَل مع المعلّم:
+
+```bash
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: thursday-lesson-2027-01-07" \
+  -d '{
+    "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+    "starts_at": "2027-01-07T16:30:00Z",
+    "kind": "single",
+    "note": "She has finished Al-Mulk to ayah 10."
+  }'
+```
+
+يتبع الحجز هنا قواعد الصفحة نفسها: تجربة مجانية واحدة لكل متعلّم مع كل معلّم، وأوقات المعلّم المتاحة فقط.
+
+<Fields resource="sessions" sent />
+
+## نقل جلسة {#move}
+
+يُرسَل `starts_at` جديد بالطلب `PATCH`. وتبقى الجلسة في وقتها حتى يوافق الطرف الآخر؛ وفي الأثناء يكون الجديد في `proposed_times`.
+
+## إلغاء واحد {#cancel}
+
+يلغيها `DELETE` للطرفين ويُبلّغ الطرف الآخر. ويحتاج المفتاح إلى `sessions:delete`.
+
+## عوامل التصفية {#filters}
+
+<Filters resource="sessions" />
+
+## الحقول {#fields}
+
+<Fields resource="sessions" />
