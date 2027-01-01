@@ -1,0 +1,27 @@
+---
+title: "空き時間"
+title_meta: "Tilawah APIの空き時間"
+description: "アカウントがすでに教わっている先生の、これから2週間の空き時間を探します。すべてのフィールドと絞り込み、呼び出しの例付きです。"
+sidebar_position: 2
+topics: [api, booking]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+このアカウントがすでに教わっている先生の、これから14日間の空き時間です。先生自身のキーなら、その先生の空き時間になります。
+
+新しい先生との最初のレッスンは、先生について読める[先生一覧](https://tilawah.aoneahsan.com/ja/teachers)から予約します。
+
+## 呼び出し {#calls}
+
+<Calls resource="open_times" />
+
+読んでから申し込むまでの間に、時間が埋まることがあります。その場合は`409`が返ります。一覧を読み直して、別の時間を選んでください。
+
+## 絞り込み {#filters}
+
+<Filters resource="open_times" />
+
+## フィールド {#fields}
+
+<Fields resource="open_times" />

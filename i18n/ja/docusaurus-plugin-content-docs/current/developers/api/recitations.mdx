@@ -1,0 +1,25 @@
+---
+title: "読誦の記録"
+title_meta: "Tilawah APIの読誦の記録"
+description: "先生が聞いた範囲、もう一度のところ、次に出された範囲を、Tilawah APIで読みます。すべてのフィールドと絞り込み、呼び出しの例付きです。"
+sidebar_position: 6
+topics: [api, hifz, recitation]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+先生が範囲を聞いて印を付けた、1回ごとの記録です。
+
+## 呼び出し {#calls}
+
+<Calls resource="recitations" />
+
+`to_repeat`が空なら、その範囲は合格です。その瞬間に、Webhookへ[`portion.passed`](../webhooks.md#events)も送られます。
+
+## 絞り込み {#filters}
+
+<Filters resource="recitations" />
+
+## フィールド {#fields}
+
+<Fields resource="recitations" />

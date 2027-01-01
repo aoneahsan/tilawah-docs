@@ -1,0 +1,52 @@
+---
+title: "セッション"
+title_meta: "Tilawah APIのセッション"
+description: "TilawahのセッションをAPIで読み、申し込み、時間を変え、キャンセルします。すべてのフィールドと絞り込み、呼び出しごとの例付きです。時刻はUTCです。"
+sidebar_position: 1
+topics: [api, sessions]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+セッションは二人の約束です。ですからAPIは頼み、相手が答えます。申し込むと**リクエスト**ができ、先生が承諾した時点で予約になります。
+
+## 呼び出し {#calls}
+
+<Calls resource="sessions" />
+
+## セッションを申し込む {#ask}
+
+[空き時間](./open-times.mdx)から1つ選び、先生と一緒に送ります。
+
+```bash
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: thursday-lesson-2027-01-07" \
+  -d '{
+    "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+    "starts_at": "2027-01-07T16:30:00Z",
+    "kind": "single",
+    "note": "She has finished Al-Mulk to ayah 10."
+  }'
+```
+
+予約の決まりはページと同じです。無料体験は学習者一人につき先生ごとに1回、選べるのは先生が開けている時間だけです。
+
+<Fields resource="sessions" sent />
+
+## 時間を変える {#move}
+
+`PATCH`で新しい`starts_at`を送ります。相手が同意するまで、セッションは元の時間のままです。その間、新しい時間は`proposed_times`に入っています。
+
+## 取り消す {#cancel}
+
+`DELETE`は両方の予定をキャンセルし、相手に知らせます。キーには`sessions:delete`が必要です。
+
+## 絞り込み {#filters}
+
+<Filters resource="sessions" />
+
+## フィールド {#fields}
+
+<Fields resource="sessions" />

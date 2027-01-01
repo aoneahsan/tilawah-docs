@@ -1,0 +1,29 @@
+{
+  "sidebar.guides.category.More from Zaions": {
+    "message": "Zaions のほかの製品"
+  },
+  "sidebar.guides.category.Learn": {
+    "message": "学ぶ"
+  },
+  "sidebar.guides.category.Teach": {
+    "message": "教える"
+  },
+  "sidebar.guides.category.Developers": {
+    "message": "開発者向け"
+  },
+  "sidebar.guides.category.White-label": {
+    "message": "ホワイトラベル"
+  },
+  "sidebar.guides.category.Your account": {
+    "message": "アカウント"
+  },
+  "sidebar.guides.category.Moving to Tilawah": {
+    "message": "Tilawahへの移行"
+  },
+  "version.label": {
+    "message": "次"
+  },
+  "sidebar.guides.category.API basics": {
+    "message": "APIの基本"
+  }
+}

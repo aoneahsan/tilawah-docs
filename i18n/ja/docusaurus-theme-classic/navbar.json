@@ -1,0 +1,23 @@
+{
+  "title": {
+    "message": "Tilawahガイド"
+  },
+  "item.label.Learn": {
+    "message": "学ぶ"
+  },
+  "item.label.Teach": {
+    "message": "教える"
+  },
+  "item.label.Developers": {
+    "message": "開発者向け"
+  },
+  "item.label.White-label": {
+    "message": "ホワイトラベル"
+  },
+  "item.label.Get Tilawah": {
+    "message": "Tilawah を入手"
+  },
+  "item.label.Open Tilawah": {
+    "message": "Tilawah を開く"
+  }
+}

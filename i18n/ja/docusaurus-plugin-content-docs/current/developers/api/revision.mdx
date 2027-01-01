@@ -1,0 +1,33 @@
+---
+title: "復習"
+title_meta: "Tilawah APIの復習"
+description: "覚えた範囲のうち、どれをどの日に復習するかを、Tilawah APIで読みます。すべてのフィールドと絞り込み、呼び出しの例付きです。"
+sidebar_position: 5
+topics: [api, revision, hifz]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+学習者が覚えた範囲と、それぞれが戻ってくる日です。日数の決まり方は[復習のしくみ](../../learn/revision.md)で説明しています。
+
+## 呼び出し {#calls}
+
+<Calls resource="revision" />
+
+今日のリストがほしいときは、今日までが期限のものをすべて求めます。
+
+```text
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+```
+
+`passages`は数字で書きます。`2:255`は1つのアーヤ、`2:1-20`は続いた範囲、`2:285-3:9`は次のスーラへまたがる範囲です。
+
+ここは読み取り専用です。範囲が動くのは、先生が印を付けたときか、学習者が復習のページで答えたときです。
+
+## 絞り込み {#filters}
+
+<Filters resource="revision" />
+
+## フィールド {#fields}
+
+<Fields resource="revision" />

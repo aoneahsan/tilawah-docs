@@ -1,0 +1,74 @@
+{
+  "link.item.label.Feed": {
+    "message": "新着をRSSで"
+  },
+  "link.item.label.Sitemap": {
+    "message": "サイトマップ"
+  },
+  "link.item.label.What’s new": {
+    "message": "新しいこと"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaions のほかの製品"
+  },
+  "link.item.label.In your browser": {
+    "message": "ブラウザで"
+  },
+  "link.item.label.Learn": {
+    "message": "学ぶ"
+  },
+  "link.item.label.Teach": {
+    "message": "教える"
+  },
+  "link.item.label.Developers": {
+    "message": "開発者向け"
+  },
+  "link.item.label.White-label": {
+    "message": "ホワイトラベル"
+  },
+  "link.title.Get Tilawah": {
+    "message": "Tilawah を入手"
+  },
+  "link.title.Guides": {
+    "message": "ガイド"
+  },
+  "link.title.Build": {
+    "message": "開発する"
+  },
+  "link.title.This site": {
+    "message": "このサイト"
+  },
+  "link.item.label.Your account": {
+    "message": "アカウント"
+  },
+  "link.item.label.Questions": {
+    "message": "よくある質問"
+  },
+  "link.item.label.Get help": {
+    "message": "困ったとき"
+  },
+  "link.item.label.Moving to Tilawah": {
+    "message": "Tilawahへの移行"
+  },
+  "link.item.label.On your home screen": {
+    "message": "ホーム画面に"
+  },
+  "link.item.label.Pricing": {
+    "message": "料金"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "プライバシーポリシー"
+  },
+  "link.item.label.Terms of Service": {
+    "message": "利用規約"
+  },
+  "link.item.label.About the developer": {
+    "message": "開発者について"
+  },
+  "link.item.label.llms.txt": {
+    "message": "llms.txt"
+  },
+  "copyright": {
+    "message": "<a href=\"https://aoneahsan.com\" target=\"_blank\" rel=\"noopener\">Zaionsチームが心をこめて作りました</a>"
+  }
+}

@@ -1,0 +1,1361 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "エラーが発生しました"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "先頭へ戻る"
+  },
+  "theme.blog.archive.title": {
+    "message": "アーカイブ"
+  },
+  "theme.blog.archive.description": {
+    "message": "アーカイブ"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "ブログ記事一覧のナビゲーション"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "新しい記事"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "過去の記事"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "ブログ記事のナビゲーション"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "新しい記事"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "過去の記事"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "全てのタグを見る"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "端末に合わせる"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "ライトモード"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "ダークモード"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ダークモードを切り替える(現在は{mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "パンくずリストのナビゲーション"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "ドキュメントページ"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "前へ"
+  },
+  "theme.docs.paginator.next": {
+    "message": "次へ"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count}記事"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "「{tagName}」タグのついた{nDocsTagged}"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "バージョン: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "これはリリース前のバージョン{versionLabel}の{siteTitle}のドキュメントです。"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "これはバージョン{versionLabel}の{siteTitle}のドキュメントで現在はメンテナンスされていません"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "最新のドキュメントは{latestVersionLink} ({versionLabel}) を見てください"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "最新バージョン"
+  },
+  "theme.common.editThisPage": {
+    "message": "このページを編集"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} への直接リンク"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "{date}に"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "{user}が"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "{atDate}{byUser}最終更新"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "他のバージョン"
+  },
+  "theme.NotFound.title": {
+    "message": "ページが見つかりません"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "タグ:"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "閉じる"
+  },
+  "theme.admonition.caution": {
+    "message": "注意"
+  },
+  "theme.admonition.danger": {
+    "message": "危険"
+  },
+  "theme.admonition.info": {
+    "message": "備考"
+  },
+  "theme.admonition.note": {
+    "message": "注記"
+  },
+  "theme.admonition.tip": {
+    "message": "ヒント"
+  },
+  "theme.admonition.warning": {
+    "message": "注意"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "最近のブログ記事のナビゲーション"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "「{label}」を開く"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "「{label}」を閉じる"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "（新しいタブで開きます）"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "メインメニュー"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "他の言語"
+  },
+  "theme.NotFound.p1": {
+    "message": "お探しのページが見つかりませんでした"
+  },
+  "theme.NotFound.p2": {
+    "message": "このページにリンクしているサイトの所有者にリンクが壊れていることを伝えてください"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "このページの見出し"
+  },
+  "theme.blog.post.readMore": {
+    "message": "もっと見る"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title}についてもっと見る"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "約{readingTime}分"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "ホームページ"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "コピー"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "コピーしました"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "クリップボードにコードをコピー"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "折り返し"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "サイドバーを隠す"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "サイドバーを隠す"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "ガイドの一覧"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "メニューを閉じる"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← メインメニューに戻る"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "メニューを開閉する"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "一覧を開く"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "一覧を閉じる"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "サイドバーを開く"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "サイドバーを開く"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "見つかりませんでした"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "「{context}」以外の結果をすべて見る"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "「{context}」の結果をすべて見る"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "結果をすべて見る"
+  },
+  "theme.SearchBar.label": {
+    "message": "検索"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "「{query}」の検索結果"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "ガイド内を検索"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "サイト全体"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count}ページ見つかりました"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "ページが見つかりませんでした"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count}件"
+  },
+  "theme.blog.tagTitle": {
+    "message": "「{tagName}」タグの記事が{nPosts}件あります"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "著者一覧"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "すべての著者を見る"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "この著者による投稿はまだありません。"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "非公開のページ"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "このページは非公開です。 検索対象外となり、このページのリンクに直接アクセスできるユーザーのみに公開されます。"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "下書きのページ"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "このページは下書きです。開発環境でのみ表示され、本番環境のビルドには含まれません。"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count}項目"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "もう一度試してください"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "メインコンテンツまでスキップ"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "タグ"
+  },
+  "docs.api.list_of": {
+    "message": "{kind}の一覧"
+  },
+  "docs.api.or_null": {
+    "message": "{kind}、またはnull"
+  },
+  "docs.api.up_to": {
+    "message": "{count}文字まで。"
+  },
+  "docs.api.order": {
+    "message": "並び順：{orders}。マイナスを付けると逆順になります。"
+  },
+  "docs.ecosystem.visit": {
+    "message": "{name}を見る"
+  },
+  "docs.ecosystem.place": {
+    "message": "{count}件中{at}件目"
+  },
+  "docs.feed.item.published": {
+    "message": "{published_date}に公開"
+  },
+  "docs.feed.title": {
+    "message": "新着をRSSで"
+  },
+  "docs.feed.tab": {
+    "message": "新着記事のフィード"
+  },
+  "docs.feed.meta.description": {
+    "message": "Tilawahとこのガイドについての新着記事です。新しい順に並んでいます。ここで読むか、アドレスをフィードリーダーに入れておけば、新しい記事が自然に届きます。"
+  },
+  "docs.feed.intro": {
+    "message": "変わったことを、新しい順に。"
+  },
+  "docs.feed.rss.heading": {
+    "message": "RSSで受け取る"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSSは新着記事のシンプルな一覧で、フィードリーダーというアプリが代わりに確認してくれます。下のリンクを登録しておくと、新しい記事がそこに表示されます。"
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSSのリンク"
+  },
+  "docs.feed.copy": {
+    "message": "リンクをコピー"
+  },
+  "docs.feed.copied": {
+    "message": "コピーしました"
+  },
+  "docs.feed.copy_failed": {
+    "message": "コピーできませんでした。リンクを選択して、手動でコピーしてください。"
+  },
+  "docs.feed.atom.label": {
+    "message": "Atomフィード"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Atomフィード"
+  },
+  "docs.feed.atom.hint": {
+    "message": "同じ記事のAtom版です。"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "同じ記事のAtom版です。"
+  },
+  "docs.feed.item.read": {
+    "message": "記事を読む"
+  },
+  "docs.feed.empty.title": {
+    "message": "まだ記事がありません"
+  },
+  "docs.feed.empty.body": {
+    "message": "最初の記事が公開されると、ここと、お使いのフィードリーダーに表示されます。"
+  },
+  "docs.compare.read": {
+    "message": "{day}に{pages}を確認しました。先方のサイトの内容が今は違う場合、そちらが正しい情報です。全体の比較は{site}にあります。"
+  },
+  "docs.compare.pages": {
+    "message": "{name}のページ"
+  },
+  "docs.compare.costs": {
+    "message": "{name}の料金"
+  },
+  "docs.sitemap.title": {
+    "message": "サイトマップ"
+  },
+  "docs.sitemap.tab": {
+    "message": "すべてのガイドを1ページに"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Tilawahのガイドをすべて1ページにまとめ、検索できるようにしました。学ぶ、教える、アカウント、API、ホワイトラベル、ほかのサービスからの移行、新しいこと。"
+  },
+  "docs.sitemap.intro": {
+    "message": "すべてのガイドを、必要になる順に並べました。"
+  },
+  "docs.sitemap.files.label": {
+    "message": "ファイル"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "同じ一覧を、検索エンジンが読む形式で。"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "ブログの新着記事を、フィードリーダー用に。"
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "RSSフィード"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "feed.xmlと同じ記事を、ブログのアドレスで。"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "ガイド全体の要約をプレーンテキストで。全ページへのリンク付きです。"
+  },
+  "docs.sitemap.search.label": {
+    "message": "ページを検索"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "例：「ヒフズ」「カレンダー」"
+  },
+  "docs.sitemap.search.count": {
+    "message": "{count}ページ"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "「{query}」に合うページ：{count}件"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "ここから始める"
+  },
+  "Start here": {
+    "message": "ここから始める"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "新しいこと"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "「{query}」に合うページはありません"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "もっと短い言葉で試すか、検索を消してすべてのページを表示してください。"
+  },
+  "docs.sitemap.empty.action": {
+    "message": "検索を消す"
+  },
+  "docs.news.tab": {
+    "message": "Tilawahの新しいこと"
+  },
+  "Call": {
+    "message": "呼び出し"
+  },
+  "What it does": {
+    "message": "はたらき"
+  },
+  "Needs": {
+    "message": "必要な権限"
+  },
+  "Add to the address": {
+    "message": "アドレスに付けるもの"
+  },
+  "Meaning": {
+    "message": "意味"
+  },
+  "Field": {
+    "message": "項目"
+  },
+  "Kind": {
+    "message": "種類"
+  },
+  "required": {
+    "message": "必須"
+  },
+  "(opens in a new tab)": {
+    "message": "（新しいタブで開きます）"
+  },
+  "View": {
+    "message": "表示"
+  },
+  "Product": {
+    "message": "製品"
+  },
+  "What it’s for": {
+    "message": "用途"
+  },
+  "On": {
+    "message": "使える場所"
+  },
+  "More from Zaions": {
+    "message": "Zaions のほかの製品"
+  },
+  "Tilawah is one of the things Ahsan Mahmood and Zaions make. These are the others.": {
+    "message": "TilawahはAhsan MahmoodとZaionsが作る製品の一つです。ほかの製品はこちらです。"
+  },
+  "Earlier products": {
+    "message": "前の製品"
+  },
+  "Later products": {
+    "message": "次の製品"
+  },
+  "See all products from Zaions": {
+    "message": "Zaionsの全製品を見る"
+  },
+  "Language": {
+    "message": "言語"
+  },
+  "Free": {
+    "message": "無料"
+  },
+  "What its pages say it has": {
+    "message": "先方のページに書かれていること"
+  },
+  "What": {
+    "message": "項目"
+  },
+  "For programs": {
+    "message": "プログラム向け"
+  },
+  "the API, described for machines": {
+    "message": "機械が読むためのAPIの説明"
+  },
+  "every page above in one file": {
+    "message": "上のすべてのページを1つのファイルに"
+  },
+  "Cards": {
+    "message": "カード"
+  },
+  "List": {
+    "message": "リスト"
+  },
+  "Table": {
+    "message": "表"
+  },
+  "Play": {
+    "message": "再生"
+  },
+  "Pause": {
+    "message": "一時停止"
+  },
+  "A page of them": {
+    "message": "1ページ分"
+  },
+  "One of them": {
+    "message": "1件"
+  },
+  "Make one": {
+    "message": "新しく作る"
+  },
+  "Change one": {
+    "message": "変更する"
+  },
+  "Cancel one": {
+    "message": "取り消す"
+  },
+  "{field} on or after this value": {
+    "message": "{field}がこの値以降"
+  },
+  "{field} after this value": {
+    "message": "{field}がこの値より後"
+  },
+  "{field} before this value": {
+    "message": "{field}がこの値より前"
+  },
+  "{field} on or before this value": {
+    "message": "{field}がこの値以前"
+  },
+  "{field} exactly this value": {
+    "message": "{field}がこの値と同じ"
+  },
+  "{price} a month": {
+    "message": "{price}/月"
+  },
+  "{price} a session": {
+    "message": "1セッション {price}"
+  },
+  "{price} an hour": {
+    "message": "1時間 {price}"
+  },
+  "{price} a student each month": {
+    "message": "生徒1人あたり月 {price}"
+  },
+  "Yes": {
+    "message": "あり"
+  },
+  "No": {
+    "message": "なし"
+  },
+  "Partly": {
+    "message": "一部対応"
+  },
+  "One tutor": {
+    "message": "講師1人"
+  },
+  "30 days free, no card": {
+    "message": "30日間無料、カード不要"
+  },
+  "Each extra tutor or staff member": {
+    "message": "講師またはスタッフの追加1人ごと"
+  },
+  "A student portal that parents can read": {
+    "message": "保護者も読める生徒ポータル"
+  },
+  "Works with Zoom and Lessonspace": {
+    "message": "ZoomとLessonspaceに対応"
+  },
+  "Connects through Zapier": {
+    "message": "Zapierで連携"
+  },
+  "Starter": {
+    "message": "Starter"
+  },
+  "plus $0.35 for each student’s lesson": {
+    "message": "ほかに生徒1人のレッスンごとに$0.35"
+  },
+  "Growth": {
+    "message": "Growth"
+  },
+  "plus $0.21 for each student’s lesson": {
+    "message": "ほかに生徒1人のレッスンごとに$0.21"
+  },
+  "Premium": {
+    "message": "Premium"
+  },
+  "plus $0.08 for each student’s lesson; five branches included": {
+    "message": "ほかに生徒1人のレッスンごとに$0.08。5拠点を含む"
+  },
+  "On Growth and Premium": {
+    "message": "GrowthとPremiumで利用可"
+  },
+  "Pay as you go": {
+    "message": "従量制"
+  },
+  "from; 3.85% card fee": {
+    "message": "から。カード手数料3.85%"
+  },
+  "Startup": {
+    "message": "Startup"
+  },
+  "from; 3.5% card fee": {
+    "message": "から。カード手数料3.5%"
+  },
+  "Enterprise": {
+    "message": "Enterprise"
+  },
+  "from": {
+    "message": "から"
+  },
+  "Pay per session": {
+    "message": "セッションごとの支払い"
+  },
+  "200 sessions come to $160 a month": {
+    "message": "200セッションで月$160"
+  },
+  "Families can book a first consultation": {
+    "message": "家族が最初の相談を予約可能"
+  },
+  "Chat between tutors, students and parents": {
+    "message": "講師、生徒、保護者のチャット"
+  },
+  "7 days free, no card": {
+    "message": "7日間無料、カード不要"
+  },
+  "Business": {
+    "message": "Business"
+  },
+  "Standard, up to 100 students": {
+    "message": "Standard、生徒100人まで"
+  },
+  "14 days free, no card": {
+    "message": "14日間無料、カード不要"
+  },
+  "Pro, up to 100 students": {
+    "message": "Pro、生徒100人まで"
+  },
+  "Standard, up to 2,000 students": {
+    "message": "Standard、生徒2,000人まで"
+  },
+  "paid yearly": {
+    "message": "年払い"
+  },
+  "Plus, up to 300 students": {
+    "message": "Plus、生徒300人まで"
+  },
+  "Enterprise, up to 500 students": {
+    "message": "Enterprise、生徒500人まで"
+  },
+  "Starter, 25 students": {
+    "message": "Starter、生徒25人"
+  },
+  "Basic, 60 students": {
+    "message": "Basic、生徒60人"
+  },
+  "Standard, 100 students": {
+    "message": "Standard、生徒100人"
+  },
+  "Ultimate, 350 students": {
+    "message": "Ultimate、生徒350人"
+  },
+  "The school, with its first student": {
+    "message": "学校、最初の生徒込み"
+  },
+  "a base of $19.99 and $2 for the student; 30 days free": {
+    "message": "基本$19.99と、その生徒の$2。30日間無料"
+  },
+  "Students 2 to 20": {
+    "message": "生徒2〜20人目"
+  },
+  "Students 21 to 50": {
+    "message": "生徒21〜50人目"
+  },
+  "Students 51 to 200": {
+    "message": "生徒51〜200人目"
+  },
+  "Students 201 and up": {
+    "message": "生徒201人目以降"
+  },
+  "Tracks each lesson; the page doesn’t say by ayah": {
+    "message": "レッスンごとに記録。アーヤごとかはページに記載なし"
+  },
+  "Parents are kept informed; the page doesn’t say how": {
+    "message": "保護者に知らせる。方法はページに記載なし"
+  },
+  "Every feature": {
+    "message": "全機能"
+  },
+  "no ads": {
+    "message": "広告なし"
+  },
+  "Muntazim Lite, up to 75 students": {
+    "message": "Muntazim Lite、生徒75人まで"
+  },
+  "a flat rate; the page gives no period": {
+    "message": "定額。期間はページに記載なし"
+  },
+  "76 to 150 students": {
+    "message": "生徒76〜150人"
+  },
+  "151 to 300 students": {
+    "message": "生徒151〜300人"
+  },
+  "501 students and more": {
+    "message": "生徒501人以上"
+  },
+  "An app for parents; the page doesn’t name the stores": {
+    "message": "保護者向けアプリ。ストア名はページに記載なし"
+  },
+  "Connect, up to 10 students": {
+    "message": "Connect、生徒10人まで"
+  },
+  "$468 paid yearly": {
+    "message": "年払い$468"
+  },
+  "Manage, up to 10 students": {
+    "message": "Manage、生徒10人まで"
+  },
+  "$948 paid yearly": {
+    "message": "年払い$948"
+  },
+  "Unify, up to 10 students": {
+    "message": "Unify、生徒10人まで"
+  },
+  "$1,788 paid yearly": {
+    "message": "年払い$1,788"
+  },
+  "10 credits": {
+    "message": "10クレジット"
+  },
+  "renews each month; tutors set their own hourly rate": {
+    "message": "毎月更新。1時間の料金は先生が決定"
+  },
+  "Family, five accounts": {
+    "message": "Family、5アカウント"
+  },
+  "Keeps a history of your mistakes": {
+    "message": "間違いの履歴を保存"
+  },
+  "The app": {
+    "message": "アプリ"
+  },
+  "with in-app purchases": {
+    "message": "アプリ内購入あり"
+  },
+  "7 days free; 15% less when paid yearly": {
+    "message": "7日間無料。年払いで15%引き"
+  },
+  "United Kingdom, 2 lessons a week": {
+    "message": "イギリス、週2回"
+  },
+  "30 minutes each": {
+    "message": "各30分"
+  },
+  "United Kingdom, 5 lessons a week": {
+    "message": "イギリス、週5回"
+  },
+  "United States, 20 lessons a month": {
+    "message": "アメリカ、月20回"
+  },
+  "30 minutes each; $60 for a brother or sister": {
+    "message": "各30分。きょうだいは$60"
+  },
+  "Saturday and Sunday": {
+    "message": "土曜と日曜"
+  },
+  "8 lessons of 30 minutes": {
+    "message": "30分のレッスン8回"
+  },
+  "2 weekdays a week": {
+    "message": "平日週2日"
+  },
+  "3 weekdays a week": {
+    "message": "平日週3日"
+  },
+  "12 lessons of 30 minutes": {
+    "message": "30分のレッスン12回"
+  },
+  "5 weekdays a week": {
+    "message": "平日週5日"
+  },
+  "20 lessons of 30 minutes": {
+    "message": "30分のレッスン20回"
+  },
+  "12 classes a month": {
+    "message": "月12回"
+  },
+  "30 minutes each; shown as 40% off $96": {
+    "message": "各30分。$96の40%引きと表示"
+  },
+  "A progress report every month": {
+    "message": "毎月の進み具合の報告"
+  },
+  "8 classes a month": {
+    "message": "月8回"
+  },
+  "16 classes a month": {
+    "message": "月16回"
+  },
+  "20 classes a month": {
+    "message": "月20回"
+  },
+  "2 days a week": {
+    "message": "週2日"
+  },
+  "3 days a week": {
+    "message": "週3日"
+  },
+  "5 days a week": {
+    "message": "週5日"
+  },
+  "Hifz": {
+    "message": "ヒフズ"
+  },
+  "One class a week": {
+    "message": "週1回"
+  },
+  "30 minutes; shown against a full price of $49": {
+    "message": "30分。通常価格$49と並べて表示"
+  },
+  "Two classes a week": {
+    "message": "週2回"
+  },
+  "30 minutes; full price $75": {
+    "message": "30分。通常価格$75"
+  },
+  "Three classes a week": {
+    "message": "週3回"
+  },
+  "30 minutes; full price $112": {
+    "message": "30分。通常価格$112"
+  },
+  "Five classes a week": {
+    "message": "週5回"
+  },
+  "30 minutes; full price $185": {
+    "message": "30分。通常価格$185"
+  },
+  "One lesson a week": {
+    "message": "週1回"
+  },
+  "45 minutes; five lessons, paid every five weeks": {
+    "message": "45分。5回分を5週ごとに支払い"
+  },
+  "Standard courses": {
+    "message": "標準コース"
+  },
+  "Islamic Studies for children": {
+    "message": "子ども向けイスラーム学"
+  },
+  "Advanced courses": {
+    "message": "上級コース"
+  },
+  "Reports after each class and every quarter": {
+    "message": "毎回のクラス後と四半期ごとの報告"
+  },
+  "A Google Meet link on every session": {
+    "message": "毎回のセッションにGoogle Meetのリンク"
+  },
+  "It installs from the website": {
+    "message": "ウェブサイトからインストールできます"
+  },
+  "Your teacher answers your recording": {
+    "message": "録音に先生が答えます"
+  },
+  "The Quran text inside": {
+    "message": "クルアーンの本文を収録"
+  },
+  "A hifz record by ayah": {
+    "message": "アーヤごとのヒフズの記録"
+  },
+  "New, recent and older portions kept apart": {
+    "message": "新しい範囲、最近の範囲、古い範囲を分けて管理"
+  },
+  "Families book open times": {
+    "message": "家族が空き時間を予約"
+  },
+  "Homework": {
+    "message": "宿題"
+  },
+  "A view for parents": {
+    "message": "保護者向けのページ"
+  },
+  "Attendance": {
+    "message": "出欠"
+  },
+  "Invoices to families": {
+    "message": "家族への請求書"
+  },
+  "Video lessons built in": {
+    "message": "ビデオレッスン内蔵"
+  },
+  "An app in the stores": {
+    "message": "ストアのアプリ"
+  },
+  "An API": {
+    "message": "API"
+  },
+  "One-to-one lessons with a teacher": {
+    "message": "先生との一対一のレッスン"
+  },
+  "You choose the teacher": {
+    "message": "先生を自分で選ぶ"
+  },
+  "Women teachers": {
+    "message": "女性の先生"
+  },
+  "A free first lesson": {
+    "message": "初回レッスン無料"
+  },
+  "Recite alone and hear what slipped": {
+    "message": "一人で読誦し、抜けた箇所がわかる"
+  },
+  "Replay a lesson": {
+    "message": "レッスンの見直し"
+  },
+  "For a Friday evening: a property-trading game the family can pause and finish another day.": {
+    "message": "金曜の夜に。途中で止めて、別の日に続きを遊べる、家族向けの不動産取引ゲーム。"
+  },
+  "In your browser": {
+    "message": "ブラウザで"
+  },
+  "Android, on Google Play": {
+    "message": "Android、Google Playで公開中"
+  },
+  "So the story your aunt told you is still there, with her name on it.": {
+    "message": "おばさんが話してくれた物語を、その名前とともに残しておけます。"
+  },
+  "For whoever builds your mosque’s app: put a mistake right without the store’s queue.": {
+    "message": "モスクのアプリを作る人に。ストアの順番を待たずに間違いを直せます。"
+  },
+  "From npm": {
+    "message": "npmから"
+  },
+  "From pub.dev": {
+    "message": "pub.devから"
+  },
+  "The developer who made Tilawah. He builds for clients too.": {
+    "message": "Tilawahを作った開発者。お客様からの依頼も受けています。"
+  },
+  "Lahore, for clients anywhere": {
+    "message": "ラホールから、世界中のお客様へ"
+  },
+  "For a diagnostic lab: one record, from the sample to the released result.": {
+    "message": "検査施設のために。検体から結果の発行まで、記録は一つ。"
+  },
+  "Slow a lecture down, loop one passage, and keep notes at the exact second.": {
+    "message": "講義をゆっくり再生し、一か所を繰り返し、その秒にメモを残せます。"
+  },
+  "Chrome, from the Web Store": {
+    "message": "Chrome、Web Storeから"
+  },
+  "More than 500 small tools for the desk work around teaching.": {
+    "message": "教えることの周りにある事務仕事のための、500を超える小さな道具。"
+  },
+  "Makes room on the laptop everyone shares, and says which folder before it starts.": {
+    "message": "みんなで使うノートパソコンに空きを作ります。始める前に、どのフォルダーかを示します。"
+  },
+  "Windows": {
+    "message": "Windows"
+  },
+  "Messages for people you choose, found by username, link or QR code.": {
+    "message": "選んだ人とだけのメッセージ。ユーザー名、リンク、QRコードで見つけます。"
+  },
+  "A résumé your last school can vouch for, date by date.": {
+    "message": "前の学校が日付ごとに確認できる履歴書。"
+  },
+  "One hour, one noisy Android app, no internet for it.": {
+    "message": "一時間だけ、うるさいAndroidアプリ一つのインターネットを止めます。"
+  },
+  "Android": {
+    "message": "Android"
+  },
+  "A rope that thickens each day you check in. A daily page suits it.": {
+    "message": "記録した日ごとに太くなる縄。一日一ページの習慣に向いています。"
+  },
+  "For the family shop on WordPress: many small plugins become one.": {
+    "message": "WordPressの家族経営のお店に。たくさんの小さなプラグインを一つに。"
+  },
+  "WordPress, with WooCommerce": {
+    "message": "WordPress、WooCommerce対応"
+  },
+  "One short link for your class page, with a QR code for the noticeboard.": {
+    "message": "クラスのページへの短いリンクを一つ。掲示板用のQRコードつき。"
+  },
+  "For a phone call you’ll need to hear again. It stays on your Android phone.": {
+    "message": "もう一度聞く必要のある通話に。録音はあなたのAndroid端末に残ります。"
+  },
+  "One record for before, during and after a pregnancy.": {
+    "message": "妊娠の前、間、後を、一つの記録に。"
+  },
+  "Tidies the Mac you teach from in 28 parts, each explained before it runs.": {
+    "message": "教えるときに使うMacを28の項目で整理。どれも実行前に説明します。"
+  },
+  "Mac": {
+    "message": "Mac"
+  },
+  "Shows what it could remove from a Linux machine before anything goes.": {
+    "message": "Linuxの端末から何かを消す前に、消せるものを見せます。"
+  },
+  "Linux": {
+    "message": "Linux"
+  },
+  "Puts a day of visits in order and opens the route in Google Maps. Still in testing.": {
+    "message": "一日の訪問を順に並べ、Google Mapsで経路を開きます。まだテスト中です。"
+  },
+  "Android, in internal testing": {
+    "message": "Android、内部テスト中"
+  },
+  "For people who build apps: Google sign-in, written once.": {
+    "message": "アプリを作る人に。Googleサインインを、一度書くだけで。"
+  },
+  "What to put on the plate after school, and what one serving brings.": {
+    "message": "学校のあと、お皿に何をのせるか。一人分で何がとれるか。"
+  },
+  "The school office’s Slack, kept in a place the school owns.": {
+    "message": "学校の事務室のSlackを、学校が所有する場所に。"
+  },
+  "As a browser extension": {
+    "message": "ブラウザ拡張機能として"
+  },
+  "The lesson moved to Friday. Tell every parent in one go, by text.": {
+    "message": "レッスンが金曜に変わりました。保護者の皆さんに、SMSで一度にお知らせ。"
+  },
+  "For app builders: one way to store things on web, iOS and Android.": {
+    "message": "アプリを作る人に。ウェブ、iOS、Androidで同じ保存の方法を。"
+  },
+  "Whether this account learns or teaches in it.": {
+    "message": "このアカウントが学ぶ側か、教える側か。"
+  },
+  "requested waits for the other side; booked is agreed.": {
+    "message": "requestedは相手の返事待ち、bookedは合意済みです。"
+  },
+  "The teacher to ask.": {
+    "message": "依頼する先生。"
+  },
+  "When it starts, one of open_times. A new time counts once the other side agrees to it.": {
+    "message": "開始時刻。open_timesの中から選びます。新しい時刻は、相手が同意した時点で有効になります。"
+  },
+  "single when left out. A group place cannot be asked for here.": {
+    "message": "省略するとsingleになります。グループクラスの席はここからは申し込めません。"
+  },
+  "The child it is for. Leave it out for the account holder.": {
+    "message": "対象のお子さん。アカウントの本人なら省略します。"
+  },
+  "What the learner wrote to the teacher when asking.": {
+    "message": "申し込むときに学習者が先生に書いた言葉。"
+  },
+  "The teacher.": {
+    "message": "先生。"
+  },
+  "Who is learning.": {
+    "message": "学ぶ人。"
+  },
+  "The group class, when it is one.": {
+    "message": "グループクラスの場合、そのクラス。"
+  },
+  "The earlier time, once it has moved.": {
+    "message": "時間を変えた場合、元の時刻。"
+  },
+  "New times waiting for an answer.": {
+    "message": "返事を待っている新しい時刻。"
+  },
+  "What the teacher marked afterwards.": {
+    "message": "終わったあとに先生が付けた記録。"
+  },
+  "The child it is for, or null when it is for the account holder.": {
+    "message": "対象のお子さん。アカウントの本人ならnull。"
+  },
+  "What the teacher asked for, in their words.": {
+    "message": "先生が頼んだこと。先生の言葉のままです。"
+  },
+  "The ayahs to work on. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "取り組むアーヤ。それぞれ「スーラ:アーヤ」の形で、2:255、2:1-20、2:285-3:9のように書きます。"
+  },
+  "Whether sending a recording is what finishes it.": {
+    "message": "録音を送ると完了になる宿題かどうか。"
+  },
+  "The day it is due.": {
+    "message": "期限の日。"
+  },
+  "Whether it is finished.": {
+    "message": "完了したかどうか。"
+  },
+  "The session it is about.": {
+    "message": "どのセッションについてか。"
+  },
+  "What the teacher wrote, as simple HTML.": {
+    "message": "先生が書いた内容。シンプルなHTMLです。"
+  },
+  "The portion. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "範囲。「スーラ:アーヤ」の形で、2:255、2:1-20、2:285-3:9のように書きます。"
+  },
+  "sabqi is recent, manzil is long-term.": {
+    "message": "sabqiは最近のもの、manzilは長く定着しているものです。"
+  },
+  "How many days lie between two readings of it now.": {
+    "message": "今、次に読むまでに何日空くか。"
+  },
+  "The next day to revise it.": {
+    "message": "次に復習する日。"
+  },
+  "Whether part of it slipped last time.": {
+    "message": "前回、一部が抜けたかどうか。"
+  },
+  "sabaq is new, sabqi recent, manzil long-term.": {
+    "message": "sabaqは新しいもの、sabqiは最近のもの、manzilは長く定着しているものです。"
+  },
+  "What was recited. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "読誦した範囲。それぞれ「スーラ:アーヤ」の形で、2:255、2:1-20、2:285-3:9のように書きます。"
+  },
+  "Ayahs the teacher marked to repeat; empty when it passed. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "先生が「もう一度」としたアーヤ。合格なら空です。それぞれ「スーラ:アーヤ」の形で、2:255、2:1-20、2:285-3:9のように書きます。"
+  },
+  "What the teacher set next. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "先生が次に出した範囲。それぞれ「スーラ:アーヤ」の形で、2:255、2:1-20、2:285-3:9のように書きます。"
+  },
+  "The day the teacher heard it.": {
+    "message": "先生が聞いた日。"
+  },
+  "about": {
+    "message": "紹介"
+  },
+  "calendar": {
+    "message": "カレンダー"
+  },
+  "sessions": {
+    "message": "セッション"
+  },
+  "privacy": {
+    "message": "プライバシー"
+  },
+  "deletion": {
+    "message": "データの削除"
+  },
+  "account": {
+    "message": "アカウント"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "timezone": {
+    "message": "タイムゾーン"
+  },
+  "security": {
+    "message": "セキュリティ"
+  },
+  "two-step sign-in": {
+    "message": "2段階認証"
+  },
+  "recovery codes": {
+    "message": "復旧コード"
+  },
+  "install": {
+    "message": "インストール"
+  },
+  "start": {
+    "message": "はじめに"
+  },
+  "api": {
+    "message": "api"
+  },
+  "homework": {
+    "message": "宿題"
+  },
+  "errors": {
+    "message": "エラー"
+  },
+  "limits": {
+    "message": "上限"
+  },
+  "booking": {
+    "message": "予約のしかた"
+  },
+  "hifz": {
+    "message": "ヒフズ"
+  },
+  "recitation": {
+    "message": "読誦"
+  },
+  "revision": {
+    "message": "復習"
+  },
+  "session notes": {
+    "message": "セッションのノート"
+  },
+  "assistants": {
+    "message": "アシスタント"
+  },
+  "mcp": {
+    "message": "mcp"
+  },
+  "claude": {
+    "message": "claude"
+  },
+  "chatgpt": {
+    "message": "chatgpt"
+  },
+  "developers": {
+    "message": "開発者"
+  },
+  "keys": {
+    "message": "キー"
+  },
+  "webhooks": {
+    "message": "webhook"
+  },
+  "events": {
+    "message": "イベント"
+  },
+  "zaions": {
+    "message": "zaions"
+  },
+  "questions": {
+    "message": "質問"
+  },
+  "help": {
+    "message": "ヘルプ"
+  },
+  "contact": {
+    "message": "お問い合わせ"
+  },
+  "courses": {
+    "message": "講座"
+  },
+  "quizzes": {
+    "message": "小テスト"
+  },
+  "certificates": {
+    "message": "修了証"
+  },
+  "parents": {
+    "message": "保護者"
+  },
+  "children": {
+    "message": "お子さん"
+  },
+  "family": {
+    "message": "家族"
+  },
+  "teachers": {
+    "message": "先生"
+  },
+  "free trial": {
+    "message": "体験"
+  },
+  "learning": {
+    "message": "学ぶ"
+  },
+  "quran": {
+    "message": "クルアーン"
+  },
+  "tajweed": {
+    "message": "タジュウィード"
+  },
+  "memorising": {
+    "message": "暗記"
+  },
+  "practice": {
+    "message": "練習"
+  },
+  "recordings": {
+    "message": "録音"
+  },
+  "notifications": {
+    "message": "通知"
+  },
+  "reminders": {
+    "message": "リマインダー"
+  },
+  "email": {
+    "message": "メール"
+  },
+  "sabaq": {
+    "message": "サバク"
+  },
+  "manzil": {
+    "message": "マンズィル"
+  },
+  "moving": {
+    "message": "移行"
+  },
+  "comparison": {
+    "message": "比較"
+  },
+  "bookings": {
+    "message": "予約"
+  },
+  "group classes": {
+    "message": "グループクラス"
+  },
+  "teaching": {
+    "message": "教える"
+  },
+  "studio": {
+    "message": "スタジオ"
+  },
+  "learners": {
+    "message": "学習者"
+  },
+  "announcements": {
+    "message": "お知らせ"
+  },
+  "profile": {
+    "message": "プロフィール"
+  },
+  "availability": {
+    "message": "空き時間"
+  },
+  "plans": {
+    "message": "プラン"
+  },
+  "pricing": {
+    "message": "料金"
+  },
+  "team": {
+    "message": "チーム"
+  },
+  "spoken notes": {
+    "message": "声で残すノート"
+  },
+  "white-label": {
+    "message": "ホワイトラベル"
+  },
+  "licence": {
+    "message": "ライセンス"
+  },
+  "domain": {
+    "message": "ドメイン"
+  },
+  "branding": {
+    "message": "ブランド"
+  },
+  "updates": {
+    "message": "アップデート"
+  },
+  "verification": {
+    "message": "確認"
+  },
+  "name": {
+    "message": "Tilawah チーム"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  }
+}

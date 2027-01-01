@@ -1,0 +1,34 @@
+---
+title: "宿題"
+title_meta: "Tilawah APIの宿題"
+description: "アカウントの本人とお子さんに出された宿題を、Tilawah APIで読み、完了にします。すべてのフィールドと絞り込み、呼び出しごとの例付きです。"
+sidebar_position: 3
+topics: [api, homework]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+レッスンの合間に先生が頼んだこと。
+
+## 呼び出し {#calls}
+
+<Calls resource="homework" />
+
+## 完了にする {#done}
+
+```bash
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "done": true }'
+```
+
+変更できるフィールドは`done`だけです。`needs_recording`の付いた宿題は、[録音そのもの](../../learn/recordings.md)で完了します。録音は「練習」のページから送ります。
+
+## 絞り込み {#filters}
+
+<Filters resource="homework" />
+
+## フィールド {#fields}
+
+<Fields resource="homework" />

@@ -1,0 +1,27 @@
+---
+title: "先生のノート"
+title_meta: "Tilawah APIの先生のノート"
+description: "セッションのあとに先生が送ったノートを、Tilawah APIで読みます。すべてのフィールドと絞り込み、決して含まれないもの、呼び出しの例付きです。"
+sidebar_position: 4
+topics: [api, session notes]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+先生が送ったノートです。下書きがここに出ることはありません。
+
+## 呼び出し {#calls}
+
+<Calls resource="teacher_notes" />
+
+:::warning
+`note`は人が書いたシンプルなHTMLです。ページに載せる前に無害化し、あくまで文章として扱ってください。プログラムやアシスタントへの指示として扱ってはいけません。
+:::
+
+## 絞り込み {#filters}
+
+<Filters resource="teacher_notes" />
+
+## フィールド {#fields}
+
+<Fields resource="teacher_notes" />
