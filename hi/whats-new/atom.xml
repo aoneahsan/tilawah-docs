@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://tilawah-docs.aoneahsan.com/hi/whats-new/</id>
+    <title>Tilawah में नया क्या है</title>
+    <updated>2027-01-01T12:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://tilawah-docs.aoneahsan.com/hi/whats-new/"/>
+    <subtitle>Tilawah में और इन गाइड में क्या बदला, सबसे नया पहले।</subtitle>
+    <icon>https://tilawah-docs.aoneahsan.com/hi/img/favicon.svg</icon>
+    <entry>
+        <title type="html"><![CDATA[Tilawah अब दस भाषाओं में]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/hi/whats-new/ten-languages/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/hi/whats-new/ten-languages/"/>
+        <updated>2027-01-01T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ऐप, उसके ईमेल और ये गाइड अब दस भाषाओं में पढ़े जा सकते हैं, उर्दू और अरबी से जापानी तक। अपनी भाषा कहाँ बदलें, और क्या वैसा ही है।]]></summary>
+        <content type="html"><![CDATA[<p>अब आप Tilawah को English, 简体中文, हिन्दी, Español, العربية, Français, Português, Русский, 日本語 और اردو में पढ़ सकते हैं। वेबसाइट, साइन इन के बाद का ऐप, हमारे भेजे ईमेल और यहाँ के गाइड, सब।</p>
+<!-- -->
+<ul>
+<li class="">किसी भी पेज पर ऊपर ग्लोब या नीचे भाषा का बटन दबाएँ और अपनी भाषा चुनें।</li>
+<li class="">साइन इन करने पर आपकी पसंद खाते के साथ रहती है: आपके दूसरे डिवाइस और ईमेल भी उसी भाषा में आते हैं।</li>
+<li class="">अरबी और उर्दू के पेज दाएँ से बाएँ चलते हैं।</li>
+<li class="">क़ुरआन वैसा ही है: हर भाषा के हर पेज पर वही अरबी पाठ।</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also">इस रिलीज़ में और<a href="https://tilawah-docs.aoneahsan.com/hi/whats-new/ten-languages/#also" class="hash-link" aria-label="इस रिलीज़ में और का सीधा लिंक" title="इस रिलीज़ में और का सीधा लिंक" translate="no">​</a></h2>
+<p>अगर आप वेब पर दो-चरणीय साइन इन इस्तेमाल करते हैं, तो जिस ब्राउज़र पर आपको भरोसा है वह अब 30 दिन तक याद रहता है। <a class="" href="https://tilawah-docs.aoneahsan.com/hi/account/security/">दो-चरणीय साइन इन कैसे चलता है</a>।</p>
+<p>अगर आपकी भाषा में कोई वाक्य अटपटा लगे, तो <a href="https://tilawah.aoneahsan.com/hi/contact" target="_blank" rel="noopener" class="">हमें बताएँ</a> कि वह किस पेज पर है।</p>]]></content>
+        <author>
+            <name>Tilawah टीम</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[साल की शुरुआत के लिए तीन लेख]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/hi/whats-new/first-articles/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/hi/whats-new/first-articles/"/>
+        <updated>2027-01-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Tilawah ब्लॉग पर पहले तीन लेख आ गए हैं: हिफ़्ज़ के हिस्से, टिकने वाला दोहराई का कार्यक्रम, और बच्चा शिक्षक के साथ ऑनलाइन कैसे सीखता है।]]></summary>
+        <content type="html"><![CDATA[<p>मुख्य साइट के ब्लॉग पर पहले तीन लेख हैं। वे क़ुरआन सीखने के बारे में हैं, Tilawah के बारे में नहीं, और सब कुछ कहीं के भी शिक्षक के साथ काम आता है।</p>
+<!-- -->
+<ul>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/sabaq-sabqi-manzil" target="_blank" rel="noopener" class="">सबक़, सबक़ी और मंज़िल: हिफ़्ज़ के तीन हिस्से</a>, नमूने के एक हफ़्ते के साथ।</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/hifz-revision-schedule" target="_blank" rel="noopener" class="">दोहराई का कार्यक्रम जो याद पक्की होने के साथ फैलता है</a>, और कोई हिस्सा छूटे तो क्या करें।</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/child-quran-online" target="_blank" rel="noopener" class="">बच्चा शिक्षक के साथ ऑनलाइन क़ुरआन कैसे सीखता है</a>, बग़ल के कमरे में बैठे अभिभावक के लिए लिखा हुआ।</li>
+</ul>
+<p>अगर Tilawah के अंदर के क़दम चाहिए तो <a class="" href="https://tilawah-docs.aoneahsan.com/hi/learn/revision/">दोहराई कैसे चलती है</a> या <a class="" href="https://tilawah-docs.aoneahsan.com/hi/learn/family/">अभिभावकों का पेज</a> पढ़ें। नए लेख <a href="https://tilawah.aoneahsan.com/hi/feed" target="_blank" rel="noopener" class="">मुख्य साइट की फ़ीड</a> में भी आते हैं।</p>]]></content>
+        <author>
+            <name>Tilawah टीम</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[किसी और सेवा से आ रहे हैं?]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/hi/whats-new/moving-to-tilawah/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/hi/whats-new/moving-to-tilawah/"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[अब 24 दूसरी सेवाओं में से हर एक का पेज है: छोड़ने से पहले क्या कॉपी करें, वह Tilawah में कहाँ जाता है, और कब वहीं रहना बेहतर है।]]></summary>
+        <content type="html"><![CDATA[<p>अगर आज आप कहीं और सिखाते या सीखते हैं, तो अब वहाँ से यहाँ आने का एक पेज है। उनमें से कुछ कहते हैं कि वहीं रहना बेहतर होगा।</p>
+<!-- -->
+<p><a class="" href="https://tilawah-docs.aoneahsan.com/hi/moving/">Tilawah पर आना</a> में 24 सेवाएँ हैं। हर पेज बताता है कि पहले क्या कॉपी करें, Tilawah क्या सँभालता है और क्या छोड़ देता है। कुछ उदाहरण:</p>
+<ul>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/hi/moving/tutorbird/">TutorBird</a> बिल भेजता है और हम नहीं, इसलिए कई शिक्षक उसे इसी के लिए रखेंगे।</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/hi/moving/tarteel/">Tarteel</a> और शिक्षक अलग-अलग काम करते हैं। उस पेज पर दोनों वाला एक हफ़्ता है।</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/hi/moving/riwaq-al-quran/">Riwaq Al Quran</a> का अंत इजाज़ह पर हो सकता है। अपनी के क़रीब हों तो पहले उसे पूरा करें।</li>
+</ul>
+<p>क़ीमतें और सुविधाएँ <a href="https://tilawah.aoneahsan.com/hi/compare" target="_blank" rel="noopener" class="">मुख्य साइट पर साथ-साथ</a> हैं, उस पेज के साथ जहाँ से हर एक ली गई और जिस दिन हमने पढ़ी। हम उन्हें हर दो हफ़्ते में फिर पढ़ते हैं।</p>
+<p>आपकी सेवा नहीं है, या कुछ पुराना हो गया है? <a href="https://tilawah.aoneahsan.com/hi/contact" target="_blank" rel="noopener" class="">हमें बताएँ</a>।</p>]]></content>
+        <author>
+            <name>Tilawah टीम</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[नए Tilawah के लिए नई गाइड]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/hi/whats-new/new-guides/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/hi/whats-new/new-guides/"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Tilawah शुरू से फिर लिखा गया है, और ये गाइड भी। यहाँ क्या पढ़ सकते हैं और कहाँ से शुरू करें। हर पाठक के लिए पहला पेज।]]></summary>
+        <content type="html"><![CDATA[<p>Tilawah 2026 के आख़िरी महीनों में फिर से शुरू हुआ, एक ही चीज़ के इर्द-गिर्द: वह रिकॉर्ड जो शिक्षक आपके पढ़े हुए का रखते हैं। ये गाइड उसी Tilawah के लिए हैं।</p>
+<!-- -->
+<p>सीख रहे हैं तो <a class="" href="https://tilawah-docs.aoneahsan.com/hi/learn/">एक हफ़्ता कैसे चलता है</a> से शुरू करें। सिखाते हैं तो <a class="" href="https://tilawah-docs.aoneahsan.com/hi/teach/open-your-school/">अपना स्कूल खोलने</a> में लगभग आधा घंटा लगता है। अभिभावकों का <a class="" href="https://tilawah-docs.aoneahsan.com/hi/learn/family/">अपना पेज</a> है।</p>
+<p>यह भी नया है:</p>
+<ul>
+<li class=""><strong>नोट बोलकर लिखें।</strong> पाठ के बाद बताएँ कि कैसा रहा और Tilawah <a class="" href="https://tilawah-docs.aoneahsan.com/hi/teach/session-notes/#talk">लिख देता है, जाँचते आप हैं</a>।</li>
+<li class=""><strong>शब्द ढकें।</strong> पढ़ने का पेज <a class="" href="https://tilawah-docs.aoneahsan.com/hi/learn/quran-reader/#cover">सूरह छिपा सकता है</a> जब आप उसे याद से सुनाएँ।</li>
+<li class=""><strong>आपके अपने टूल।</strong> <a class="" href="https://tilawah-docs.aoneahsan.com/hi/developers/">API, वेबहुक और AI सहायकों का कनेक्शन</a> मौजूद है।</li>
+<li class=""><strong>आपके स्कूल का अपना नाम।</strong> मस्जिद या स्कूल <a class="" href="https://tilawah-docs.aoneahsan.com/hi/white-label/">Tilawah को अपने नाम से चला सकते हैं</a>।</li>
+</ul>
+<p>अब तक कोई और सेवा इस्तेमाल की है तो <a class="" href="https://tilawah-docs.aoneahsan.com/hi/moving/">Tilawah पर आना</a> बताता है कि वहाँ से क्या लाएँ और कौन-सी चीज़ कहाँ जाती है।</p>]]></content>
+        <author>
+            <name>Tilawah टीम</name>
+        </author>
+    </entry>
+</feed>

@@ -1,0 +1,134 @@
+# Tilawah 指南
+
+> 如何在 Tilawah 上跟老师学古兰经，如何在这里教学，以及如何连接你自己的工具。
+
+Tilawah: https://tilawah.aoneahsan.com/zh-Hans · https://tilawah.aoneahsan.com/llms.txt
+
+## 从这里开始
+
+- [Tilawah，从第一节课开始](https://tilawah-docs.aoneahsan.com/zh-Hans/): Tilawah 是什么、适合谁、从哪里开始：跟老师学古兰经、关注孩子的课、教学，或连接你自己的工具。
+- [大家常问的问题](https://tilawah-docs.aoneahsan.com/zh-Hans/faq/): 关于 Tilawah 的费用、孩子、老师、时区、证书、手机和数据的简短回答，每条都附有完整指南的链接。不妨从这里开始。
+- [获取帮助](https://tilawah-docs.aoneahsan.com/zh-Hans/help/): 课时链接、麦克风、录音或登录出问题时可以试什么，以及怎样写信给 Tilawah 团队。我们会在七天内回复。
+- [获取 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/apps/): Tilawah 目前能在哪里运行，怎样放到手机或电脑上，以及它的 API 和指南在哪里。附 Android、iPhone 和电脑的步骤。
+- [Tilawah 是谁做的](https://tilawah-docs.aoneahsan.com/zh-Hans/about-developer/): Tilawah 由 Ahsan Mahmood 和 Zaions 制作。为什么开始做它，希望它为学习古兰经的人带来什么，以及各个部分是在哪些日子做出来的。
+
+## 学习
+
+- [跟老师学习](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/): 从学习者的角度看 Tilawah 的一周：从预约、上课，到之后的笔记、作业和复习。刚来的话，从这里开始。
+- [找老师](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/find-a-teacher/): 按科目、语言和女老师或男老师筛选，然后预约一节免费试课，听听老师怎么教。附上可以问老师的问题。
+- [加入、改时间或取消课时](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/sessions/): 会议链接在哪里出现，怎样申请改时间，怎样取消一次或每周的课时，以及笔记在哪里。写给学习者和家长。
+- [新课、近期复习和旧课复习：复习是怎么进行的](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/revision/): Tilawah 怎样让背过的段落在 1、3、7、14、30 和 90 天后再来，忘了会怎样，以及今天的清单怎么做。附一个例子。
+- [在古兰经阅读页阅读、聆听和自测](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/quran-reader/): 阅读带泰吉威德颜色的奥斯曼体经文，循环播放几节阿亚，遮住文字凭记忆诵读，并记住读到的位置。手机上也能用。
+- [给老师发录音](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/recordings/): 在两次课之间录一段诵读，或从手机上传，然后在对应的那一秒读到老师的回复。它从不代替上课。
+- [作业](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/homework/): 作业出现在哪里，按你的时区什么时候交，怎样标为完成。还有老师能看到什么，以及逾期的作业是什么样子。
+- [录播课程、小测和证书](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/courses/): 加入录播课程，在每节单课旁边写笔记，小测想做几次就做几次，还能核验证书真假。加入是免费的。
+- [关注孩子的学习](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/family/): 添加孩子，决定老师能看到什么，在一个页面上查看课时、作业和背诵，每周日收到一份简短报告。孩子从不单独登录。
+- [提醒与通知](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/reminders/): Tilawah 会通过邮件和站内收件箱告诉你什么、在什么时候，以及怎样逐项关闭。周日的邮件默认关闭，需要你自己打开。
+
+## 教学
+
+- [在 Tilawah 教学](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/): 老师的工作室里有什么：从预约、笔记到背诵评定、录音、课程、小组课和通知公告。附各篇详细指南的链接。
+- [开办你的学堂](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/open-your-school/): 用一个晚上设好老师资料、每周时段和会议链接，让各个家庭找到你并预约免费试课。不需要谁来批准。
+- [预约与小组课](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/bookings/): 接受申请，建议其他时间，暂停每周的学习者，开一个大家同一时间、同一链接的小组课。还有各家庭会看到什么。
+- [写笔记，或者说出来](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/session-notes/): 课后把每节阿亚标为已记牢或需重背，布置作业，或者说上一分钟，让 Tilawah 写下来给你检查。家庭会读到它。
+- [你的学习者，他们的作业和录音](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/learners/): 看看谁该复习，在两次课之间布置作业，精确到秒地回复录音，给所有人发一条消息。全在工作室里。
+- [录制课程，添加小测](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/courses/): 把你每周重复讲的内容做成课程，包含视频、录音和资料，最后有小测，学完有证书。分步骤说明。
+- [老师的方案](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/plans/): Free、Pro 和 Team 各能容纳多少，怎样用 Wise 转账付款，有几位老师的学堂怎样运作，以及到期后会怎样。
+
+## 你的账户
+
+- [你的账户](https://tilawah-docs.aoneahsan.com/zh-Hans/account/): 用 Google 登录，把 Tilawah 放到主屏幕，设置时区和文字大小，并决定接收哪些消息。附各篇详细指南的链接。
+- [两步验证](https://tilawah-docs.aoneahsan.com/zh-Hans/account/security/): 在 Google 登录之外，再加一个手机上的六位验证码，保存好恢复码，手机丢了也能重新登录。可以不开，但很值得开。
+- [你的日历](https://tilawah-docs.aoneahsan.com/zh-Hans/account/calendar/): 用一个私人链接，在 Google Calendar、Apple Calendar 或 Outlook 里显示你的 Tilawah 课时，并自动保持最新。随时可以换新链接。
+- [删除你的账户或孩子的资料](https://tilawah-docs.aoneahsan.com/zh-Hans/account/delete/): 怎样删除全部内容或某个孩子的资料，哪些立刻删除，哪些在 30 天内删除，以及法律要求我们保留什么。登录与否都能办理。
+
+## 开发者
+
+- [连接你自己的工具](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/): Tilawah 的 API、webhook 和助手连接能做什么，从不显示什么，以及一个两分钟就能自己运行的第一个请求。
+- [创建和保管密钥](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/keys/): 创建只含所需权限的 Tilawah API 密钥，在登录后十分钟内再次查看，不间断地续期，或者撤销。
+- [API 的工作方式](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/): Tilawah API 各种资源共用的地址、权限、分页、安全重试、限额和错误代码。开始之前读一遍就好。
+- [课时](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/sessions/): 通过 API 读取、申请、改时间和取消 Tilawah 课时，附所有字段、筛选条件和每种调用的示例。时间均为 UTC。
+- [空闲时间](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/open-times/): 查找账户现有老师未来两周的空闲时间。附所有字段、筛选条件和调用示例。
+- [作业](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/homework/): 通过 Tilawah API 读取账户本人和孩子的作业，并标为完成。附所有字段、筛选条件和每种调用的示例。
+- [老师的笔记](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/teacher-notes/): 通过 Tilawah API 读取老师每次课后发来的笔记。附所有字段和筛选条件、从不包含的内容，以及调用示例。
+- [复习](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/revision/): 通过 Tilawah API 读取背过的哪些段落该复习、在哪一天。附所有字段、筛选条件和调用示例。
+- [诵读记录](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/recitations/): 通过 Tilawah API 读取老师听了哪些段落、哪些需重背、接下来布置了什么。附所有字段、筛选条件和调用示例。
+- [Webhooks](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/webhooks/): 课时预约成功、布置作业或段落通过时，让 Tilawah 通知你自己的系统，并核验每条消息确实来自我们。
+- [连接 Claude、ChatGPT、Claude Code 或 Cursor](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/assistants/): 让 AI 助手查看你的课时、作业和复习，由你决定它能做什么，想停随时可以停。四种助手用同一个地址。
+
+## 白标
+
+- [以你学堂的名义运行 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/): Tilawah 的白标授权给清真寺或学校带来什么，我们设置什么，你提供什么，以及它跟买下整个产品有什么区别。
+- [设置你自己的 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/setting-up/): 白标 Tilawah 需要发给我们什么，域名怎样连接，开放之前检查什么，以及每一步由谁来做。四个简短步骤。
+- [更新与续期](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/updates/): 白标 Tilawah 的更新包含什么，更新持续多久，怎样续期，不续会怎样。网站本身会一直运行。
+- [核验授权](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/verify/): 任何人怎样核验一所学校自己的 Tilawah 是否获得授权，每种回答是什么意思，以及“此授权未生效”对各家庭意味着什么。
+- [白标常见问题](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/questions/): 写给学校的回答：数据、其他授权方、迁移现有学习者、收取费用，以及离开白标 Tilawah。没有找到你的问题，就写信给我们。
+
+## 迁移到 Tilawah
+
+- [从其他服务迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/): 从现在用的服务里复制什么，背诵、预约和学习者怎样进入 Tilawah，以及 24 个服务各自的页面。还有哪些会留在原处。
+- [从 TutorBird 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tutorbird/): 账单留在 TutorBird 或电子表格里，把古兰经课、每周时间和背诵记录搬到 Tilawah。先后顺序也写在这里。
+- [从 Teachworks 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/teachworks/): 把一对一的古兰经课从 Teachworks 搬到 Tilawah：先是每周时间，再是家庭，最后是背诵记录。以及哪些留在 Teachworks。
+- [从 TutorCruncher 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tutorcruncher/): 古兰经老师从 TutorCruncher 搬到 Tilawah 会留下什么，以及怎样设置通话、时间和记录。一步一步来。
+- [从 Wise 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/wise/): 离开辅导平台 Wise，来到 Tilawah：替换自带的 Zoom 会议室，复制需要的录像，一周内把学习者搬过来。分步骤说明。
+- [从 Classcard 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/classcard/): 写给使用 Classcard 的古兰经老师：Tilawah 能代替哪些部分，不能代替哪些，以及怎样把小组课和学习者带过来。分成小步骤。
+- [从 Teach 'n Go 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/teach-n-go/): 把小规模的线上古兰经课从 Teach 'n Go 搬到 Tilawah：保存什么，家庭怎样登录，什么来代替家长门户。步骤简短。
+- [从 DreamClass 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/dreamclass/): DreamClass 管理学校办公室，Tilawah 跟踪诵读。经学堂怎样用 Tilawah 做背诵，又把办公室留在原处。一步一步来。
+- [从 Oases Online 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/oases-online/): 写给要离开辅导中心系统的古兰经老师：从 Oases 导出什么，Tilawah 代替什么，办公室里留下什么。一步一步来。
+- [从 Sabaq 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/sabaq/): 把 Sabaq 应用里的 Sabaq、Sabqi 和 Manzil 一段一段带到 Tilawah，并判断你是否需要课时和预约。一步一步来。
+- [从 QuranRecord 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quranrecord/): QuranRecord 免费，而且逐节标记。学校什么时候该留着它，线上老师怎样把记录带到 Tilawah。五个简短步骤。
+- [从 Muntazim 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/muntazim/): 伊斯兰学校的办公室和古兰经老师，需要的工具不一样。Muntazim 继续做什么，线上背诵怎样放在它旁边。四个步骤。
+- [从 SchoolCues 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/schoolcues/): SchoolCues 按年付费。怎样选迁移到 Tilawah 的时机，从中保存什么，哪些小学校应该留下。步骤按顺序列出。
+- [从 Qutor 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/qutor/): 用完 Qutor 的点数，在 Tilawah 找老师或带上原来的老师，从第一次课时开始背诵记录。有什么感觉不一样，也写在这里。
+- [同时使用 Tarteel 和 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tarteel/): 你独自诵读时，Tarteel 在听；老师听到的，由 Tilawah 记下。怎样两个都用，又不必跟着两份清单走。附一周的安排。
+- [同时使用 Quranly 和 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quranly/): 每天的阅读留在 Quranly，用 Tilawah 加上老师和复习；或者用两分钟把诵读计划搬过来。会有什么不同，也写在这里。
+- [同时使用 Bayyinah TV 和 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/bayyinah-tv/): 用 Bayyinah TV 学含义，在 Tilawah 上诵读给老师听。怎样把两者放进同一周，又不落下哪一个。附一个晚上的安排。
+- [从 eQuranSchool 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/equranschool/): 从按月收费的学校，到你自己选的老师：怎样安排离开 eQuranSchool，试课时问什么。五个简短步骤。
+- [从 Quran for Kids 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quran-for-kids/): 帮年幼的孩子从 Quran for Kids 换到 Tilawah 的老师：跟孩子说什么，问老师什么，怎样添加兄弟姐妹。
+- [从 Super Muslim 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/super-muslim/): 家长从 Super Muslim 搬过来会有什么变化：每次课后都有笔记，伊斯兰知识要去别处学，老师由你自己选。分步骤说明。
+- [从 Quran Sheikh 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quran-sheikh/): 在 Quran Sheikh 每天上课的学习者，只要时间合适，在 Tilawah 也能保持节奏。怎样确认、怎样换过来、怎样保留背诵记录。
+- [从 Tarteele Quran 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tarteele-quran/): 怎样离开 Tarteele Quran 学院，到 Tilawah 跟自己选的老师学，走之前就背诵课程该问些什么。步骤简短。
+- [从 Noor Academy 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/noor-academy/): Noor Academy 除了古兰经，还教伊斯兰知识和阿拉伯语。怎样只把诵读搬到 Tilawah，其余留下。四个简短步骤。
+- [从 Al-Kunuz 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/al-kunuz/): 离开 Al-Kunuz 后，在 Tilawah 找一位讲阿拉伯语的古兰经老师，商定更长的课时，并带上你在经本里的进度。只要几步。
+- [从 Riwaq Al Quran 迁移到 Tilawah](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/riwaq-al-quran/): 正在 Riwaq Al Quran 攻读伊贾扎？先完成它。其他人：怎样收尾课时、报告和录音，在这里开始。
+
+## Zaions 的更多产品
+
+- [Zaions 的更多产品](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/): 除了 Tilawah，Ahsan Mahmood 和 Zaions 还做了这些应用、软件包和工具，说明各自的用途和运行平台。每个在这里都有自己的页面。
+- [Rent Party](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/rentparty/): 一款会等你的桌游。在 Rent Party 里，你买下街道、收取租金，有人该睡觉了就停下，几天后再接着玩完。
+- [LifeWell](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/lifewell/): 写在那个人自己的页面上。LifeWell 给你在乎的每个人一页，笔记和照片都放在对应的人和日子下面。
+- [Native Update](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/native-update/): 把改动的部分作为签名更新发出去。Native Update 会把它送到大家已经安装的应用里。稳妥起见，先给少数人。
+- [Ahsan Mahmood](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/aoneahsan-portfolio/): 可以。Ahsan Mahmood 是拉合尔的全栈开发者，接受世界各地的委托。网页应用、Android 应用和扩展，从数据库到界面。
+- [LabFlow](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/labflow/): 一份谁批准了什么的记录。LabFlow 跟踪患者样本，从开单到出结果，每个结果发出前都要由第二个人批准。
+- [Video Controls Plus](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus/): 放慢速度，边看边写。在 Video Controls Plus 里，每条笔记都记得自己属于视频的哪一刻。它是浏览器扩展。
+- [ZTools](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/ztools/): 转换一下。ZTools 把 500 多个小工具放在一处，其中就有转换和格式化工具。适合手里的文件格式不对的老师。
+- [windowsweep](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep/): 大多是缓存和更新留下的残余。windowsweep 会找出它们，在动手之前列出每一个路径。试运行全部列给你看，什么都不删。
+- [AchatAI](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/achat/): 用 AchatAI 就可以。别人通过用户名、链接或二维码找到你，谁也看不到手机号。适合课外跟家人朋友聊天。
+- [ClearHire](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire/): 通过核实日期。ClearHire 会询问前雇主你是否在那里工作过、担任什么职务、什么时候，并把答复显示在那一行旁边。
+- [NetCage](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/netcage/): 那一小时把它的网络断开。NetCage 只对一个 Android 应用这样做，通话和地图不受影响。换来一小时安静的阅读。
+- [HabitForge](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge/): 在一根绳子上。在 HabitForge 里每打一次卡，绳子就粗一点；停下的地方会起毛，但不会断。适合想每晚都回到那一页的人。
+- [Empora](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/empora/): 用 Empora，只要一个。它是给 WooCommerce 店铺的单个 WordPress 插件，里面有许多小模块。店铺用什么就打开什么，其余关着。
+- [Trizlink](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink/): 把它缩短，再打印二维码。在 Trizlink 里，末尾的文字由你来定，所以别人也能手动输入。之后还可以改变它指向哪里。
+- [CallVault](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/callvault/): 如果你是通话的一方，可以；很多地方规定要先告知对方。CallVault 在 Android 手机上录下你自己的通话。
+- [PregnancyPal](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal/): PregnancyPal 把它们都放在一份记录里：产检、用药、胎动，以及后来的喂奶。从怀孕之前到生产之后很久。伴侣能看到什么，由你决定。
+- [macleanup](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup/): 用 macleanup，可以先读清楚。工作分成 28 个编号的部分，每个都写明会删除什么。试运行什么都不会删。
+- [linux-cleanup](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup/): 先看再清。linux-cleanup 会列出可以清除的缓存，扫描从不删除任何东西。适合硬盘总是装满的旧学习电脑。
+- [Waylock](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/waylock/): Waylock 把一天要去的地方排好顺序，并在 Google Maps 里打开路线。适合开斋节早上要去六家，或者任何地方太多的日子。
+- [Capacitor Auth Manager](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager/): 用一个软件包，覆盖网页、Android 和 iOS。Capacitor Auth Manager 让你的代码在三个平台上用同样的调用。在你自己的应用里可以免费使用。
+- [Eat This](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis/): 问问 Eat This。它按你此刻的情况推荐食物：时间晚了、累了，或者缺铁。孩子在上课前一小时饿着肚子回家时很有用。
+- [LearnQuest](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/learnquest/): 用 LearnQuest 学数字、词语、科学、美术和编程。任务由许多短站点组成，适合 1 到 15 岁的孩子，每道题都可以读，也可以听。
+- [SlackVault](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/slackvault/): 可以，存成你自己拥有的副本。SlackVault 把频道连同讨论串和表情回应，存进属于学校自己的 Firebase 项目。它只读取，不做别的。
+- [SMS App](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp/): 发短信。SMS App 用你的 Android 手机，给名单上每个巴基斯坦手机号发一条消息。在你放行之前，一条都不会发出。
+- [Strata Storage](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage/): 靠 Strata Storage，一个任何开发者都能用的软件包。它用一套 API 把设置保存在设备上。Tilawah 就用它记住你的文字大小和主题。
+
+## 新变化
+
+- [Tilawah 有十种语言了](https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/ten-languages/): 应用、邮件和这些指南现在都有十种语言，从乌尔都语、阿拉伯语到日语。在哪里更换语言，哪些没有变。
+- [年初的三篇文章](https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/first-articles/): Tilawah 博客有了头三篇文章：背诵的几个部分、能坚持下去的复习安排，以及孩子怎样在线上跟老师学习。
+- [从其他服务过来？](https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/moving-to-tilawah/): 现在，另外 24 个服务各有一页：离开前复制什么，放到 Tilawah 的哪里，以及什么时候留在那里更好。
+- [新的 Tilawah，新的指南](https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/new-guides/): Tilawah 从头重写了，这些指南也一样。这里能读到什么，从哪里开始。每类读者都有自己的第一页。
+
+## 给程序用
+
+- [openapi.json](https://tilawah-docs.aoneahsan.com/openapi.json): 供机器读取的 API 说明
+- [llms-full.txt](https://tilawah-docs.aoneahsan.com/zh-Hans/llms-full.txt): 上面所有页面，合成一个文件

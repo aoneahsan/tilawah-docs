@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="/zh-Hans/whats-new/rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <atom:link href="https://tilawah-docs.aoneahsan.com/zh-Hans/feed.xml" rel="self" type="application/rss+xml"/>
+        <title>Tilawah 有什么新变化</title>
+        <link>https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/</link>
+        <description>Tilawah 和这些指南有哪些变化，最新的在最前。</description>
+        <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>zh-Hans</language>
+        <item>
+            <title><![CDATA[Tilawah 有十种语言了]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/ten-languages/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/ten-languages/</guid>
+            <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+            <description><![CDATA[应用、邮件和这些指南现在都有十种语言，从乌尔都语、阿拉伯语到日语。在哪里更换语言，哪些没有变。]]></description>
+            <content:encoded><![CDATA[<p>现在可以用 English、简体中文、हिन्दी、Español、العربية、Français、Português、Русский、日本語 和 اردو 阅读 Tilawah。网站、登录后的应用、我们发的邮件和这里的指南都一样。</p>
+<!-- -->
+<ul>
+<li class="">点任意页面顶部的地球图标，或底部的语言按钮，选择你的语言。</li>
+<li class="">登录后，你的选择会保存在账户里：你的其他设备和邮件都会跟着变。</li>
+<li class="">阿拉伯语和乌尔都语的页面从右向左排。</li>
+<li class="">古兰经本身没有变：每种语言的每一页，都是同样的阿拉伯文。</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also">这次还更新了<a href="https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/ten-languages/#also" class="hash-link" aria-label="这次还更新了的直接链接" title="这次还更新了的直接链接" translate="no">​</a></h2>
+<p>如果你在网页上使用两步验证，你信任的浏览器现在会被记住 30 天。<a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/account/security/">两步验证怎么用</a>。</p>
+<p>如果你的语言里有哪句话读着别扭，请<a href="https://tilawah.aoneahsan.com/zh-Hans/contact" target="_blank" rel="noopener" class="">告诉我们</a>它在哪一页。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[年初的三篇文章]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/first-articles/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/first-articles/</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[Tilawah 博客有了头三篇文章：背诵的几个部分、能坚持下去的复习安排，以及孩子怎样在线上跟老师学习。]]></description>
+            <content:encoded><![CDATA[<p>官网的博客有了头三篇文章。它们讲的是学习古兰经，不是讲 Tilawah，跟任何地方的老师学都用得上。</p>
+<!-- -->
+<ul>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/sabaq-sabqi-manzil" target="_blank" rel="noopener" class="">新课、近期复习和旧课复习：背诵的三个部分</a>，附一周的示例。</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/hifz-revision-schedule" target="_blank" rel="noopener" class="">越记牢、间隔越长的复习安排</a>，以及某段忘了该怎么办。</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/child-quran-online" target="_blank" rel="noopener" class="">孩子怎样在线上跟老师学古兰经</a>，写给坐在隔壁房间的家长。</li>
+</ul>
+<p>如果想看 Tilawah 里的具体步骤，请读<a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/learn/revision/">复习是怎么进行的</a>或<a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/learn/family/">给家长的页面</a>。新文章也会出现在<a href="https://tilawah.aoneahsan.com/zh-Hans/feed" target="_blank" rel="noopener" class="">官网的订阅源</a>里。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[从其他服务过来？]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/moving-to-tilawah/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/moving-to-tilawah/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[现在，另外 24 个服务各有一页：离开前复制什么，放到 Tilawah 的哪里，以及什么时候留在那里更好。]]></description>
+            <content:encoded><![CDATA[<p>如果你现在在别处教学或学习，这里有一页讲怎样从那里过来。其中有几页会说，你留在那里更好。</p>
+<!-- -->
+<p><a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/moving/">迁移到 Tilawah</a> 涵盖 24 个服务。每一页都写明先复制什么，Tilawah 接手什么，不碰什么。举几个例子：</p>
+<ul>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tutorbird/">TutorBird</a> 会发账单，我们不会，所以许多老师会为此留着它。</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tarteel/">Tarteel</a> 和老师做的是不同的事。那一页有两个都用的一周安排。</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/moving/riwaq-al-quran/">Riwaq Al Quran</a> 的终点可以是伊贾扎。如果你快拿到了，就先完成它。</li>
+</ul>
+<p>价格和功能<a href="https://tilawah.aoneahsan.com/zh-Hans/compare" target="_blank" rel="noopener" class="">在官网并排列出</a>，附每一项的来源页面和我们查阅的日子。我们每两周重新查一遍。</p>
+<p>没有你用的服务，或者有内容过时了？<a href="https://tilawah.aoneahsan.com/zh-Hans/contact" target="_blank" rel="noopener" class="">告诉我们</a>。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[新的 Tilawah，新的指南]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/new-guides/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/new-guides/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Tilawah 从头重写了，这些指南也一样。这里能读到什么，从哪里开始。每类读者都有自己的第一页。]]></description>
+            <content:encoded><![CDATA[<p>2026 年最后几个月，Tilawah 围绕一件事重新开始：老师为你的诵读所做的记录。这些指南就是为这个 Tilawah 写的。</p>
+<!-- -->
+<p>如果你在学习，从<a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/learn/">一周是怎么过的</a>开始。如果你教学，<a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/teach/open-your-school/">开办你的学堂</a>大约要半小时。家长有<a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/learn/family/">自己的一页</a>。</p>
+<p>这里还有这些新内容：</p>
+<ul>
+<li class=""><strong>口述笔记</strong>：课后说说怎么样，Tilawah <a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/teach/session-notes/#talk">写下来给你检查</a>。</li>
+<li class=""><strong>遮住文字</strong>：凭记忆诵读时，阅读页可以<a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/learn/quran-reader/#cover">把苏拉藏起来</a>。</li>
+<li class=""><strong>你自己的工具</strong>：有 <a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/developers/">API、webhook，还能连接 AI 助手</a>。</li>
+<li class=""><strong>你学校自己的名字</strong>：清真寺或学校可以<a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/">把 Tilawah 当作自己的来运行</a>。</li>
+</ul>
+<p>如果你一直在用其他服务，<a class="" href="https://tilawah-docs.aoneahsan.com/zh-Hans/moving/">迁移到 Tilawah</a> 会告诉你带上什么、每样放到哪里。</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

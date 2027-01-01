@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://tilawah-docs.aoneahsan.com/ru/whats-new/</id>
+    <title>Что нового в Tilawah</title>
+    <updated>2027-01-01T12:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://tilawah-docs.aoneahsan.com/ru/whats-new/"/>
+    <subtitle>Что изменилось в Tilawah и в этих руководствах, сначала свежее.</subtitle>
+    <icon>https://tilawah-docs.aoneahsan.com/ru/img/favicon.svg</icon>
+    <entry>
+        <title type="html"><![CDATA[Tilawah говорит на десяти языках]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/ru/whats-new/ten-languages/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/ru/whats-new/ten-languages/"/>
+        <updated>2027-01-01T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Приложение, письма и эти руководства теперь можно читать на десяти языках, от урду и арабского до японского. Где сменить язык и что осталось прежним.]]></summary>
+        <content type="html"><![CDATA[<p>Теперь Tilawah можно читать на English, 简体中文, हिन्दी, Español, العربية, Français, Português, Русский, 日本語 и اردو. Это касается сайта, самого приложения, наших писем и этих руководств.</p>
+<!-- -->
+<ul>
+<li class="">Нажмите на глобус вверху любой страницы или на кнопку языка внизу и выберите свой.</li>
+<li class="">Если вы вошли, выбор хранится в аккаунте: за ним следуют другие ваши устройства и письма.</li>
+<li class="">Страницы на арабском и урду читаются справа налево.</li>
+<li class="">Сам Коран не изменился: один и тот же арабский текст на каждой странице, на любом языке.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also">Ещё в этом выпуске<a href="https://tilawah-docs.aoneahsan.com/ru/whats-new/ten-languages/#also" class="hash-link" aria-label="Прямая ссылка на Ещё в этом выпуске" title="Прямая ссылка на Ещё в этом выпуске" translate="no">​</a></h2>
+<p>Если вы пользуетесь двухэтапным входом в браузере, браузер, которому вы доверяете, теперь запоминается на 30 дней. <a class="" href="https://tilawah-docs.aoneahsan.com/ru/account/security/">Как работает двухэтапный вход</a>.</p>
+<p>Если какая-то фраза на вашем языке звучит странно, <a href="https://tilawah.aoneahsan.com/ru/contact" target="_blank" rel="noopener" class="">напишите нам</a>, на какой она странице.</p>]]></content>
+        <author>
+            <name>Команда Tilawah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Три статьи к началу года]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/ru/whats-new/first-articles/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/ru/whats-new/first-articles/"/>
+        <updated>2027-01-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[В блоге Tilawah первые три статьи: о частях хифза, о расписании повторения, которое выдерживает, и о том, как ребёнок учится онлайн с преподавателем.]]></summary>
+        <content type="html"><![CDATA[<p>В блоге на главном сайте первые три статьи. Они о том, как учить Коран, а не о Tilawah, и всё это пригодится с преподавателем где угодно.</p>
+<!-- -->
+<ul>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/sabaq-sabqi-manzil" target="_blank" rel="noopener" class="">Сабак, сабки и манзиль: три части хифза</a>, с примером недели.</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/hifz-revision-schedule" target="_blank" rel="noopener" class="">Расписание повторения, которое растёт вместе с памятью</a>, и что делать, когда часть ускользает.</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/child-quran-online" target="_blank" rel="noopener" class="">Как ребёнок учит Коран онлайн с преподавателем</a>, для родителя в соседней комнате.</li>
+</ul>
+<p>Если нужны шаги внутри самого Tilawah, прочитайте, <a class="" href="https://tilawah-docs.aoneahsan.com/ru/learn/revision/">как работает повторение</a>, или <a class="" href="https://tilawah-docs.aoneahsan.com/ru/learn/family/">страницу для родителей</a>. Новые статьи приходят и в <a href="https://tilawah.aoneahsan.com/ru/feed" target="_blank" rel="noopener" class="">ленту главного сайта</a>.</p>]]></content>
+        <author>
+            <name>Команда Tilawah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Пришли с другого сервиса?]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/ru/whats-new/moving-to-tilawah/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/ru/whats-new/moving-to-tilawah/"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Теперь есть страница для каждого из 24 других сервисов: что скопировать перед уходом, куда это попадает в Tilawah и когда лучше остаться там.]]></summary>
+        <content type="html"><![CDATA[<p>Если сегодня вы преподаёте или учитесь в другом месте, теперь есть страница о том, как перебраться оттуда сюда. Некоторые говорят, что лучше остаться.</p>
+<!-- -->
+<p><a class="" href="https://tilawah-docs.aoneahsan.com/ru/moving/">«Переход на Tilawah»</a> охватывает 24 сервиса. На каждой странице сказано, что скопировать сначала, что берёт на себя Tilawah и чего не трогает. Несколько примеров:</p>
+<ul>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/ru/moving/tutorbird/">TutorBird</a> выставляет счета, а мы нет, поэтому многие преподаватели оставят его для этого.</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/ru/moving/tarteel/">Tarteel</a> и преподаватель делают разную работу. На странице есть неделя, где нужны оба.</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/ru/moving/riwaq-al-quran/">Riwaq Al Quran</a> может закончиться иджазой. Если вы близко к своей, сначала закончите.</li>
+</ul>
+<p>Цены и возможности стоят <a href="https://tilawah.aoneahsan.com/ru/compare" target="_blank" rel="noopener" class="">рядом на главном сайте</a>, со страницей, откуда взята каждая, и днём, когда мы её прочитали. Мы перечитываем их каждые две недели.</p>
+<p>Нет вашего сервиса или что-то устарело? <a href="https://tilawah.aoneahsan.com/ru/contact" target="_blank" rel="noopener" class="">Скажите нам</a>.</p>]]></content>
+        <author>
+            <name>Команда Tilawah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Новые руководства для нового Tilawah]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/ru/whats-new/new-guides/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/ru/whats-new/new-guides/"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Tilawah написан заново с самого начала, и эти руководства вместе с ним. Что здесь можно прочитать и с чего начать. Первая страница для каждого читателя.]]></summary>
+        <content type="html"><![CDATA[<p>Осенью 2026 года Tilawah начат заново вокруг одной вещи: записей, которые преподаватель ведёт о вашем чтении. Эти руководства для того Tilawah.</p>
+<!-- -->
+<p>Если вы учитесь, начните с того, <a class="" href="https://tilawah-docs.aoneahsan.com/ru/learn/">как проходит неделя</a>. Если преподаёте, <a class="" href="https://tilawah-docs.aoneahsan.com/ru/teach/open-your-school/">открыть школу</a> можно примерно за полчаса. У родителей есть <a class="" href="https://tilawah-docs.aoneahsan.com/ru/learn/family/">своя страница</a>.</p>
+<p>Здесь новое и это:</p>
+<ul>
+<li class=""><strong>Надиктовать заметки.</strong> После урока расскажите, как он прошёл, и Tilawah <a class="" href="https://tilawah-docs.aoneahsan.com/ru/teach/session-notes/#talk">запишет это вам на проверку</a>.</li>
+<li class=""><strong>Закрыть слова.</strong> Страница чтения может <a class="" href="https://tilawah-docs.aoneahsan.com/ru/learn/quran-reader/#cover">скрыть суру, пока вы читаете её</a> по памяти.</li>
+<li class=""><strong>Ваши инструменты.</strong> Есть <a class="" href="https://tilawah-docs.aoneahsan.com/ru/developers/">API, вебхуки и подключение для ИИ-помощников</a>.</li>
+<li class=""><strong>Имя вашей школы.</strong> Мечеть или школа может <a class="" href="https://tilawah-docs.aoneahsan.com/ru/white-label/">вести Tilawah как свой</a>.</li>
+</ul>
+<p>Если до сих пор вы пользовались другим сервисом, <a class="" href="https://tilawah-docs.aoneahsan.com/ru/moving/">«Переход на Tilawah»</a> говорит, что оттуда взять и куда что попадает.</p>]]></content>
+        <author>
+            <name>Команда Tilawah</name>
+        </author>
+    </entry>
+</feed>

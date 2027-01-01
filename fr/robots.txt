@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tilawah-docs.aoneahsan.com/sitemap.xml

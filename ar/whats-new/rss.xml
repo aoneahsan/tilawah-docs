@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>ما الجديد في Tilawah</title>
+        <link>https://tilawah-docs.aoneahsan.com/ar/whats-new/</link>
+        <description>ما الذي تغيّر في Tilawah وفي هذه الأدلة، الأحدث أولًا.</description>
+        <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ar</language>
+        <item>
+            <title><![CDATA[Tilawah بعشر لغات]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/ar/whats-new/ten-languages/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/ar/whats-new/ten-languages/</guid>
+            <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+            <description><![CDATA[يمكن الآن قراءة التطبيق ورسائله وهذه الأدلة بعشر لغات، من الأردية والعربية إلى اليابانية. أين تغيّر لغتك، وما الذي بقي كما هو.]]></description>
+            <content:encoded><![CDATA[<p>يمكنك الآن قراءة Tilawah بـ English و简体中文 وहिन्दी وEspañol والعربية وFrançais وPortuguês وРусский و日本語 واردو. يشمل ذلك الموقع والتطبيق ورسائل البريد التي نرسلها وهذه الأدلة.</p>
+<!-- -->
+<ul>
+<li class="">اضغط الكرة الأرضية أعلى أي صفحة، أو زر اللغة أسفلها، واختر لغتك.</li>
+<li class="">إذا سجّلت الدخول حُفظ اختيارك في حسابك، فتتبعه أجهزتك الأخرى ورسائلك.</li>
+<li class="">صفحات العربية والأردية من اليمين إلى اليسار.</li>
+<li class="">القرآن نفسه لم يتغيّر: النص العربي ذاته في كل صفحة وبكل لغة.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also">وفي هذا الإصدار أيضًا<a href="https://tilawah-docs.aoneahsan.com/ar/whats-new/ten-languages/#also" class="hash-link" aria-label="إرتباط مُبـاشر بالعنوان وفي هذا الإصدار أيضًا" title="إرتباط مُبـاشر بالعنوان وفي هذا الإصدار أيضًا" translate="no">​</a></h2>
+<p>إذا كنت تستخدم الدخول بخطوتين على الويب، فالمتصفح الذي تثق به يُحفظ الآن 30 يومًا. <a class="" href="https://tilawah-docs.aoneahsan.com/ar/account/security/">كيف يعمل الدخول بخطوتين</a>.</p>
+<p>إذا بدت لك جملة غريبة بلغتك، <a href="https://tilawah.aoneahsan.com/ar/contact" target="_blank" rel="noopener" class="">فأخبرنا</a> في أي صفحة هي.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[ثلاثة مقالات لبداية السنة]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/ar/whats-new/first-articles/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/ar/whats-new/first-articles/</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[في مدونة Tilawah أول ثلاثة مقالات: أجزاء الحفظ، وجدول مراجعة يدوم، وكيف يتعلّم الطفل عبر الإنترنت مع معلّم.]]></description>
+            <content:encoded><![CDATA[<p>في مدونة الموقع الرئيسي أول ثلاثة مقالات. وهي عن تعلّم القرآن لا عن Tilawah، ويمكن الانتفاع بها كلها مع أي معلّم في أي مكان.</p>
+<!-- -->
+<ul>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/sabaq-sabqi-manzil" target="_blank" rel="noopener" class="">الحفظ الجديد والمراجعة القريبة والبعيدة: أقسام الحفظ الثلاثة</a>، مع نموذج أسبوع.</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/hifz-revision-schedule" target="_blank" rel="noopener" class="">جدول مراجعة يتسع كلما ثبت الحفظ</a>، وما الذي يُفعل حين يتفلّت مقطع.</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/child-quran-online" target="_blank" rel="noopener" class="">كيف يتعلّم الطفل القرآن عبر الإنترنت مع معلّم</a>، كُتب لوليّ الأمر في الغرفة المجاورة.</li>
+</ul>
+<p>وإن أردت الخطوات داخل Tilawah نفسه فاقرأ <a class="" href="https://tilawah-docs.aoneahsan.com/ar/learn/revision/">كيف تعمل المراجعة</a> أو <a class="" href="https://tilawah-docs.aoneahsan.com/ar/learn/family/">صفحة أولياء الأمور</a>. وتصل المقالات الجديدة أيضًا في <a href="https://tilawah.aoneahsan.com/ar/feed" target="_blank" rel="noopener" class="">خلاصة الموقع الرئيسي</a>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[قادم من خدمة أخرى؟]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/ar/whats-new/moving-to-tilawah/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/ar/whats-new/moving-to-tilawah/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[صارت هناك صفحة لكل واحدة من 24 خدمة أخرى: ما الذي تنسخه قبل المغادرة، وأين يذهب في Tilawah، ومتى يكون البقاء هناك أفضل.]]></description>
+            <content:encoded><![CDATA[<p>إن كنت تعلّم أو تتعلّم اليوم في مكان آخر فهناك الآن صفحة عن الطريق من هناك إلى هنا. وبعضها يقول إن البقاء أفضل لك.</p>
+<!-- -->
+<p>تغطي <a class="" href="https://tilawah-docs.aoneahsan.com/ar/moving/">صفحات الانتقال إلى Tilawah</a> 24 خدمة. تقول كل صفحة ما الذي يُنسخ أولًا، وما الذي يتولاه Tilawah، وما الذي يتركه. بعض الأمثلة:</p>
+<ul>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/ar/moving/tutorbird/">TutorBird</a> يرسل الفواتير ولا نرسلها، فسيُبقيه كثير من المعلّمين لذلك.</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/ar/moving/tarteel/">Tarteel</a> والمعلّم يؤديان عملين مختلفين. وفي الصفحة أسبوع يستخدم الاثنين.</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/ar/moving/riwaq-al-quran/">Riwaq Al Quran</a> قد ينتهي بإجازة. فإن كنت قريبًا من إجازتك فأتممها أولًا.</li>
+</ul>
+<p>الأسعار والميزات <a href="https://tilawah.aoneahsan.com/ar/compare" target="_blank" rel="noopener" class="">جنبًا إلى جنب في الموقع الرئيسي</a>، مع الصفحة التي جاء منها كل منها واليوم الذي قرأناها فيه. ونعيد قراءتها كل أسبوعين.</p>
+<p>هل تغيب خدمتك، أو صار شيء قديمًا؟ <a href="https://tilawah.aoneahsan.com/ar/contact" target="_blank" rel="noopener" class="">أخبرنا</a>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[أدلة جديدة لمنصة Tilawah جديدة]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/ar/whats-new/new-guides/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/ar/whats-new/new-guides/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[كُتب Tilawah من جديد من البداية، وكُتبت معه هذه الأدلة. ما الذي تقرؤه هنا ومن أين تبدأ. صفحة أولى لكل قارئ.]]></description>
+            <content:encoded><![CDATA[<p>بدأ Tilawah من جديد في أواخر 2026 حول شيء واحد: السجل الذي يحتفظ به المعلّم لما تقرؤه. وهذه الأدلة لذلك Tilawah.</p>
+<!-- -->
+<p>إن كنت تتعلّم فابدأ من <a class="" href="https://tilawah-docs.aoneahsan.com/ar/learn/">كيف يمضي الأسبوع</a>. وإن كنت تعلّم <a class="" href="https://tilawah-docs.aoneahsan.com/ar/teach/open-your-school/">فافتح مدرستك</a> في نحو نصف ساعة. ولأولياء الأمور <a class="" href="https://tilawah-docs.aoneahsan.com/ar/learn/family/">صفحة خاصة بهم</a>.</p>
+<p>والجديد هنا أيضًا:</p>
+<ul>
+<li class=""><strong>إملاء ملاحظاتك.</strong> بعد الدرس قل كيف سار <a class="" href="https://tilawah-docs.aoneahsan.com/ar/teach/session-notes/#talk">فيكتبه Tilawah لتراجعه</a>.</li>
+<li class=""><strong>تغطية الكلمات.</strong> تستطيع صفحة القراءة <a class="" href="https://tilawah-docs.aoneahsan.com/ar/learn/quran-reader/#cover">إخفاء سورة وأنت تسمّعها</a> من حفظك.</li>
+<li class=""><strong>أدواتك.</strong> هناك <a class="" href="https://tilawah-docs.aoneahsan.com/ar/developers/">واجهة API وwebhooks وربط لمساعدي الذكاء الاصطناعي</a>.</li>
+<li class=""><strong>اسم مدرستك.</strong> يمكن لمسجد أو مدرسة <a class="" href="https://tilawah-docs.aoneahsan.com/ar/white-label/">تشغيل Tilawah باسمها</a>.</li>
+</ul>
+<p>وإن كنت تستخدم خدمة أخرى حتى الآن فيقول لك <a class="" href="https://tilawah-docs.aoneahsan.com/ar/moving/">الانتقال إلى Tilawah</a> ما الذي تحضره منها وأين يذهب كل شيء.</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

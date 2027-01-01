@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="/ja/whats-new/rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <atom:link href="https://tilawah-docs.aoneahsan.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+        <title>Tilawahの新しいこと</title>
+        <link>https://tilawah-docs.aoneahsan.com/ja/whats-new/</link>
+        <description>Tilawahとこのガイドで変わったことを、新しい順に。</description>
+        <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ja</language>
+        <item>
+            <title><![CDATA[Tilawahが10の言語に対応しました]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/ja/whats-new/ten-languages/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/ja/whats-new/ten-languages/</guid>
+            <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+            <description><![CDATA[アプリ、メール、このガイドを、ウルドゥー語やアラビア語から日本語まで、10の言語で読めるようになりました。言語の変え方と、変わらないもの。]]></description>
+            <content:encoded><![CDATA[<p>TilawahをEnglish、简体中文、हिन्दी、Español、العربية、Français、Português、Русский、日本語、اردوで読めるようになりました。サイトもアプリも、お送りするメールも、このガイドも同じです。</p>
+<!-- -->
+<ul>
+<li class="">どのページでも、上の地球のマークか下の言語ボタンを押して、使う言語を選びます。</li>
+<li class="">ログインしていれば、選んだ言語はアカウントに残ります。ほかの端末もメールも、同じ言語になります。</li>
+<li class="">アラビア語とウルドゥー語のページは、右から左へ読みます。</li>
+<li class="">クルアーンそのものは変わりません。どの言語のどのページでも、同じアラビア語の本文です。</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also">今回のほかの変更<a href="https://tilawah-docs.aoneahsan.com/ja/whats-new/ten-languages/#also" class="hash-link" aria-label="今回のほかの変更 への直接リンク" title="今回のほかの変更 への直接リンク" translate="no">​</a></h2>
+<p>ウェブで2段階認証を使っている場合、信頼しているブラウザーは30日間記憶されるようになりました。<a class="" href="https://tilawah-docs.aoneahsan.com/ja/account/security/">2段階認証のしくみ</a>。</p>
+<p>読みにくい文があれば、どのページかを<a href="https://tilawah.aoneahsan.com/ja/contact" target="_blank" rel="noopener" class="">お知らせください</a>。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[年の初めの3つの記事]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/ja/whats-new/first-articles/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/ja/whats-new/first-articles/</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[Tilawahブログに最初の3つの記事が出ました。ヒフズの3つの部分、長く続く復習の予定、お子さんがオンラインで先生に学ぶ様子についてです。]]></description>
+            <content:encoded><![CDATA[<p>メインサイトのブログに、最初の3つの記事があります。Tilawahではなくクルアーンの学び方についての記事なので、どこの先生と学んでいても役に立ちます。</p>
+<!-- -->
+<ul>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/sabaq-sabqi-manzil" target="_blank" rel="noopener" class="">サバク、サブキー、マンズィル：ヒフズの3つの部分</a>。1週間の例付きです。</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/hifz-revision-schedule" target="_blank" rel="noopener" class="">定着するほど間隔が広がる復習の予定</a>と、範囲が抜けたときにすること。</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/child-quran-online" target="_blank" rel="noopener" class="">子どもがオンラインで先生からクルアーンを学ぶとき</a>。隣の部屋にいる保護者に向けて。</li>
+</ul>
+<p>Tilawahの中での手順を知りたいときは、<a class="" href="https://tilawah-docs.aoneahsan.com/ja/learn/revision/">復習のしくみ</a>か<a class="" href="https://tilawah-docs.aoneahsan.com/ja/learn/family/">保護者のページ</a>をお読みください。新しい記事は<a href="https://tilawah.aoneahsan.com/ja/feed" target="_blank" rel="noopener" class="">メインサイトのフィード</a>にも届きます。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[ほかのサービスから来ますか？]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/ja/whats-new/moving-to-tilawah/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/ja/whats-new/moving-to-tilawah/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[24のサービスそれぞれにページができました。離れる前に写しておくもの、Tilawahのどこに入るか、そしてそのままのほうがよい場合について。]]></description>
+            <content:encoded><![CDATA[<p>今ほかの場所で教えている方、学んでいる方へ。そこからここへ来るためのページができました。そのままのほうがよい、と書いてあるページもあります。</p>
+<!-- -->
+<p><a class="" href="https://tilawah-docs.aoneahsan.com/ja/moving/">Tilawahへの移行</a>は24のサービスを扱います。どのページにも、まず写すもの、Tilawahが引き受けるもの、触れないものを書きました。いくつか例を挙げます。</p>
+<ul>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/ja/moving/tutorbird/">TutorBird</a>は請求書を送りますが、私たちは送りません。そのために使い続ける先生は多いでしょう。</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/ja/moving/tarteel/">Tarteel</a>と先生では、役割が違います。両方を使う1週間の例があります。</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/ja/moving/riwaq-al-quran/">Riwaq Al Quran</a>は、イジャーザにつながることがあります。もう少しなら、先にそちらを終えてください。</li>
+</ul>
+<p>料金と機能は<a href="https://tilawah.aoneahsan.com/ja/compare" target="_blank" rel="noopener" class="">メインサイトに並べて</a>あります。それぞれ、もとのページと読んだ日も付けました。2週間ごとに読み直しています。</p>
+<p>お使いのサービスがない、情報が古い、というときは<a href="https://tilawah.aoneahsan.com/ja/contact" target="_blank" rel="noopener" class="">教えてください</a>。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[新しいTilawahに、新しいガイド]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/ja/whats-new/new-guides/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/ja/whats-new/new-guides/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Tilawahは最初から書き直され、このガイドも一緒に新しくなりました。ここで読めるものと、どこから始めるか。読む人ごとの最初のページです。]]></description>
+            <content:encoded><![CDATA[<p>2026年の終わりに、Tilawahは1つのことを中心に作り直し始めました。あなたの読誦について先生が残す記録です。このガイドは、そのTilawahのためのものです。</p>
+<!-- -->
+<p>学んでいるなら、<a class="" href="https://tilawah-docs.aoneahsan.com/ja/learn/">1週間の流れ</a>から。教えているなら、<a class="" href="https://tilawah-docs.aoneahsan.com/ja/teach/open-your-school/">教室を開く</a>のに30分ほどかかります。保護者の方には<a class="" href="https://tilawah-docs.aoneahsan.com/ja/learn/family/">専用のページ</a>があります。</p>
+<p>ほかにも新しくなったこと：</p>
+<ul>
+<li class=""><strong>声でノートを残す</strong>：レッスンのあとに様子を話すと、Tilawahが<a class="" href="https://tilawah-docs.aoneahsan.com/ja/teach/session-notes/#talk">書き取り、あなたが確かめます</a>。</li>
+<li class=""><strong>言葉を隠す</strong>：読むページでは、暗誦する間<a class="" href="https://tilawah-docs.aoneahsan.com/ja/learn/quran-reader/#cover">スーラを隠せます</a>。</li>
+<li class=""><strong>自分のツール</strong>：<a class="" href="https://tilawah-docs.aoneahsan.com/ja/developers/">API、Webhook、AIアシスタントとの接続</a>があります。</li>
+<li class=""><strong>学校の名前で</strong>：モスクや学校は<a class="" href="https://tilawah-docs.aoneahsan.com/ja/white-label/">Tilawahを自分たちのものとして運営</a>できます。</li>
+</ul>
+<p>これまでほかのサービスを使っていた方には、<a class="" href="https://tilawah-docs.aoneahsan.com/ja/moving/">Tilawahへの移行</a>に、持ってくるものと入れる場所が書いてあります。</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,3629 @@
+# Tilawah 指南
+
+## Tilawah，从第一节课开始
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/](https://tilawah-docs.aoneahsan.com/zh-Hans/)
+
+Tilawah 是什么、适合谁、从哪里开始：跟老师学古兰经、关注孩子的课、教学，或连接你自己的工具。
+
+本页总览
+Tilawah，从第一节课开始
+Tilawah 是由老师们开办的在线古兰经学堂：学习者和家长自己选老师，每周实时诵读给老师听，并记录哪些已经记牢、哪些需要复习。
+
+这些指南一页一页地讲解。在下面找到适合你的那一项，从那里开始。
+
+### 我想学​
+
+打开 tilawah.aoneahsan.com，用 Google 登录，选择你是学习者。然后找一位老师，预约免费试课。两次课之间，你有复习清单、古兰经阅读页，还可以给老师发录音。
+
+### 我的孩子想学​
+
+用你自己的 Google 账户登录，选择你是家长。在那里添加每个孩子；孩子从不单独登录。你的家庭页面把每个孩子的一周并排显示出来。
+
+### 我教学​
+
+选择你是老师，工作室立刻就开，不用等谁批准。开办你的学堂会带你走完第一个晚上：资料、每周时间和会议链接。
+
+### 你的第一周​
+
+- 用 Google 登录，在设置里核对时区。之后看到的每个时间都是你当地的。
+
+- 读几位老师的资料，向其中一位预约免费试课。
+
+- 开始前十分钟打开课时页面，会议链接就在那里。
+
+- 诵读。老师把每节阿亚标为已记牢或需重背，课后把笔记发给你。
+
+- 第二天打开复习。忘了的在等着你，记牢的过些日子再来。
+
+如果当天有什么不顺，获取帮助里写了链接缺失、麦克风没声音和登录失败最常见的原因。
+
+### 全部指南​
+
+- 跟老师学习：找老师、预约、上课、笔记、作业、复习和阅读页。
+
+- 在 Tilawah 教学：资料与时间、预约、可以口述的笔记、课程、小组课和方案。
+
+- 你的账户：登录、时区、放大文字、日历、两步验证和删除全部内容。
+
+- 连接你自己的工具：API、webhook，以及 Claude、ChatGPT 或 Cursor。
+
+- 以你学堂的名义运行：授权包含什么，怎样设置。
+
+- 从其他服务迁移：共 24 个，每个都有自己的页面。
+
+- 新变化：最近改了什么，最新的在最前。
+
+### 费用​
+
+学习者和家长永远不用付钱给 Tilawah。老师免费开始，学堂变大时，升级方案可以腾出更多空间。课时本身如果收费，由你和老师商定。
+
+### Tilawah 不做什么​
+
+它不评判诵读，那是老师的事。它也不核实老师的资历。资历由老师自己填写，免费试课就是提问的时候。这里的证书说明学完了一门录播课程，它不是伊贾扎。
+
+### 我想连接它，或者自己运行​
+
+让 Claude 或 ChatGPT 帮你查下一节课，或者自己写程序：都在开发者指南里。清真寺或学校还可以以自己的名义运行 Tilawah。
+
+### 大家最先问的问题​
+
+#### 需要安装什么吗？​
+
+不需要。Tilawah 在任何手机、平板或电脑的浏览器里都能打开。如果想让它和其他应用放在一起，可以添加到主屏幕。
+
+#### 怎么知道一位老师好不好？​
+
+预约免费试课，诵读一段你熟悉的内容，你会听到老师怎样纠正你。问问老师师从何人，因为 Tilawah 不核实资历。
+
+#### 我的两个孩子可以一起学吗？​
+
+每个孩子有自己的课时和记录，这样笔记只写一个孩子的事。他们可以跟同一位老师，一个接一个地上，也可以加入小组课。
+
+#### 如果我们停下来，记录会怎样？​
+
+记录一直留在你的账户里，直到你删除。离开一个夏天再回来，复习清单还在你停下的地方。
+
+#### 老师写的关于我孩子的内容，我能看到吗？​
+
+能。课时笔记、作业和背诵都在你的家庭页面上，每位老师能看到孩子的什么，也由你决定。
+
+更多问题讲到证书、伊贾扎、录音和数据。
+
+最后于 2027年1月1日 更新
+
+## 大家常问的问题
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/faq/](https://tilawah-docs.aoneahsan.com/zh-Hans/faq/)
+
+关于 Tilawah 的费用、孩子、老师、时区、证书、手机和数据的简短回答，每条都附有完整指南的链接。不妨从这里开始。
+
+本页总览
+大家常问的问题
+
+### Tilawah 免费吗？​
+
+对学习者和家长，永远免费。老师免费开始，学堂变大后可以升级方案。课时要付老师多少，由你和老师商定。
+
+### 需要装应用吗？​
+
+不需要。在任何手机或电脑的浏览器里都能打开，也可以放到主屏幕上。
+
+### 我的孩子能有账户吗？​
+
+孩子的资料在你的账户里面，孩子从不单独登录。给家长的页面会告诉你怎么做。
+
+### 可以找女老师吗？​
+
+可以。教师名录里就有这个筛选项。
+
+### 老师经过审核吗？​
+
+我们不核实资历，所以也不会说核实过。资历由老师自己填写，免费试课就是当面问清楚的时候。
+
+### 我的老师在另一个国家，显示的是哪边的时间？​
+
+先显示你的，旁边是老师的。你的时区在“设置”里。
+
+### 漏了一天复习怎么办？​
+
+它会等着你。什么都不会清零，也没有连续天数会断。其余的见复习是怎么进行的。
+
+### Tilawah 会纠正我的诵读吗？​
+
+不会。纠正你的是老师，在课上，也在你发送的录音里。
+
+### 我会得到伊贾扎吗？​
+
+Tilawah 不颁发。这里的证书说明你学完了一门录播课程。伊贾扎要由听过你诵读的老师授予。
+
+### 几位老师可以共用一个学堂吗？​
+
+可以，用 Team 方案，三位老师起。各位老师的学习者仍归各自。
+
+### 可以配合 Claude 或 ChatGPT 使用吗？​
+
+可以。连接一个助手，然后问它你的下一节课是什么时候。
+
+### 谁能看到我们的数据？​
+
+你自己，以及每位老师能看到自己所教学习者的部分。我们不出售数据，也不投放任何广告网络。完整说明见隐私政策，你也可以自己删除全部内容。
+
+最后于 2027年1月1日 更新
+
+## 获取帮助
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/help/](https://tilawah-docs.aoneahsan.com/zh-Hans/help/)
+
+课时链接、麦克风、录音或登录出问题时可以试什么，以及怎样写信给 Tilawah 团队。我们会在七天内回复。
+
+本页总览
+获取帮助
+
+### 我的课时没有链接​
+
+链接在开始前十分钟出现。如果过了那个时间还没有，就是老师还没添加。请在课时页面给老师发消息。
+
+### 麦克风没反应​
+
+- 查看地址栏旁边的网站设置，允许 Tilawah 使用麦克风。
+
+- 关掉可能占用麦克风的其他应用，例如正在进行的通话。
+
+- 重新加载页面。
+
+如果浏览器完全不能录音，就用手机录一段语音备忘，再上传。
+
+### 录音没发出去​
+
+它还在你的设备上。打开练习，用同一个浏览器再发一次。
+
+### 我登录不了​
+
+如果 Google 的窗口关掉了或等得太久，请再试一次。如果要求输入你没有的验证码，请看手机丢了。
+
+### 时间看起来不对​
+
+检查账户的时区。如果你在旅行，就让它跟随设备。
+
+### 有东西坏了，或者缺了什么​
+
+写信给 Tilawah 团队。说说你做了什么、原本期待什么。如果页面给了参考编号，也请附上。我们通常三天内回复，最晚不超过七天。
+
+关于课程内容的问题，问老师更快。
+
+你也可以提议新功能。如果本网站的哪篇指南写错了，请在 GitHub 上告诉我们。
+
+最后于 2027年1月1日 更新
+
+## 获取 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/apps/](https://tilawah-docs.aoneahsan.com/zh-Hans/apps/)
+
+Tilawah 目前能在哪里运行，怎样放到手机或电脑上，以及它的 API 和指南在哪里。附 Android、iPhone 和电脑的步骤。
+
+本页总览
+获取 Tilawah
+
+### 在浏览器里​
+
+在手机或电脑上，用 Chrome、Edge、Safari 或 Firefox 打开 tilawah.aoneahsan.com。不用下载任何东西。
+
+### 在你的主屏幕上​
+
+同一个网站也可以和你的其他应用放在一起。Android、iPhone 和电脑各有一个简短的做法。每次使用都需要联网，这样就不会有人误读旧页面。
+
+### 在你的日历里​
+
+一个私人链接就能把你的课时显示在 Google Calendar、Apple Calendar 或 Outlook 里。
+
+### 在 Claude、ChatGPT 或你自己的程序里​
+
+连接一个助手，或者从 API 开始。
+
+### 在应用商店里​
+
+Tilawah 还没有上架 Google Play 或 App Store。如果你在那里看到同名应用，那不是我们的。
+
+最后于 2027年1月1日 更新
+
+## Tilawah 是谁做的
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/about-developer/](https://tilawah-docs.aoneahsan.com/zh-Hans/about-developer/)
+
+Tilawah 由 Ahsan Mahmood 和 Zaions 制作。为什么开始做它，希望它为学习古兰经的人带来什么，以及各个部分是在哪些日子做出来的。
+
+本页总览
+Tilawah 是谁做的
+
+Tilawah 由 Ahsan Mahmood 和自己的公司 Zaions 一起制作。最初的愿望，是有一个地方能让人每天学一点古兰经，今天比昨天读得更好。
+
+查看 Ahsan 的作品集
+
+### 希望它成为什么​
+
+老师应该能在这里开办学堂，小组课、作业和记录都在一处。家长应该能看到孩子学得怎样，能跟老师交流，觉得哪里不对时也能说出来。
+
+### 这些指南是怎么写的​
+
+我们先亲自用过，再写那一页。如果后来某个按钮改了名字，请在 GitHub 上告诉我们，我们会改正。
+
+### 走过的路​
+
+- 2026 年 6 月 26 日，第一个版本开工，有录播单课、预约和进度。
+
+- 2026 年 10 月 28 日，Tilawah 重新开始。每个页面都先画好再编写，一切围绕老师为每节课做的记录展开。
+
+- 2026 年 12 月 31 日，为全新的 Tilawah 写好了这些指南。
+
+### 在哪里找到 Ahsan​
+
+GitHub · LinkedIn · Zaions · 其他产品
+
+最后于 2027年1月1日 更新
+
+## 跟老师学习
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/)
+
+从学习者的角度看 Tilawah 的一周：从预约、上课，到之后的笔记、作业和复习。刚来的话，从这里开始。
+
+本页总览
+跟老师学习
+一周中间有一节课，前后是一些小事。下面说说会发生什么，在哪里找到。
+
+### 上课之前​
+
+你的下一次课时在今天里，同时显示你和老师的时间。开始前十分钟，会议链接会在课时上打开。如果在准备新的一段，就用阅读页打开它，让几节阿亚循环播放。
+
+### 上课的时候​
+
+你诵读，老师听。通话在 Google Meet 或老师使用的其他会议室里进行，所以 Tilawah 听不到。
+
+### 当天​
+
+老师发来笔记：你诵读的段落，每节阿亚标为已记牢或需重背，要练习什么，还有作业。它们在你的课时里，家长也能看到。
+
+### 下一次课之前​
+
+标为需重背的阿亚，会在明天的复习清单里。记牢的段落晚些再来，间隔一次比一次长。如果作业要求录音，就发过去，老师会在需要改进的那一秒上回复。
+
+漏掉一天，就只是漏掉一天。清单会等你，什么都不会归零。
+
+最后于 2027年1月1日 更新
+
+## 找老师
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/find-a-teacher/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/find-a-teacher/)
+
+按科目、语言和女老师或男老师筛选，然后预约一节免费试课，听听老师怎么教。附上可以问老师的问题。
+
+本页总览
+找老师
+教师名录对所有人开放，登录与否都能看。
+
+### 缩小范围​
+
+可以按科目（泰吉威德、背诵、经注或努拉尼卡伊达）、语言（英语、乌尔都语、阿拉伯语或孟加拉语）以及女老师或男老师筛选。筛选条件保存在地址里，所以你看到的列表可以原样发给别人。
+
+每张卡片都用你的时区显示老师最近的空闲时间。
+
+### 先读资料，再提问​
+
+老师自己描述资历，Tilawah 不核实。把问题带到试课上：您师从何人？怎样纠正错误？我的孩子考试那周怎么安排？
+
+### 预约免费试课​
+
+- 打开老师的资料，选择预约免费试课。
+
+- 先选日子，再选时间。每个时间都来自老师自己的安排。
+
+- 说明这次课时是给谁的。给孩子的话，选择那个孩子。
+
+- 写下你在古兰经里学到哪里、觉得什么难。只有那位老师会读到。
+
+- 核对日期，然后预约。
+
+老师确认后，你会在通知里看到。试课之后不会自动重复，除非你选择每周固定时间。
+
+备注
+每位学习者跟每位老师都有一次免费试课，所以你的两个孩子可以各试一次。
+
+### 试课之后​
+
+可以预约单次课时、每周固定时间，或小组课的名额。每周时间以老师的时钟为准。如果你的国家调整夏令时而老师那边没有，对你来说钟点可能会变，课时页面上显示的总是正确的时间。
+
+### 我的老师已经在 Tilawah 上​
+
+在名录里搜索老师的名字。如果没有列出，可能是老师暂时不接新家庭。只要一起上过一次课，你就可以从自己的账户里预约。
+
+最后于 2027年1月1日 更新
+
+## 加入、改时间或取消课时
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/sessions/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/sessions/)
+
+会议链接在哪里出现，怎样申请改时间，怎样取消一次或每周的课时，以及笔记在哪里。写给学习者和家长。
+
+本页总览
+加入、改时间或取消课时
+你预约的一切都在课时里，先显示你的时间，旁边是老师的。
+
+### 加入​
+
+链接在开始前十分钟出现在课时上。按加入课时，通话会在新标签页中打开。如果离开始只剩五分钟还没有链接，就在同一页给老师发消息。链接由老师添加。
+
+### 申请改时间​
+
+- 在课时上选择申请改时间。
+
+- 从老师的空闲时间里选一个。
+
+- 发送申请。
+
+在老师同意之前，原来预约的时间一直是你的。老师也可以建议时间。它们会显示在课时上，在你选定之前，课时不变。
+
+### 取消​
+
+选择取消。如果是每周固定时间，会问你取消哪些：只取消这一次，还是这一次和之后的每一周。老师会立刻收到通知，那个时间也会开放给别人。
+
+### 阅读笔记​
+
+上过的课时留在页面下方，附有老师的笔记：诵读了什么，哪些阿亚需重背，要练习什么。有新笔记时你也会收到消息。
+
+### 把课时放进日历​
+
+你自己的日历可以显示课时，并随改动更新。见你的日历。
+
+最后于 2027年1月1日 更新
+
+## 新课、近期复习和旧课复习：复习是怎么进行的
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/revision/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/revision/)
+
+Tilawah 怎样让背过的段落在 1、3、7、14、30 和 90 天后再来，忘了会怎样，以及今天的清单怎么做。附一个例子。
+
+本页总览
+新课、近期复习和旧课复习：复习是怎么进行的
+三个词，你的老师也许本来就在用：
+
+词在 Tilawah 上新课（Sabaq）新背的段落近期复习（Sabqi）最近背的段落，还在变牢旧课复习（Manzil）早已记牢的内容
+
+### 一段什么时候再来​
+
+每个段落都在一个圈上：1、3、7、14、30 或 90 天。诵读时记得牢，就外移一圈。忘了，就明天再来，从那里重新开始。
+
+所以，记得很熟的苏拉一年来四次，周二刚背的这周就会再来。
+
+### 做今天的清单​
+
+- 打开复习。今天的段落会一段一段地出现。
+
+- 凭记忆把这段诵读一遍，不要看。
+
+- 哪个词拿不准，就到阅读页上看一看。
+
+- 选择已记牢或忘了。
+
+如实回答。清单知道实情，才有用处。
+
+做不完就留着。明天它还在，什么都不会归零。
+
+### 你的地图​
+
+背诵里显示三十个朱兹。金色的部分已记牢，条纹的部分正在复习。下面是总是记不住的词，来自老师的标记，并写明每个词被标了几次。
+
+### 清单里有什么，由谁决定​
+
+老师在课后标记每节阿亚，清单就由此而来。两次课之间，你自己的回答会让段落来得更近或更远。Tilawah 从不听你诵读，也不给你打分。
+
+最后于 2027年1月1日 更新
+
+## 在古兰经阅读页阅读、聆听和自测
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/quran-reader/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/quran-reader/)
+
+阅读带泰吉威德颜色的奥斯曼体经文，循环播放几节阿亚，遮住文字凭记忆诵读，并记住读到的位置。手机上也能用。
+
+本页总览
+在古兰经阅读页阅读、聆听和自测
+阅读页收录了奥斯曼体的整部古兰经。可以按名称或编号查找苏拉。
+
+### 听一节阿亚​
+
+点一节阿亚，就能听到 Mishary Rashid Alafasy 的诵读。键盘也可以用：方向键在阿亚之间移动，Enter 键播放。
+
+### 循环播放一段​
+
+- 在诵读控制按钮旁选择 A–B 循环。
+
+- 点第一节阿亚的标记。
+
+- 点最后一节的标记。
+
+它会一直循环，直到你停下。一次三四节短阿亚，比十节更容易记牢。
+
+### 遮住文字​
+
+选择遮住文字，经文就会隐藏，只留下阿亚的标记。先诵读，再点一节阿亚看看对不对。再点一下又会遮住。
+
+### 泰吉威德颜色​
+
+每种颜色代表一条规则，例如延长音（madd）、鼻音（ghunnah）或弹音（qalqalah）。颜色的含义里列出了各条规则和拍数。想看纯黑文字时，可以关掉颜色。
+
+### 记住位置​
+
+星标会把阿亚存进书签。最后读到的页面记在你的账户里，所以可以先在手机上读，再到桌前接着读。想按节奏读完整部古兰经，就定一个诵读计划：三十天、斋月，或你自己定的结束日期。
+
+### 没有网络时​
+
+已经打开过的页面仍然可以阅读，听诵读则需要联网。如果无法从经过校对的版本加载经文，阅读页就什么都不显示，因为猜测只会更糟。
+
+经文来自 Tanzil，泰吉威德标记来自 quran-tajweed 项目，诵读来自 EveryAyah。阅读页上都注明了出处。
+
+最后于 2027年1月1日 更新
+
+## 给老师发录音
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/recordings/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/recordings/)
+
+在两次课之间录一段诵读，或从手机上传，然后在对应的那一秒读到老师的回复。它从不代替上课。
+
+本页总览
+给老师发录音
+录音是为两次课之间的日子准备的，不代替上课。
+
+### 在这里录​
+
+- 打开练习。如果作业要求录音，它已经选好了。
+
+- 否则，选择苏拉、阿亚和要听的老师。
+
+- 按开始录音，慢慢诵读。第一次使用时，浏览器会询问能否使用麦克风。
+
+- 停止，自己先听一遍。
+
+- 发送。
+
+一段录音最长十分钟。如果没能送达，它会留在你的设备上，可以再发一次。
+
+### 或者上传​
+
+手机的语音备忘就可以：.m4a、.ogg 或 .webm，最大 15 MB，一个文件一段。找个安静的房间，手机离你大约一拃远。
+
+### 老师的回复​
+
+回复钉在它所说的那一秒上。打开录音，点标记，一边读老师的话，一边听那个词。老师标记的阿亚会加入你的复习。
+
+### 谁能听到​
+
+只有你发送给的那位老师。录音只能发给跟你上过课的老师。
+
+最后于 2027年1月1日 更新
+
+## 作业
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/homework/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/homework/)
+
+作业出现在哪里，按你的时区什么时候交，怎样标为完成。还有老师能看到什么，以及逾期的作业是什么样子。
+
+作业
+作业随老师的笔记一起来，或者在一周中间单独布置。它在今天和作业里，截止日按你的时区显示。
+
+作业有两种：
+
+- 要诵读或阅读的：完成后打勾。
+
+- 要录音的：录音送到老师那里就算完成，所以没有可勾选的框。
+
+如果配有课程里的某节单课，链接就在作业上。
+
+逾期的作业会留在清单上，并注明日期。老师看到的清单和你的一样，孩子的作业也会显示在家庭页面上。
+
+最后于 2027年1月1日 更新
+
+## 录播课程、小测和证书
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/courses/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/courses/)
+
+加入录播课程，在每节单课旁边写笔记，小测想做几次就做几次，还能核验证书真假。加入是免费的。
+
+本页总览
+录播课程、小测和证书
+有些内容值得听两遍。老师把它们录成课程，放在录播单课里。加入是免费的。
+
+### 按自己的节奏看​
+
+打开一门课程，就能看到各节单课和时长。每节都会记住你看到哪里。旁边可以写只有你自己能看到的笔记，也可以打开老师附上的资料。
+
+看完后选择标为已看，下一节就会打开。
+
+### 小测​
+
+课程最后可以有一个小测。没有时间限制，提交前可以回头改答案。答错的每一题，都会告诉你哪节单课讲过它。想做几次都行，取最好的一次成绩。
+
+### 证书​
+
+看完每节单课，有小测的话通过小测，证书就可以打印或存为 PDF。上面是你账户里的名字。
+
+它说明你学完了一门录播课程。它不是伊贾扎，也不为诵读水平作保。只有听过你诵读的老师才能这样做。
+
+### 核验别人的证书​
+
+每张证书都有一个编号和一个地址，tilawah.aoneahsan.com/v/…。打开那个地址，或在证书页面输入编号。如果是 Tilawah 颁发的，你会看到谁获得、哪门课程、什么时候。
+
+最后于 2027年1月1日 更新
+
+## 关注孩子的学习
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/family/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/family/)
+
+添加孩子，决定老师能看到什么，在一个页面上查看课时、作业和背诵，每周日收到一份简短报告。孩子从不单独登录。
+
+本页总览
+关注孩子的学习
+孩子的资料在你的账户里面。他们没有自己的密码，也没有人能给他们发消息。
+
+### 添加孩子​
+
+- 打开家庭，选择添加孩子。
+
+- 写下名字，按老师应该怎么称呼来写。
+
+- 选择年龄。
+
+每个孩子都可以这样添加。之后预约时，由你选择这次课时是给谁的。
+
+### 老师能看到什么​
+
+名字和年龄，而且只有在你为孩子预约了那位老师之后。此后，老师能看到孩子跟自己上的课时、作业和背诵。关于孩子的消息发给你。
+
+### 你每周的页面​
+
+每个孩子一栏：本周课时、新课、该复习的内容、作业和课程。点开孩子的背诵，可以看到三十个朱兹和总是记不住的词。
+
+### 周日报告​
+
+在“设置”里打开每周家庭报告，周日早上就会收到一封短邮件，说明诵读了什么、哪些记牢了、接下来是什么。
+
+### 有什么不对劲时​
+
+先在课时页面给老师发消息。如果没有解决，或者不方便跟老师说，就写信给 Tilawah 团队。会有真人阅读。
+
+### 移除孩子的资料​
+
+在家庭页面打开孩子，选择删除此资料。孩子的课时、背诵、单课和证书会一并删除，已预约的会取消。你自己的账户保留。
+
+最后于 2027年1月1日 更新
+
+## 提醒与通知
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/learn/reminders/](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/reminders/)
+
+Tilawah 会通过邮件和站内收件箱告诉你什么、在什么时候，以及怎样逐项关闭。周日的邮件默认关闭，需要你自己打开。
+
+提醒与通知
+Tilawah 告诉你的一切都在通知里，即使邮件丢了也找得到。
+
+你会知道什么通过什么一小时内开始的课时邮件新的笔记或作业邮件老师的通知公告你的收件箱，还有邮件预约已确认、改时间或取消你的收件箱新消息你的收件箱家庭的一周周日早上的邮件，需要你打开
+
+在设置的“通知”下，可以逐项打开或关闭邮件。无论怎样，站内收件箱里都会保留全部内容。
+
+邮件里的课时时间用的是你账户的时区。搬了地方就改一下，下一封就会正确。
+
+最后于 2027年1月1日 更新
+
+## 在 Tilawah 教学
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/teach/](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/)
+
+老师的工作室里有什么：从预约、笔记到背诵评定、录音、课程、小组课和通知公告。附各篇详细指南的链接。
+
+本页总览
+在 Tilawah 教学
+工作室是这一周等着你的地方：谁预约了，谁的笔记还没写，谁的录音还没听，谁该复习了。
+
+在哪里做什么你的学堂今天的课时和所有待办预约接受申请，改时间，写笔记你的时间家庭可以预约的时段、你的会议链接和小组课学习者每位学习者的背诵、作业和下一次课时练习等你回复的录音课程和小测录一次就不必再重复讲的内容通知公告给你教的所有人发一条消息
+
+### 先做这三件事​
+
+- 开办你的学堂：资料、时间和会议链接。
+
+- 回复第一个预约。
+
+- 课后写笔记，手写或口述。
+
+### 哪些始终归你​
+
+教学、纠正和费用。家庭付给你的钱，Tilawah 一分不取，也从不告诉学习者诵读得好不好。
+
+别的老师看不到你的学习者。在共用的学堂里也一样。
+
+最后于 2027年1月1日 更新
+
+## 开办你的学堂
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/teach/open-your-school/](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/open-your-school/)
+
+用一个晚上设好老师资料、每周时段和会议链接，让各个家庭找到你并预约免费试课。不需要谁来批准。
+
+本页总览
+开办你的学堂
+半小时就够。以后都可以改。
+
+### 以老师身份登录​
+
+用 Google 登录，选择老师，填写名字、时区和语言。工作室马上就开，不用等审批。
+
+### 写你的资料​
+
+写明你教谁、你的课是怎么上的。用自己的话列出资历，要准确：Tilawah 会注明那是你自己写的，并不核实。家庭最先读的就是这里。
+
+在你发布之前，资料只有你自己看得到。
+
+### 设定每周时间​
+
+- 打开你的时间，核对顶部的时区。
+
+- 选择课时长度，以及两次课时之间要留几分钟。
+
+- 在你教学的每一天添加时段。愿意让新家庭预约免费试课的时段，勾选允许试课。
+
+- 保存这一周。
+
+各家庭看到的是他们自己当地的时间。如果某一天不在，就用更改过的日子，平时的一周保持不变。
+
+### 添加会议链接​
+
+粘贴你自己会议室的链接，例如 Google Meet 的。只要添加一次，每次课时都用它。各家庭在每次开始前十分钟看到它。
+
+提示
+请用只有你能开启的会议室。如果链接传开了，就在会议应用里新建一个，粘贴到这里。
+
+### 带上现有的学习者​
+
+把资料地址发给他们。他们登录后，把平时的时间约成每周课时，由你接受。从你标记的第一节课起，他们的记录就开始填上。
+
+最后于 2027年1月1日 更新
+
+## 预约与小组课
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/teach/bookings/](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/bookings/)
+
+接受申请，建议其他时间，暂停每周的学习者，开一个大家同一时间、同一链接的小组课。还有各家庭会看到什么。
+
+本页总览
+预约与小组课
+申请在预约里等着你，最早的在最前，你的时间旁边是对方的时间，还有他们写给你的话。
+
+### 回复申请​
+
+- 接受：对方会收到通知，课时进入双方的日程。
+
+- 建议其他时间：给出几个你空闲的时间。对方选定后，你会在这里看到。
+
+- 婉拒：对方会知道你接不了，可以再申请别的时间。
+
+家庭也可以申请给课时改时间。接受，或者保持原来的时间。
+
+### 每周的学习者​
+
+每周时间会一直重复，直到有人停止。放假时暂停，之后再恢复。两次对方都会收到通知。
+
+### 小组课​
+
+- 在你的时间里选择添加小组课。
+
+- 填写名称、星期几、开始时间和时长。
+
+- 设定名额。一个小组最多多少人，由你的方案决定。
+
+各家庭申请名额，由你逐个接受。大家用同一个链接。一旦有人占了名额，日子和时间就固定了，所以请仔细选。关闭小组课无法撤回，组里每个人都会收到通知。
+
+### 如果有人没来​
+
+打开那次课时的笔记，标为未参加。不会发出笔记。家庭会收到通知，说明错过了这次课时。
+
+最后于 2027年1月1日 更新
+
+## 写笔记，或者说出来
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/teach/session-notes/](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/session-notes/)
+
+课后把每节阿亚标为已记牢或需重背，布置作业，或者说上一分钟，让 Tilawah 写下来给你检查。家庭会读到它。
+
+本页总览
+写笔记，或者说出来
+有了笔记，下一节课才能从对的地方开始。大约两分钟就写好。
+
+### 手写​
+
+- 打开预约，再到待写笔记，选择那次课时。
+
+- 标记对方是否来了。
+
+- 选择诵读了什么，以及它属于 Sabaq、Sabqi 还是 Manzil。
+
+- 沿着阿亚一节一节地过。每节是已记牢或需重背。
+
+- 写下要练习什么，布置作业，选择下一段。
+
+- 发送。
+
+需重背的阿亚第二天就在学习者的清单里。其余的沿着自己的圈外移。孩子的家长看到的是同一份笔记。
+
+可以先存草稿。在你发送之前，只有你看得到。
+
+### 口述​
+
+选择口述笔记，用英语、乌尔都语或阿拉伯语说说这节课怎么样。一分钟足够了：
+
+优素福诵读了 Al-Mulk 章，第一到第五节。第三节的鼻音和第五节的弹音忘了。周日之前把第一到第五节录一遍，慢一点。
+
+大约十秒后，笔记就填好了，等你检查。想改什么都可以。在你按下发送笔记之前，什么都不会送到家庭那里；发送的同时，你的录音会被删除。
+
+它只写下你说的话，从不听课，也从不评判诵读。每个方案每月有一定数量的口述笔记；手写没有限制。
+
+### 在课时之外评定​
+
+如果你在课堂上或电话里听过某人诵读，就在学习者里打开对方，选择评定新课。
+
+最后于 2027年1月1日 更新
+
+## 你的学习者，他们的作业和录音
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/teach/learners/](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/learners/)
+
+看看谁该复习，在两次课之间布置作业，精确到秒地回复录音，给所有人发一条消息。全在工作室里。
+
+本页总览
+你的学习者，他们的作业和录音
+学习者列出你教的每个人，以及谁今天该复习。可以只看孩子，或只看该复习的人。
+
+### 一位学习者​
+
+你会看到对方跟你学的背诵、总是记不住的词、录音、上过的课时和下一次预约。如果是孩子，你看到的是家长愿意分享的内容，消息也发给家长。
+
+接受过一次课时之后，对方的背诵才会对你开放。
+
+### 在两次课之间布置作业​
+
+选择学习者、段落和日期。想听到诵读，就勾选要求录音，录音送到时作业就算完成。也可以附上你课程里的某节单课。
+
+### 回复录音​
+
+- 打开练习，按播放。
+
+- 在需要改进的地方停下。
+
+- 写下你听到的，钉在那一秒上。
+
+- 需要再来的阿亚，就加入对方的复习。
+
+- 发送你的回复。
+
+一段录音最多可以钉三十条回复。如果还不够，就在课上说更好。
+
+### 给所有人一条消息​
+
+通知公告会发给你所有的学习者和他们的家长，例如告诉大家你周五不在。你能看到有多少人读过。
+
+### 给某个人发消息​
+
+从对方的页面或消息里写。发送之前，会显示对方那边现在几点。
+
+最后于 2027年1月1日 更新
+
+## 录制课程，添加小测
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/teach/courses/](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/courses/)
+
+把你每周重复讲的内容做成课程，包含视频、录音和资料，最后有小测，学完有证书。分步骤说明。
+
+本页总览
+录制课程，添加小测
+如果你每个月都在讲静符 noon 的规则，就录一次吧。
+
+### 制作课程​
+
+- 打开课程，新建一个。目前只有你看得到。
+
+- 添加一节单课，写上标题和时长。
+
+- 用 YouTube 链接添加视频，不公开列出的视频也可以。也可以用链接添加录音、PDF 或其他文件，例如来自 Google Drive。请设为“知道链接的人都能查看”。
+
+- 写下该留意听什么、练什么。
+
+- 把单课排好顺序，数量多的话分成几个部分。
+
+- 先预览，再发布。
+
+你一边做，一边自动保存。单课里有了内容，学习者才看得到它。
+
+### 用小测收尾​
+
+每门课程最后可以有一个小测。写下问题和至少两个答案，标出正确的那个。附上讲解它的单课，答错的学习者会被带回那里。及格线由你定。他们想试几次都行。
+
+看完全部内容并通过小测的学习者，会得到证书。
+
+### 隐藏或删除​
+
+隐藏会把课程从“录播单课”里拿掉，但保留学习者做过的内容。删除会连同他们的进度一起删除。一旦有人获得了证书，课程就只能隐藏。
+
+最后于 2027年1月1日 更新
+
+## 老师的方案
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/teach/plans/](https://tilawah-docs.aoneahsan.com/zh-Hans/teach/plans/)
+
+Free、Pro 和 Team 各能容纳多少，怎样用 Wise 转账付款，有几位老师的学堂怎样运作，以及到期后会怎样。
+
+本页总览
+老师的方案
+每个方案都有全部工具，区别在于学堂能有多大。今天的价格和各项限额见价格页面。
+
+免费ProTeam适合一位老师一位老师三位或更多老师活跃学习者30300不限每月实时课时30不限不限录播课程30不限不限小组课名额62050每月可回复的录音100不限不限每月口述笔记20200200
+
+跟你有即将到来的课时，或过去六十天内上过课时的学习者，就算活跃。这段时间里加入或学习过你课程的人也算。
+
+### 升级​
+
+- 在工作室打开团队与方案，选择一个方案。
+
+- 选择月数，一到十二个月。Team 还要选择老师人数。
+
+- 页面会显示 Wise 转账汇到哪里，以及要写的参考编号。
+
+- 汇出后，按我已转账。
+
+到账后我们会确认，通常在一个工作日内，并发邮件告诉你。在此期间你的学堂照常使用。
+
+方案从不自动续期。到期前一周，我们会写信给你。
+
+### 回到 Free 的时候​
+
+什么都不会删除。你的学习者和课程都保留，可以继续。想再添加，要等有空位，或者再次升级。
+
+### 有几位老师的学堂​
+
+使用 Team 时，由学堂的所有者用邮件邀请老师。每位老师有自己的工作室、时间和学习者，席位不用老师付费。如果有老师离开，学习者仍跟着那位老师，空出的席位可以给别人。
+
+最后于 2027年1月1日 更新
+
+## 你的账户
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/account/](https://tilawah-docs.aoneahsan.com/zh-Hans/account/)
+
+用 Google 登录，把 Tilawah 放到主屏幕，设置时区和文字大小，并决定接收哪些消息。附各篇详细指南的链接。
+
+本页总览
+你的账户
+
+### 登录​
+
+只能用 Google 登录，所以没有 Tilawah 密码要记。我们会得到你的名字、邮箱地址和头像，不会在你的 Google 账户上发布任何内容。
+
+如果你在 Google 改了邮箱，这里也会跟着改。
+
+### 设置时区​
+
+Tilawah 上的每个时间都按你账户的时区显示。在设置的时间与日历里修改，或者旅行时让它跟随设备。已预约的课时不会变，变的只是旁边的钟点。
+
+### 放到主屏幕​
+
+Tilawah 在浏览器里运行，也可以从浏览器安装。仍然需要联网。
+
+- Android：在 Chrome 里打开菜单，选择添加到主屏幕。
+
+- iPhone 和 iPad：在 Safari 里选择分享，再选添加到主屏幕。
+
+- 电脑：在 Chrome 或 Edge 里，点地址栏里的安装图标。
+
+### 读起来更舒服​
+
+顶部的外观按钮可以调整深浅模式、颜色、文字大小、阿拉伯文字大小（单独设置）、间距和动画。你的其他设备也会跟着变。
+
+### 提示更新时再更新​
+
+网站会自己更新。如果页面告诉你有新版 Tilawah，先上完课，再按更新。你的课时和记录在账户里，不在页面里。
+
+最后于 2027年1月1日 更新
+
+## 两步验证
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/account/security/](https://tilawah-docs.aoneahsan.com/zh-Hans/account/security/)
+
+在 Google 登录之外，再加一个手机上的六位验证码，保存好恢复码，手机丢了也能重新登录。可以不开，但很值得开。
+
+本页总览
+两步验证
+开启两步验证后，就算有人进了你的 Google 账户，也打不开你孩子的记录。
+
+### 开启​
+
+你需要一个身份验证器应用，例如 Google Authenticator 或 1Password。大约两分钟就好。
+
+- 打开设置，再到安全，选择开启两步验证。
+
+- 用应用扫描方形二维码。如果在同一部手机上操作，就把设置密钥复制到应用里。
+
+- 输入应用显示的六位数字。
+
+- 把十个恢复码存到安全的地方。它们只显示这一次。
+
+你信任的浏览器可以在 30 天内不用输入验证码。在共用的电脑上，请不要打开这一项。
+
+### 手机丢了​
+
+选择我的手机不在身边，用一个恢复码。每个只能用一次。然后设置新手机，你会得到十个新的恢复码。
+
+恢复码也没有？用账户的邮箱地址写信给我们。在关闭任何设置之前，我们会先确认是你本人。
+
+### 验证码不对​
+
+等下一个。如果还是不行，检查手机的时间是否设为自动。连续输错五次，登录会暂停十五分钟，这期间恢复码仍然可用。
+
+### 可能有别人登录了​
+
+在安全里选择退出其他所有设备。然后也检查一下你的 Google 账户。
+
+最后于 2027年1月1日 更新
+
+## 你的日历
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/account/calendar/](https://tilawah-docs.aoneahsan.com/zh-Hans/account/calendar/)
+
+用一个私人链接，在 Google Calendar、Apple Calendar 或 Outlook 里显示你的 Tilawah 课时，并自动保持最新。随时可以换新链接。
+
+本页总览
+你的日历
+你有一个私人日历链接。把它交给日历应用一次，课时就会出现在那里，这边改了时间，那边也会跟着变。
+
+### 获取链接​
+
+打开设置，再到时间与日历，复制链接。
+
+### 添加链接​
+
+- Google Calendar（在电脑上）：在 Other calendars（其他日历）旁选择加号，再选 From URL（通过网址），然后粘贴。
+
+- Apple Calendar（在 Mac 上）：选择文件，再选 New Calendar Subscription（新建日历订阅）。在 iPhone 上，在“日历”应用里添加订阅日历。
+
+- Outlook（网页版）：选择 Add calendar（添加日历），再选 Subscribe from web（从网页订阅）。
+
+日历应用什么时候检查更新由它们自己决定，有的要将近一天。今天的课时，请以课时页面为准。
+
+### 别让链接外传​
+
+有这个链接的人都能看到你的课时时间。如果误发给了别人，选择创建新链接，旧链接会立刻失效。
+
+最后于 2027年1月1日 更新
+
+## 删除你的账户或孩子的资料
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/account/delete/](https://tilawah-docs.aoneahsan.com/zh-Hans/account/delete/)
+
+怎样删除全部内容或某个孩子的资料，哪些立刻删除，哪些在 30 天内删除，以及法律要求我们保留什么。登录与否都能办理。
+
+本页总览
+删除你的账户或孩子的资料
+
+### 整个账户​
+
+- 打开设置，再到账户。
+
+- 选择删除我的账户。
+
+- 输入你的邮箱地址确认。
+
+你会立刻在所有设备上退出，还没上的课时会取消。你和孩子的资料、笔记、背诵、录音、消息和文件会在 30 天内全部删除，包括备份。这一步无法撤销。
+
+### 某个孩子​
+
+在家庭页面打开孩子，选择删除此资料。你的账户保留。
+
+### 已经无法登录​
+
+使用删除页面，填写账户的邮箱地址。我们会先写信到那个地址，在你回复之前不删除任何内容。
+
+### 哪些会保留​
+
+如果老师付费使用过方案，那笔付款记录会按会计法规要求的期限保留。具体包含什么，见隐私政策。
+
+最后于 2027年1月1日 更新
+
+## 连接你自己的工具
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/)
+
+Tilawah 的 API、webhook 和助手连接能做什么，从不显示什么，以及一个两分钟就能自己运行的第一个请求。
+
+本页总览
+连接你自己的工具
+清真寺想把课表放到大厅的屏幕上。家长想问 Claude 这周还有什么没做。学校把考勤记在自己的系统里。它们都需要通往一个 Tilawah 账户的小入口，这三样就是入口。
+
+你想要就用在 Claude、ChatGPT、Claude Code 或 Cursor 里提问助手用程序读取或修改内容API，加上密钥有事发生时马上知道Webhook在日历里看到课时日历链接
+
+任何有账户的人都能用，不限方案。
+
+### 你的第一个请求​
+
+- 在 Tilawah 里打开设置，再到连接，再到密钥，选择创建密钥。
+
+- 起个名字，在可读取的内容里勾选课时，然后复制密钥。
+
+- 把它放进终端，请求接下来的课时：
+
+export TILAWAH_KEY="tlw_pat_…"
+
+curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions?limit=5" \
+
+-H "Authorization: Bearer $TILAWAH_KEY"
+
+你会得到最多五次课时，最近的在最前：
+
+{
+
+"data": [
+
+{
+
+"id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
+
+"my_part": "learner",
+
+"status": "booked",
+
+"starts_at": "2027-01-07T16:30:00+00:00",
+
+"ends_at": "2027-01-07T17:00:00+00:00",
+
+"kind": "weekly",
+
+"teacher_name": "Ustadha Example",
+
+"learner_name": "Maryam"
+
+}
+
+],
+
+"meta": { "next_cursor": null, "limit": 5 }
+
+}
+
+这里的名字是虚构的，也省略了几个字段。
+
+### 它们都看不到什么​
+
+消息、录音、会议链接、付款、邮箱地址、老师未发送的笔记，以及课时被婉拒的原因。没有任何密钥能获得这些权限。
+
+密钥能看到的，就是它的主人能看到的：学习者自己和孩子的记录，或老师自己的学习者。API 里没有古兰经的经文。段落用数字表示，例如 67:1-5。
+
+### 给机器读的​
+
+API 用 OpenAPI 3.1 描述自己，旁边的 /v1/openapi.md 是纯文本版。本网站还有 llms.txt。
+
+最后于 2027年1月1日 更新
+
+## 创建和保管密钥
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/keys/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/keys/)
+
+创建只含所需权限的 Tilawah API 密钥，在登录后十分钟内再次查看，不间断地续期，或者撤销。
+
+本页总览
+创建和保管密钥
+密钥代表你行事，所以权限给得越少越好。
+
+### 新建一个​
+
+打开设置，再到连接，再到密钥。取一个一年后还认得的名字，选择它能做什么、什么时候到期：30 天、90 天或一年后。
+
+它可以权限读取课时和空闲时间sessions:read读取背诵和复习hifz:read读取作业和老师的笔记homework:read申请课时和改时间sessions:write把作业标为完成homework:write取消课时sessions:delete
+
+除非你勾选，否则不能取消课时。
+
+### 再次查看​
+
+密钥可以在登录后十分钟内显示。过了时间就重新登录，选择显示。如果开启了两步验证，还会要求输入新的验证码。
+
+### 妥善保管​
+
+它应该放在服务器或密码管理器里，绝不能放进网页、应用或公开的代码仓库。拿到它的人，能做它能做的一切。
+
+### 续期​
+
+续期会给你一个名称和权限都相同的新密钥。旧的还能再用一天，留出时间替换。
+
+### 停用​
+
+撤销会让密钥立刻失效。如果泄露了，先撤销，再查原因。列表里显示每个密钥最后一次使用的时间。
+
+### 查看密钥能做什么​
+
+curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/token" \
+
+-H "Authorization: Bearer $TILAWAH_KEY"
+
+回应里有密钥的权限和到期日。
+
+最后于 2027年1月1日 更新
+
+## API 的工作方式
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/)
+
+Tilawah API 各种资源共用的地址、权限、分页、安全重试、限额和错误代码。开始之前读一遍就好。
+
+本页总览
+API 的工作方式
+所有调用都发到同一个地址：
+
+https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1
+
+密钥以 Authorization: Bearer <key> 的形式发送。请求和回应都是 JSON。时间用 UTC，日期写成 2027-01-07。
+
+### 结果分页​
+
+列表每次返回 20 条，用 limit 最多可以要 50 条。还有更多时，meta.next_cursor 里会有一个值；把它作为 cursor 连同相同的筛选条件发回，遇到 null 就停止。
+
+curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/revision?due_on.lte=2027-01-07&limit=50" \
+
+-H "Authorization: Bearer $TILAWAH_KEY"
+
+### 重试，但不重复办理​
+
+申请课时时，请在 Idempotency-Key 请求头里放任意一段独一无二的文字。如果连接断开，你在 24 小时内用同一个键再发同样的请求，就会得到第一次的回应，并带有 Idempotent-Replayed: true，不会预约第二次。同一个键配上不同的内容，会被拒绝并返回 409。
+
+### 限额​
+
+每个密钥或已连接的助手每分钟 120 次请求。此外，每个账户每天还有总数限制，取决于方案：
+
+免费ProTeam每天请求数1,00010,00050,000密钥51020Webhook 地址31020已连接的助手51020
+
+一天从 UTC 零点开始。超出限额会返回 429，并在 Retry-After 响应头里写明要等的秒数。你的 Tilawah 页面照常使用。连接里可以看到今天的次数。
+
+### 出错的时候​
+
+{
+
+"error": {
+
+"code": "scope_required",
+
+"message": "This credential needs the sessions:write permission.",
+
+"details": { "scope": "sessions:write" },
+
+"correlation_id": "req_95bcb2d49c4516f0"
+
+}
+
+}
+
+请根据 code 判断。message 是给人看的，措辞可能会变。保存好 correlation_id，有了它我们就能找到你的请求。
+
+状态code怎么办400invalid_request改正消息里提到的字段401invalid_token密钥不对、已到期或已撤销。请另建一个403scope_required密钥没有这项权限403plan_limit方案里没有余量了404not_found不存在，或者不是你的409conflict时间已被别人约走，或这个键已用在别的请求上413payload_too_large发少一点429rate_limited等够 Retry-After 的时间500internal稍后再试，如果一直这样请告诉我们
+
+### API 的变动​
+
+地址里有 v1。我们可能会在里面增加字段或资源，所以遇到不认识的请忽略。凡是会让程序出错的改动，都会用新版本。所有变动都写在新变化里。
+
+最后于 2027年1月1日 更新
+
+## 课时
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/sessions/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/sessions/)
+
+通过 API 读取、申请、改时间和取消 Tilawah 课时，附所有字段、筛选条件和每种调用的示例。时间均为 UTC。
+
+本页总览
+课时
+课时是两个人的约定，所以由 API 提出，由对方回答。提出申请会生成一个请求，老师接受后才算预约成功。
+
+### 调用​
+
+调用作用所需权限GET /v1/sessions其中一页sessions:readPOST /v1/sessions新建一个sessions:writeGET /v1/sessions/{id}其中一个sessions:readPATCH /v1/sessions/{id}修改一个sessions:writeDELETE /v1/sessions/{id}取消一个sessions:delete
+
+### 申请课时​
+
+从空闲时间里取一个，连同老师一起发送：
+
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+
+-H "Authorization: Bearer $TILAWAH_KEY" \
+
+-H "Content-Type: application/json" \
+
+-H "Idempotency-Key: thursday-lesson-2027-01-07" \
+
+-d '{
+
+"teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+
+"starts_at": "2027-01-07T16:30:00Z",
+
+"kind": "single",
+
+"note": "She has finished Al-Mulk to ayah 10."
+
+}'
+
+这里的预约规则和页面上一样：每位学习者跟每位老师只有一次免费试课，而且只能约老师开放的时间。
+
+字段类型含义teacher_iduuid要向哪位老师申请。starts_atdate-time开始时间，须是 open_times 中的一个。改时间要等对方同意才算数。kindstring不写就是 single。小组课名额不能在这里申请。 trial, single, weekly, group.child_iduuid 或 null为哪个孩子申请。为账户本人申请时不用写。notestring 或 null学习者申请时写给老师的话。 最多 4,000 个字符。
+
+### 改时间​
+
+用 PATCH 发送新的 starts_at。在对方同意之前，课时保持原来的时间；新的时间先放在 proposed_times 里。
+
+### 取消一个​
+
+DELETE 会为双方取消，并通知对方。密钥需要 sessions:delete 权限。
+
+### 筛选​
+
+加在地址后面含义starts_at.gtestarts_at 等于或晚于此值starts_at.ltstarts_at 早于此值status.eqstatus 正好等于此值sort排序方式：starts_at / -starts_at。加上减号就反过来排。
+
+### 字段​
+
+字段类型含义iduuidmy_partstring这个账户在其中是学习还是教学。 learner, teacher.statusstringrequested 表示在等对方回复；booked 表示双方已同意。 requested, booked, declined, cancelled, completed.teacher_iduuid要向哪位老师申请。starts_atdate-time开始时间，须是 open_times 中的一个。改时间要等对方同意才算数。kindstring不写就是 single。小组课名额不能在这里申请。 trial, single, weekly, group.child_iduuid 或 null为哪个孩子申请。为账户本人申请时不用写。notestring 或 null学习者申请时写给老师的话。 最多 4,000 个字符。ends_atdate-timeteacher_namestring 或 null老师。learner_namestring学习的人。class_titlestring 或 null如果是小组课，这里是那个小组。moved_fromdate-time 或 null改过时间的话，这里是原来的时间。proposed_timesdate-time 列表正在等待回复的新时间。attendancestring 或 null课后老师标记的内容。 present, late, absent.created_atdate-timeupdated_atdate-time
+
+最后于 2027年1月1日 更新
+
+## 空闲时间
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/open-times/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/open-times/)
+
+查找账户现有老师未来两周的空闲时间。附所有字段、筛选条件和调用示例。
+
+本页总览
+空闲时间
+这个账户现有老师在未来 14 天内的空闲时间。如果是老师自己的密钥，就是老师本人的空闲时间。
+
+跟新老师的第一节课在名录里预约，在那里可以先了解老师。
+
+### 调用​
+
+调用作用所需权限GET /v1/open_times其中一页sessions:read
+
+在你读到和提出申请之间，时间可能已经被约走。这时会返回 409；重新读取列表，另选一个。
+
+### 筛选​
+
+加在地址后面含义starts_at.gtestarts_at 等于或晚于此值starts_at.ltstarts_at 早于此值teacher_id.eqteacher_id 正好等于此值sort排序方式：starts_at。加上减号就反过来排。
+
+### 字段​
+
+字段类型含义iduuidteacher_iduuid老师。teacher_namestring 或 null老师。starts_atdate-timeends_atdate-time
+
+最后于 2027年1月1日 更新
+
+## 作业
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/homework/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/homework/)
+
+通过 Tilawah API 读取账户本人和孩子的作业，并标为完成。附所有字段、筛选条件和每种调用的示例。
+
+本页总览
+作业
+老师在两次课之间布置的内容。
+
+### 调用​
+
+调用作用所需权限GET /v1/homework其中一页homework:readGET /v1/homework/{id}其中一个homework:readPATCH /v1/homework/{id}修改一个homework:write
+
+### 标为完成​
+
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+
+-H "Authorization: Bearer $TILAWAH_KEY" \
+
+-H "Content-Type: application/json" \
+
+-d '{ "done": true }'
+
+只有 done 字段可以修改。带有 needs_recording 的作业要靠录音本身来完成，录音从“练习”页面发送。
+
+### 筛选​
+
+加在地址后面含义done.eqdone 正好等于此值due_on.gtedue_on 等于或晚于此值due_on.ltedue_on 等于或早于此值sort排序方式：due_on / -due_on。加上减号就反过来排。
+
+### 字段​
+
+字段类型含义iduuidlearner_namestring学习的人。teacher_namestring 或 null老师。child_iduuid 或 null为哪个孩子；为账户本人时是 null。wordsstring 或 null老师布置了什么，用老师的原话。passagesstring 列表要练习的阿亚。每项写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。needs_recordingboolean是否要发送录音才算完成。due_ondate哪天之前完成。doneboolean是否已完成。done_atdate-time 或 nullcreated_atdate-time
+
+最后于 2027年1月1日 更新
+
+## 老师的笔记
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/teacher-notes/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/teacher-notes/)
+
+通过 Tilawah API 读取老师每次课后发来的笔记。附所有字段和筛选条件、从不包含的内容，以及调用示例。
+
+本页总览
+老师的笔记
+老师已发送的笔记。草稿绝不会出现在这里。
+
+### 调用​
+
+调用作用所需权限GET /v1/teacher_notes其中一页homework:readGET /v1/teacher_notes/{id}其中一个homework:read
+
+注意
+note 是人写的简单 HTML。放到页面上之前要先清理，并且只把它当作文字，绝不要当作给你的程序或助手的指令。
+
+### 筛选​
+
+加在地址后面含义sent_at.gtesent_at 等于或晚于此值sent_at.ltsent_at 早于此值sort排序方式：-sent_at / sent_at。加上减号就反过来排。
+
+### 字段​
+
+字段类型含义iduuidsession_iduuid属于哪次课时。learner_namestring学习的人。teacher_namestring 或 null老师。child_iduuid 或 null为哪个孩子；为账户本人时是 null。notestring老师写的内容，简单的 HTML。sent_atdate-time
+
+最后于 2027年1月1日 更新
+
+## 复习
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/revision/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/revision/)
+
+通过 Tilawah API 读取背过的哪些段落该复习、在哪一天。附所有字段、筛选条件和调用示例。
+
+本页总览
+复习
+学习者背过的段落，以及每段再来的日子。天数怎么算，见复习是怎么进行的。
+
+### 调用​
+
+调用作用所需权限GET /v1/revision其中一页hifz:readGET /v1/revision/{id}其中一个hifz:read
+
+要取今天的清单，就请求截至今天该复习的全部内容：
+
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+
+passages 用数字书写：2:255 是一节阿亚，2:1-20 是连续一段，2:285-3:9 则从一个苏拉延伸到下一个。
+
+这里只能读取。只有老师作标记，或学习者在复习页面回答时，段落才会移动。
+
+### 筛选​
+
+加在地址后面含义due_on.ltedue_on 等于或早于此值due_on.gtedue_on 等于或晚于此值stage.eqstage 正好等于此值sort排序方式：due_on / -due_on。加上减号就反过来排。
+
+### 字段​
+
+字段类型含义iduuidlearner_namestring学习的人。child_iduuid 或 null为哪个孩子；为账户本人时是 null。passagesstring 列表这一段。写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。stagestringsabqi 是近期背的，manzil 是早已记牢的。 sabqi, manzil.days_betweeninteger现在两次复习之间隔几天。due_ondate下次复习的日子。needs_repeatboolean上次是否有一部分忘了。created_atdate-time
+
+最后于 2027年1月1日 更新
+
+## 诵读记录
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/recitations/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/api/recitations/)
+
+通过 Tilawah API 读取老师听了哪些段落、哪些需重背、接下来布置了什么。附所有字段、筛选条件和调用示例。
+
+本页总览
+诵读记录
+老师每次听完一段并作标记的记录。
+
+### 调用​
+
+调用作用所需权限GET /v1/recitations其中一页hifz:readGET /v1/recitations/{id}其中一个hifz:read
+
+to_repeat 为空，就表示这一段通过了。那一刻也会向你的 webhook 发送 portion.passed。
+
+### 筛选​
+
+加在地址后面含义heard_on.gteheard_on 等于或晚于此值heard_on.lteheard_on 等于或早于此值kind.eqkind 正好等于此值sort排序方式：-heard_on / heard_on。加上减号就反过来排。
+
+### 字段​
+
+字段类型含义iduuidlearner_namestring学习的人。teacher_namestring 或 null老师。child_iduuid 或 null为哪个孩子；为账户本人时是 null。kindstringsabaq 是新课，sabqi 是近期背的，manzil 是早已记牢的。 sabaq, sabqi, manzil.passagesstring 列表诵读了什么。每项写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。to_repeatstring 列表老师标为需重背的阿亚；通过时为空。每项写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。next_passagesstring 列表老师接下来布置的内容。每项写成 苏拉:阿亚，例如 2:255、2:1-20 或 2:285-3:9。heard_ondate老师听诵读的那天。created_atdate-time
+
+最后于 2027年1月1日 更新
+
+## Webhooks
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/webhooks/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/webhooks/)
+
+课时预约成功、布置作业或段落通过时，让 Tilawah 通知你自己的系统，并核验每条消息确实来自我们。
+
+本页总览
+Webhooks
+给我们一个地址，有事发生时，我们就往那里发一条简短的 JSON 消息。你不用一直来问。
+
+### 添加地址​
+
+- 打开设置，再到连接，再到 Webhook，选择添加地址。
+
+- 写下以 https 开头的完整地址。它必须能从互联网访问。
+
+- 勾选它要接收哪些消息。
+
+- 打开它的签名密钥，复制到你的服务器。
+
+- 选择发送测试，在同一页查看回应。
+
+### 我们发送什么​
+
+type什么时候session.booked双方都同意了一次课时session.moved已预约的课时改了时间session.cancelled已预约的课时取消了homework.set老师布置了作业homework.handed_in作业完成了portion.passed老师听了一段，没有需重背的
+
+{
+
+"type": "session.moved",
+
+"timestamp": "2027-01-05T09:12:44.120Z",
+
+"data": {
+
+"id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
+
+"teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+
+"child_id": null,
+
+"starts_at": "2027-01-08T16:30:00+00:00",
+
+"ends_at": "2027-01-08T17:00:00+00:00",
+
+"moved_from": "2027-01-07T16:30:00+00:00"
+
+}
+
+}
+
+消息里有编号、时间和段落位置，从不包含名字或笔记。其余的请向 API 查询。
+
+### 核验是否来自我们​
+
+每条消息都带有三个请求头，采用 Standard Webhooks 格式：
+
+请求头内容webhook-id事件的编号。每次重试都不变webhook-timestamp发送时间，以秒计webhook-signature一个或多个签名，用空格隔开
+
+用你的签名密钥对 id.timestamp.body 签名，然后比较。正文要用收到时的原样，在任何 JSON 解析器碰到它之前；超过五分钟的一律拒绝。
+
+Node
+
+import { createHmac, timingSafeEqual } from 'node:crypto';
+
+export function isFromTilawah(secret, headers, body) {
+
+const id = headers['webhook-id'];
+
+const sentAt = headers['webhook-timestamp'];
+
+if (!id || Math.abs(Date.now() / 1000 - Number(sentAt)) > 300) return false;
+
+const key = Buffer.from(secret.replace('whsec_', ''), 'base64');
+
+const ours = createHmac('sha256', key).update(`${id}.${sentAt}.${body}`).digest();
+
+return headers['webhook-signature'].split(' ').some((part) => {
+
+const theirs = Buffer.from(part.replace('v1,', ''), 'base64');
+
+return theirs.length === ours.length && timingSafeEqual(theirs, ours);
+
+});
+
+}
+
+Python
+
+import base64, hashlib, hmac, time
+
+def is_from_tilawah(secret: str, headers: dict, body: bytes) -> bool:
+
+message_id, sent_at = headers["webhook-id"], headers["webhook-timestamp"]
+
+if abs(time.time() - int(sent_at)) > 300:
+
+return False
+
+key = base64.b64decode(secret.removeprefix("whsec_"))
+
+signed = f"{message_id}.{sent_at}.".encode() + body
+
+ours = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
+
+return any(
+
+hmac.compare_digest(part.removeprefix("v1,"), ours)
+
+for part in headers["webhook-signature"].split(" ")
+
+)
+
+PHP
+
+function isFromTilawah(string $secret, array $headers, string $body): bool
+
+{
+
+[$id, $sentAt] = [$headers['webhook-id'], $headers['webhook-timestamp']];
+
+if (abs(time() - (int) $sentAt) > 300) {
+
+return false;
+
+}
+
+$key = base64_decode(substr($secret, strlen('whsec_')));
+
+$ours = base64_encode(hash_hmac('sha256', "$id.$sentAt.$body", $key, true));
+
+foreach (explode(' ', $headers['webhook-signature']) as $part) {
+
+if (hash_equals($ours, substr($part, strlen('v1,')))) {
+
+return true;
+
+}
+
+}
+
+return false;
+
+}
+
+### 尽快回应​
+
+请在十秒内返回任意 2xx，再去做你的事。我们不跟随重定向。同一条消息可能来两次，所以请记住处理过的每个 webhook-id。
+
+如果你没有回应，我们会在 5 秒、5 分钟、30 分钟、2 小时、5 小时、10 小时和再过 10 小时后重试，一共八次。连续五天失败的地址会被关闭，我们会发邮件告诉你。返回 410 会让它立刻关闭。
+
+### 补上错过的​
+
+在地址的页面上，选择补发错过的消息，范围可以是最近一小时、一天或七天。任何一条消息也可以单独重发。
+
+### 更换签名密钥​
+
+新签名密钥会再生成一个。一天之内，我们用两个密钥同时签名，替换期间哪个都有效。
+
+最后于 2027年1月1日 更新
+
+## 连接 Claude、ChatGPT、Claude Code 或 Cursor
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/developers/assistants/](https://tilawah-docs.aoneahsan.com/zh-Hans/developers/assistants/)
+
+让 AI 助手查看你的课时、作业和复习，由你决定它能做什么，想停随时可以停。四种助手用同一个地址。
+
+本页总览
+连接 Claude、ChatGPT、Claude Code 或 Cursor
+在你平时提问的地方直接问“我这周的新课是什么？”，或者说“把周四的课时改个时间”。连接方式是远程 MCP 服务器，地址如下：
+
+https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/mcp
+
+### 连接​
+
+Claude
+
+- 打开 Settings（设置），再到 Connectors（连接器）。
+
+- 选择 Add custom connector（添加自定义连接器），粘贴地址。
+
+- 登录 Tilawah，选择它可以看到什么。
+
+ChatGPT
+
+- 打开 Settings（设置），再到 Connectors（连接器）。
+
+- 创建一个连接器，粘贴地址。
+
+- 登录 Tilawah，选择它可以看到什么。
+
+Claude Code
+
+claude mcp add --transport http tilawah https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/mcp
+
+然后启动 Claude Code，输入 /mcp 并登录。
+
+Cursor
+
+打开 Settings（设置），再到 MCP，添加服务器并粘贴地址。
+
+这些菜单属于别的公司，名称会变。如果找不到，就在它们的帮助里搜索“custom connector”。
+
+### 它能做什么​
+
+工具用途list_sessions, get_sessions你的课时create_sessions, update_sessions申请课时，或申请改时间prepare_delete_sessions准备好取消，等你确认list_open_times你的老师们的空闲时间list_homework, get_homework, update_homework作业，以及标为完成list_teacher_notes, get_teacher_notes课后笔记list_revision, get_revision该复习什么、什么时候list_recitations, get_recitations老师听了什么
+
+它只会得到你勾选内容所需的工具。
+
+### 取消由你确认​
+
+助手不能自己取消课时。它会给你一个 Tilawah 页面的链接，上面显示那次课时，在你点头之前什么都不会发生。链接十分钟内有效，只能用一次。
+
+### 它不能做什么​
+
+它不能诵读、不能教，也不能判断诵读对不对。它永远看不到你的消息、录音或付款。它读到的内容会交给运营它的公司，适用那家公司自己的隐私条款，所以连接孩子的记录之前请先想一想。
+
+### 停用​
+
+打开设置，再到连接，选择断开连接。它会立刻失去访问权限。
+
+最后于 2027年1月1日 更新
+
+## 以你学堂的名义运行 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/)
+
+Tilawah 的白标授权给清真寺或学校带来什么，我们设置什么，你提供什么，以及它跟买下整个产品有什么区别。
+
+本页总览
+以你学堂的名义运行 Tilawah
+有了授权，各家庭打开的是你的学堂：你的地址、你的名字、你的标志和你的颜色。底下是 Tilawah，那部分由我们照管。
+
+今天的价格在 tilawah.aoneahsan.com，按你选择的部分计算。
+
+### 包含什么​
+
+- 放在你自己地址上的网站，例如 quran.yourschool.org
+
+- 每个页面和每封邮件上都是你的名字、标志和颜色
+
+- 你的老师、学习者和家长，与其他人完全分开
+
+- 托管、设置和六个月的更新
+
+### 不包含什么​
+
+源代码。只有整体买断才附带。目前授权覆盖网页版；等我们自己的 Android 应用上线后，会加入手机应用，iPhone 应用则需要你名下的 Apple 开发者账户。
+
+你的域名，以及你选择添加的付费服务，由你自己付费。
+
+### 适合谁​
+
+希望各家庭看到自己名字的清真寺、学校或老师团队。如果你是一位只想有个页面的老师，就不需要它：在 Tilawah 开办学堂，免费开始。
+
+### 从付款到第一节课​
+
+- 在价格页面选择需要的部分，填写学校名称。
+
+- 用 Wise 转账付款，参考编号写订单号。
+
+- 我们核对转账，把授权和密钥用邮件发给你。
+
+- 把地址、标志和颜色发给我们。
+
+- 我们把它上线，你检查一遍，然后邀请老师。
+
+最后于 2027年1月1日 更新
+
+## 设置你自己的 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/setting-up/](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/setting-up/)
+
+白标 Tilawah 需要发给我们什么，域名怎样连接，开放之前检查什么，以及每一步由谁来做。四个简短步骤。
+
+本页总览
+设置你自己的 Tilawah
+你需要一位能修改域名设置的人，和一位能拍板颜色的人。两者可以是同一个人。
+
+### 发给我们​
+
+项目值得一提地址用 quran.yourschool.org 这样的子域名，不会影响你现在的网站你的标志有 SVG 就用 SVG，没有就用至少 1,000 像素宽的 PNG两种颜色一种用于按钮和链接，一种用于页面。我们会确保上面的文字清晰易读学校名称按各家庭的叫法，你们用的每种语言都要邮箱地址各家庭的问题应该发到哪里
+
+### 连接域名​
+
+我们会发给你一两条记录，请在购买域名的地方添加。通常一小时内生效，也可能要一天。我们会留意，安全锁标志也会替你办好。
+
+### 检查一遍​
+
+在各家庭看到之前，用手机和电脑各打开一次，确认：
+
+- 每个页面上，以及你发给自己的邮件里，名字都正确；
+
+- 你能登录并添加孩子；
+
+- 老师能开放时间，你也能预约其中一个。
+
+哪里不对就告诉我们，我们来改好。
+
+### 开门​
+
+先邀请老师，让他们设好时间。然后把地址发给各家庭。这里的学习和教学指南讲的是同样的页面，可以直接把链接给他们。
+
+最后于 2027年1月1日 更新
+
+## 更新与续期
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/updates/](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/updates/)
+
+白标 Tilawah 的更新包含什么，更新持续多久，怎样续期，不续会怎样。网站本身会一直运行。
+
+本页总览
+更新与续期
+
+### 更新是什么​
+
+tilawah.aoneahsan.com 得到的修复和新页面，我们同样放到你的地址上。你的名字、标志和颜色不变。你什么都不用做，各家庭只会看到更好的页面。
+
+### 多久​
+
+每份授权都从六个月的更新开始。之后随时可以续 3、6 或 12 个月。你需要授权密钥，以及当初接收它的邮箱地址。
+
+### 如果不续期​
+
+你的 Tilawah 会一直运行在现有版本上。什么都不会关闭，课时和记录都留在原处。以后也可以再续，补上落下的更新。
+
+### 只有你需要的东西​
+
+多一个字段、你们格式的报告、每个朱兹的第二位考官：跟我们说说。它单独定价，更新也不会把它抹掉。
+
+最后于 2027年1月1日 更新
+
+## 核验授权
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/verify/](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/verify/)
+
+任何人怎样核验一所学校自己的 Tilawah 是否获得授权，每种回答是什么意思，以及“此授权未生效”对各家庭意味着什么。
+
+本页总览
+核验授权
+家庭应该能分辨学校的 Tilawah 是不是真的。打开授权核验，输入网站地址，或以 TILAWAH-WL 开头的密钥。
+
+回答含义已授权由上面写的学校持有。你会看到从什么时候开始，更新到什么时候未授权我们不认识这个地址或密钥此处未授权授权是真的，但属于另一个地址已终止授权已经结束
+
+更新到期并不会终止授权。
+
+### “此授权未生效”​
+
+获得授权的网站会不时查看自己的授权。如果授权已终止，或不包含这个地址，网站就会显示这句话，而不是自己的页面。课时和记录在背后安然无恙。如果你在那里学习，请告诉学校。如果学校由你管理，请带上密钥写信给我们。
+
+如果连不上核验服务，网站照常运行。
+
+### 使用我们名字的网站​
+
+如果有网站自称 Tilawah，而核验查不到它，请告诉我们。
+
+最后于 2027年1月1日 更新
+
+## 白标常见问题
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/questions/](https://tilawah-docs.aoneahsan.com/zh-Hans/white-label/questions/)
+
+写给学校的回答：数据、其他授权方、迁移现有学习者、收取费用，以及离开白标 Tilawah。没有找到你的问题，就写信给我们。
+
+本页总览
+白标常见问题
+
+### 别的学校也会获得授权吗？​
+
+会。他们有自己的地址和自己的人，你们互相都看不到。只有当有人整体买下 Tilawah时才会停止，而已有的授权仍按原条款有效。
+
+### 能把现有的学习者带过来吗？​
+
+他们在你的新地址登录，并预约自己的老师。从老师在那里标记的第一节课起，开始他们的背诵记录。
+
+### 家庭能在里面付学费吗？​
+
+不能。无论用我们的名字还是你的名字，Tilawah 都不收课时费。各家庭还是像现在这样付给你的学校。
+
+### 我们需要开发人员吗？​
+
+不需要。托管和维护都由我们负责。如果你们有开发人员，你的网站有同样的 API 和 webhook。
+
+### 谁来回答我们的家庭？​
+
+你们来回答，这是你们的学校。软件出了问题就写信给我们，由我们修好。
+
+### 条款在哪里？​
+
+在授权条款页面，用的是直白的话，旁边还有服务条款。
+
+最后于 2027年1月1日 更新
+
+## 从其他服务迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/)
+
+从现在用的服务里复制什么，背诵、预约和学习者怎样进入 Tilawah，以及 24 个服务各自的页面。还有哪些会留在原处。
+
+本页总览
+从其他服务迁移到 Tilawah
+Tilawah 读不了其他服务的文件，所以迁移由人来做。一位老师大约要一个晚上，一位学习者只要几分钟。
+
+### 取消之前先看看​
+
+- 把以后用得上的存下来：姓名、联系方式、账单和笔记。趁还能登录的时候做。
+
+- 看看现在的方案哪天到期，定一个日子，从那天起在 Tilawah 上课。
+
+- 先搬一位学习者。上一节课，写好笔记，看看感觉如何。
+
+- 然后把日子告诉所有人，发一个链接给他们。
+
+第一个完整的星期顺利过去之前，先留着旧服务。
+
+### 每样东西放到哪里​
+
+你有在 Tilawah 上学习者名单每个人登录后预约你。把你的资料发给他们每周课表你的每周时间，再给每位学习者安排每周预约背诵记录接受课时后，老师评定已经记牢的段落，一段一段来课程视频和资料课程，用链接添加Zoom 或 Meet 会议室你的会议链接账单和付款留在原处。Tilawah 不代收课时费以前的课堂笔记留一份副本。新的笔记从这里的第一节课开始
+
+### 如果你教学​
+
+TutorBird · Teachworks · TutorCruncher · Wise · Classcard · Teach 'n Go · DreamClass · Oases Online · Sabaq · QuranRecord · Muntazim · SchoolCues
+
+### 如果你或你的孩子在学习​
+
+Qutor · Tarteel · Quranly · Bayyinah TV · eQuranSchool · Quran for Kids · Super Muslim · Quran Sheikh · Tarteele Quran · Noor Academy · Al-Kunuz · Riwaq Al Quran
+
+每一页都会说明，谁更适合留在原处。
+
+最后于 2027年1月1日 更新
+
+## 从 TutorBird 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tutorbird/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tutorbird/)
+
+账单留在 TutorBird 或电子表格里，把古兰经课、每周时间和背诵记录搬到 Tilawah。先后顺序也写在这里。
+
+本页总览
+从 TutorBird 迁移到 Tilawah
+TutorBird 会发账单，Tilawah 不会。所以先决定：每个家庭欠多少，由谁来记？
+
+### 留下，或者两个都用​
+
+如果你每月给许多家庭开账单，或者周二教数学、周三教古兰经，就留下。有些老师可能愿意用 TutorBird 管钱，用 Tilawah 记诵读。只要课时只在一个地方预约，就不会冲突。
+
+### 搬课​
+
+- 在 TutorBird 里抄下每位古兰经学习者的每周时间，以及你写过的关于段落的备注。
+
+- 开办你的学堂，设好同样的时间。
+
+- 把资料发给每个家庭，请他们把那个时间约成每周课时。
+
+- 接受之后，评定他们已经记牢的段落，从最新的开始。
+
+- 把这些课从 TutorBird 的日历里拿掉，免得有人收到两次提醒。
+
+### 这里没有位置的​
+
+账单、薪酬和开支。关闭任何东西之前，先为账目留一份副本。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 TutorBird 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。TutorBird 的价格一名家教每月 $16.95 免费 30 天，无需银行卡每增加一名家教或员工每月 $4.95
+对方页面上写着有什么项目TutorBirdTilawah作业有有家长查看页面部分支持 家长可以查看的学生门户有出勤有有给家庭开账单有没有内置视频课部分支持 可配合 Zoom 和 Lessonspace部分支持 每次课时都有 Google Meet 链接API部分支持 通过 Zapier 连接有
+
+最后于 2027年1月1日 更新
+
+## 从 Teachworks 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/teachworks/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/teachworks/)
+
+把一对一的古兰经课从 Teachworks 搬到 Tilawah：先是每周时间，再是家庭，最后是背诵记录。以及哪些留在 Teachworks。
+
+本页总览
+从 Teachworks 迁移到 Tilawah
+Teachworks 按课数计算，价格也随课数变化。Tilawah 的付费方案不数课，Free 每月可以上三十次。
+
+### 如果是这样，就留下​
+
+你经营有分部的公司，或者客户要求用自己的货币开账单。这两样 Tilawah 都没有。
+
+### 一位老师一位老师地搬​
+
+- 选一位老师，看看接下来两周在 Teachworks 的安排。
+
+- 老师用同样的时间开设自己的工作室。有三位或更多老师的学校，用 Team 可以把方案放在一处。
+
+- 这位老师的每个家庭，从老师的资料里预约每周时间。
+
+- 上第一节课，笔记从 Tilawah 发出。
+
+- 等这位老师的一周稳定下来，再搬下一位。
+
+在这里，每位老师只看得到自己的学习者。如果办公室有人要看所有人的课表，就为此留着 Teachworks。
+
+### 已连接的程序​
+
+如果你有程序在跟 Teachworks 通信，停用之前先看看我们的 webhook。课时预约、改时间或取消时，它会通知你的系统。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Teachworks 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Teachworks 的价格Starter每月 $16.49 另加每名学生每节课 $0.35Growth每月 $47.99 另加每名学生每节课 $0.21Premium每月 $187.99 另加每名学生每节课 $0.08；含五个分校
+对方页面上写着有什么项目TeachworksTilawah给家庭开账单有没有API部分支持 Growth 和 Premium 提供有
+
+最后于 2027年1月1日 更新
+
+## 从 TutorCruncher 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tutorcruncher/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tutorcruncher/)
+
+古兰经老师从 TutorCruncher 搬到 Tilawah 会留下什么，以及怎样设置通话、时间和记录。一步一步来。
+
+本页总览
+从 TutorCruncher 迁移到 Tilawah
+TutorCruncher 会收卡款、给老师付报酬，还提供视频通话。在这里，这三样都要另想办法，所以这种迁移适合单独的老师，很少适合机构。
+
+### 开始之前​
+
+先回答这两个问题：
+
+- 家庭怎样付钱给你？ 由你们之间商定，例如银行转账。Tilawah 不参与。
+
+- 通话在哪里进行？ 在你自己的会议室里。Google Meet 或 Zoom 都可以。
+
+### 然后搬​
+
+- 把 TutorCruncher 里已约的课上完、结清。
+
+- 保存客户名单和以往的账单。
+
+- 在这里设好时间和会议链接。
+
+- 用你的资料地址邀请各家庭。每周时间由他们选。
+
+- 第一节课上，听一点每位学习者记牢的内容，并作标记。复习就从那里开始。
+
+### 想用自己名字的机构​
+
+古兰经老师的团队可以以自己的名义使用 Tilawah。薪酬仍然要放在别处处理。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 TutorCruncher 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。TutorCruncher 的价格按用量付费每月 $30 起；银行卡手续费 3.85%Startup每月 $80 起；银行卡手续费 3.5%Enterprise每月 $600 起
+对方页面上写着有什么项目TutorCruncherTilawah给家庭开账单有没有内置视频课有部分支持 每次课时都有 Google Meet 链接API有有
+
+最后于 2027年1月1日 更新
+
+## 从 Wise 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/wise/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/wise/)
+
+离开辅导平台 Wise，来到 Tilawah：替换自带的 Zoom 会议室，复制需要的录像，一周内把学习者搬过来。分步骤说明。
+
+本页总览
+从 Wise 迁移到 Tilawah
+这里说的是 wise.live 的辅导平台 Wise，不是同名的汇款公司。
+
+### 你需要自己的会议室​
+
+Wise 自带 Zoom。Tilawah 不包含通话，所以先开一个 Google Meet 或 Zoom 会议室，再添加链接。Tilawah 不录制通话。如果你的学习者会回看课程，请在方案到期前下载还需要的录像。
+
+### 换过来的那一周​
+
+- 周一：开设工作室，发布资料，设好时间。
+
+- 周二：把链接和这里第一节课的日期发给各家庭。
+
+- 这一周里：接受他们的每周预约。还没预约的，写信提醒一下。
+
+- 每次第一节课后：发送逐节标记的笔记。家长就是在这时看出不同的。
+
+- 周日：取消 Wise 里剩下的内容。
+
+聊天记录带不过来。这里的消息从空白开始，关于孩子的消息发给家长。
+
+### 如果是这样，就留下​
+
+你想在应用商店里有自己的应用，或者要为几百次课时计算薪酬。如果学校只想要自己的网址和颜色，可以看看白标。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Wise 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Wise 的价格按课时付费每次课时 $0.80 200 次课时合计每月 $160
+对方页面上写着有什么项目WiseTilawah家庭预约开放时间部分支持 家庭可以预约首次咨询有作业有有家长查看页面部分支持 家教、学生和家长之间的聊天有出勤有有给家庭开账单有没有内置视频课有部分支持 每次课时都有 Google Meet 链接应用商店里的应用有没有 可从网站安装API有有
+
+最后于 2027年1月1日 更新
+
+## 从 Classcard 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/classcard/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/classcard/)
+
+写给使用 Classcard 的古兰经老师：Tilawah 能代替哪些部分，不能代替哪些，以及怎样把小组课和学习者带过来。分成小步骤。
+
+本页总览
+从 Classcard 迁移到 Tilawah
+Classcard 是给有教室、有员工、有收银台的地方做的。如果你上课只需要一本经本和一通电话，那些大半都可以放下。
+
+### 先搬小组课​
+
+小组课最费心，因为大家必须在同一天搬。
+
+- 在你的时间里添加小组课，日子、开始时间和时长都不变。
+
+- 看看你的方案给一个小组多少名额：Free 是 6 个，Pro 是 20 个，Team 是 50 个。
+
+- 把日期和小组课的名称告诉各个家庭。他们申请名额，你来接受。
+
+- 最后一节在 Classcard 上，下一节就在这里。
+
+一对一的学习者，按什么顺序搬都行。
+
+### 学费与分期​
+
+Tilawah 不代收学费。如果各家庭每月通过 Classcard 刷卡付款，请先安排好新的付款方式，再停掉旧的。
+
+### 如果是这样，就留下​
+
+学员要来到教学楼，你出租教室，或者许多员工共用一个前台。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Classcard 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Classcard 的价格Starter每月 $99 免费 7 天，无需银行卡Growth每月 $199Business每月 $349
+对方页面上写着有什么项目ClasscardTilawah家庭预约开放时间有有出勤有有给家庭开账单有没有内置视频课部分支持 可配合 Zoom 和 Lessonspace部分支持 每次课时都有 Google Meet 链接应用商店里的应用有没有 可从网站安装API部分支持 通过 Zapier 连接有
+
+最后于 2027年1月1日 更新
+
+## 从 Teach 'n Go 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/teach-n-go/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/teach-n-go/)
+
+把小规模的线上古兰经课从 Teach 'n Go 搬到 Tilawah：保存什么，家庭怎样登录，什么来代替家长门户。步骤简短。
+
+本页总览
+从 Teach 'n Go 迁移到 Tilawah
+有一百名学生的语言学校，已经在合适的地方了。这一页写给在那里起步、现在线上有十二位学习者的老师。
+
+### 保存什么​
+
+学生姓名和家长联系方式，需要给别人看的考勤，以及收费记录。
+
+### 每个家庭怎样搬过来​
+
+- 你开办学堂，把资料链接发给他们。
+
+- 家长用 Google 登录，选择自己是家长，并添加孩子。
+
+- 他们把原有的时间约成每周课时。
+
+- 你接受。
+
+不用分发学生密码，因为孩子在这里不登录。家长以前在门户里查的内容，都在家庭页面上。
+
+### 接着是古兰经本身​
+
+头两周里，请每位学习者每节课诵读一点背过的内容，标为 Manzil 或 Sabqi。复习清单就从这些标记里长出来。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Teach ’n Go 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Teach ’n Go 的价格Standard，最多 100 名学生每月 $79 免费 14 天，无需银行卡Pro，最多 100 名学生每月 $109Standard，最多 2000 名学生每月 $459
+对方页面上写着有什么项目Teach ’n GoTilawah家庭预约开放时间有有家长查看页面有有出勤有有给家庭开账单有没有应用商店里的应用有没有 可从网站安装API有有
+
+最后于 2027年1月1日 更新
+
+## 从 DreamClass 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/dreamclass/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/dreamclass/)
+
+DreamClass 管理学校办公室，Tilawah 跟踪诵读。经学堂怎样用 Tilawah 做背诵，又把办公室留在原处。一步一步来。
+
+本页总览
+从 DreamClass 迁移到 Tilawah
+DreamClass 有招生、成绩册和往届学生，Tilawah 都没有。整个经学堂搬走，失去的会比得到的多。
+
+### 只搬背诵​
+
+这正是成绩册记不好的部分。10 分得 8 分，并没有说第 14 节忘了。
+
+- 选一位背诵老师和一个小组。
+
+- 老师开设工作室。家长添加孩子，并预约这位老师。
+
+- 每次课后，老师把阿亚标为已记牢或需重背。
+
+- 试四个星期。问问家长，孩子在家是不是复习得更多了。
+
+- 如果是，就带上其他背诵老师，再看看 Team。
+
+学期结束时，从 Tilawah 的背诵页面摘一句，写进 DreamClass 的报告。
+
+### 导出数据​
+
+程序可以通过 API，用老师自己账户的密钥读取诵读了什么。
+
+### 如果你独自教学​
+
+那你也许根本不需要学校办公系统。迁移到 Tilawah里写了先后顺序。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 DreamClass 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。DreamClass 的价格Standard，最多 100 名学生每月 $99 按年付费Plus，最多 300 名学生每月 $189 按年付费Enterprise，最多 500 名学生每月 $259 按年付费
+对方页面上写着有什么项目DreamClassTilawah家长查看页面有有出勤有有给家庭开账单有没有应用商店里的应用有没有 可从网站安装API有有
+
+最后于 2027年1月1日 更新
+
+## 从 Oases Online 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/oases-online/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/oases-online/)
+
+写给要离开辅导中心系统的古兰经老师：从 Oases 导出什么，Tilawah 代替什么，办公室里留下什么。一步一步来。
+
+本页总览
+从 Oases Online 迁移到 Tilawah
+Oases 是给辅导中心做的：为学生匹配老师，按授课时数付报酬。如果你有办公室在做这些，就让它继续。
+
+### 当一位老师独立出来​
+
+这才是合理的迁移。
+
+- 跟中心商定哪些学习者可以跟你走，从哪天开始。
+
+- 亲自问各个家庭。在他们把联系方式交给你之前，那些信息属于中心。
+
+- 用新的时间开办你的学堂。
+
+- 如果有家庭想看看你在这里怎样上课，就提供一次免费试课。
+
+- 背诵记录从第一节课开始。
+
+### 当中心除了古兰经还教别的​
+
+排课和薪酬留在 Oases。古兰经老师可以在 Tilawah 写笔记，由家庭在那里预约。定一条规矩：时间只在一个系统里商定，另一个绝不为此改动。
+
+### 练习纸​
+
+反复使用的文件适合放进课程。存到 Google Drive，再添加链接。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Oases Online 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Oases Online 的价格Starter，25 名学生每月 $99Basic，60 名学生每月 $199Standard，100 名学生每月 $299Ultimate，350 名学生每月 $699
+对方页面上写着有什么项目Oases OnlineTilawah作业有有家长查看页面有有出勤有有给家庭开账单有没有API有有
+
+最后于 2027年1月1日 更新
+
+## 从 Sabaq 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/sabaq/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/sabaq/)
+
+把 Sabaq 应用里的 Sabaq、Sabqi 和 Manzil 一段一段带到 Tilawah，并判断你是否需要课时和预约。一步一步来。
+
+本页总览
+从 Sabaq 迁移到 Tilawah
+两边用的词一样，所以谁也不用学新东西。差别在于记录周围的部分：预约、课时、经本和笔记。
+
+### 如果是这样，就留下​
+
+你的学生就坐在面前，有记录就够了，而且你想要应用商店里的应用。
+
+### 把记录带过来​
+
+- 为每位学生从 Sabaq 抄下三样：现在的新课，Sabqi 里的段落，以及哪些朱兹已记牢。
+
+- 开办你的学堂。各家庭登录并预约自己的时间。
+
+- 接受预约。学习者的背诵现在对你开放了。
+
+- 在学习者里，先评定近期复习的段落，因为它们最早到期。再做旧课复习，每节课几段。
+
+- 在笔记里布置下一段新课。
+
+录入旧课复习时，重新听一遍。忘了的段落从短的圈开始，那正是它该在的地方。
+
+### 你们自己的叫法​
+
+Tilawah 只有这三个词。如果你们学校把 Manzil 叫作 Dhor，用一条通知公告告诉各家庭一次就好。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Sabaq 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Sabaq 的价格学校，含第一名学生每月 $21.99 基础费 $19.99，另加该学生 $2；免费 30 天第 2 至 20 名学生每名学生每月 $2第 21 至 50 名学生每名学生每月 $1.50第 51 至 200 名学生每名学生每月 $1.25第 201 名及以上学生每名学生每月 $1
+对方页面上写着有什么项目SabaqTilawah逐节的希夫兹记录部分支持 跟踪每节课；页面未说明是否逐节经文有新课、近期和旧课分开保存有有家长查看页面部分支持 会让家长了解情况；页面未说明方式有应用商店里的应用有没有 可从网站安装
+
+最后于 2027年1月1日 更新
+
+## 从 QuranRecord 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quranrecord/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quranrecord/)
+
+QuranRecord 免费，而且逐节标记。学校什么时候该留着它，线上老师怎样把记录带到 Tilawah。五个简短步骤。
+
+本页总览
+从 QuranRecord 迁移到 Tilawah
+QuranRecord 把诵读记录到每一节，不收费，学校规模也没有上限。如果你们当面上课，我们会选择留着它。
+
+### 搬过来的理由​
+
+你在线上教学，各个家庭跨时区预约你。你希望学习者周三发来录音，周日之前听到你的回复。或者你每个月都在讲同一条规则，想一次录好。
+
+### 在两个朱兹之间搬​
+
+自然的停顿处，最适合重新开始。
+
+- 让每位学习者先完成手上的段落。
+
+- 记下每个人已记牢什么，以及家长应该知道的事。
+
+- 设置你的学堂，邀请各个家庭。
+
+- 头两节课，把他们记牢的每个朱兹各抽一段来听，并作标记。
+
+- QuranRecord 保持原样，方便以后回看。
+
+以前的考勤、作业和成绩留在那里。Tilawah 从你的第一次课时开始计算。
+
+### 不要两边都记​
+
+一个孩子有两份背诵记录，比只有其中任何一份都糟。选定一个日子，之后就不再变。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 QuranRecord 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。QuranRecord 的价格全部功能免费 无广告
+对方页面上写着有什么项目QuranRecordTilawah逐节的希夫兹记录有有新课、近期和旧课分开保存有有作业有有家长查看页面有有出勤有有应用商店里的应用有没有 可从网站安装
+
+最后于 2027年1月1日 更新
+
+## 从 Muntazim 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/muntazim/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/muntazim/)
+
+伊斯兰学校的办公室和古兰经老师，需要的工具不一样。Muntazim 继续做什么，线上背诵怎样放在它旁边。四个步骤。
+
+本页总览
+从 Muntazim 迁移到 Tilawah
+Muntazim 管理整所学校的学费、招生和家长应用。这里没有能代替它们的东西，校长也不必来找。
+
+### 给学校加上线上背诵​
+
+假设学校三点放学，有些孩子六点在线上诵读给老师听。
+
+- 那位老师开设工作室，设好晚上的时间。
+
+- 那些孩子的家长添加孩子，预约每周时间。
+
+- 笔记和复习在 Tilawah，学费留在 Muntazim。
+
+- 清楚地告诉家长哪个用来做什么，不然他们会找错地方。
+
+### 离开学校，自己教​
+
+那就是重新开始，而且很简单：资料、时间、链接。不要带走学校的记录。家长可以告诉你孩子背过什么，其余的上一节课就知道了。
+
+### 用学校自己的名字​
+
+如果线上部分做大了，学校可以在自己的地址上运行 Tilawah。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Muntazim 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Muntazim 的价格Muntazim Lite，最多 75 名学生$150 固定费用；页面未说明周期76 至 150 名学生每名学生每月 $2151 至 300 名学生每名学生每月 $1.60501 名及以上学生每名学生每月 $0.89
+对方页面上写着有什么项目MuntazimTilawah作业有有家长查看页面有有出勤有有给家庭开账单有没有应用商店里的应用部分支持 家长应用；页面未说明在哪个商店没有 可从网站安装
+
+最后于 2027年1月1日 更新
+
+## 从 SchoolCues 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/schoolcues/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/schoolcues/)
+
+SchoolCues 按年付费。怎样选迁移到 Tilawah 的时机，从中保存什么，哪些小学校应该留下。步骤按顺序列出。
+
+本页总览
+从 SchoolCues 迁移到 Tilawah
+SchoolCues 的方案为期一年，所以先看续费日期，再做别的。如果还有八个月，现在先让一位学习者试用 Tilawah，其余的晚点再搬。
+
+### 如果是这样，就留下​
+
+你有教室、前台、家长同意书和每日报告。
+
+### 续费前一个月​
+
+- 保存家庭名录、学费记录，以及你必须留存的报告。
+
+- 用免费方案开办你的学堂。最多容纳三十位活跃学习者。
+
+- 先让两个家庭开始，一家孩子大些，一家孩子小些。他们会让你知道哪里需要解释。
+
+- 给其他所有家庭写一条简短的消息：日期、链接，以及用 Google 登录。
+
+- 等每个人都上过一节课，在到期日之前停掉旧方案。
+
+### 发给所有人的消息​
+
+要说“周五不上课”，就用通知公告。它会送到你教的每个人那里，还显示有多少人读过。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 SchoolCues 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。SchoolCues 的价格Connect，最多 10 名学生每月 $39 按年付费 $468Manage，最多 10 名学生每月 $79 按年付费 $948Unify，最多 10 名学生每月 $149 按年付费 $1,788
+对方页面上写着有什么项目SchoolCuesTilawah家长查看页面有有出勤有有给家庭开账单有没有应用商店里的应用有没有 可从网站安装
+
+最后于 2027年1月1日 更新
+
+## 从 Qutor 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/qutor/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/qutor/)
+
+用完 Qutor 的点数，在 Tilawah 找老师或带上原来的老师，从第一次课时开始背诵记录。有什么感觉不一样，也写在这里。
+
+本页总览
+从 Qutor 迁移到 Tilawah
+Qutor 可选的老师比我们多得多，经本也在它的教室里面。如果你还在找合适的老师，就从那里开始。
+
+### 先用完点数​
+
+点数是按月购买的。看看还剩多少，停掉续费，把它们用在你本来就想上的课上。
+
+### 你在找新老师​
+
+- 在名录里按科目和语言筛选。
+
+- 读两三份资料，别读二十份。
+
+- 预约免费试课。在留言里写上一位老师正在带你练什么。
+
+### 你想继续跟原来的老师​
+
+先看看你们双方在 Qutor 上同意过什么；关于在别处上课的规定，由它自己解释。如果你们都可以自由选择，就请老师在这里开学堂，你来预约。
+
+### 你会注意到​
+
+上课在 Google Meet 或 Zoom，不在我们的页面里，也不会录下来。换来的是，每节阿亚课后都有标记，并在该来的那天再来。费用直接付给老师。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Qutor 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Qutor 的价格10 个点数每月 $10.99 每月续订；每小时价格由老师自定
+对方页面上写着有什么项目QutorTilawah与老师一对一上课有有由你选择老师有有女老师有有第一节课免费有有内置古兰经经文有有回看课程有没有家长查看页面有有应用商店里的应用有没有 可从网站安装
+
+最后于 2027年1月1日 更新
+
+## 同时使用 Tarteel 和 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tarteel/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tarteel/)
+
+你独自诵读时，Tarteel 在听；老师听到的，由 Tilawah 记下。怎样两个都用，又不必跟着两份清单走。附一周的安排。
+
+本页总览
+同时使用 Tarteel 和 Tilawah
+不必离开 Tarteel。它半夜也在听，那时没有老师会听。Tilawah 里有老师，能听出你的 ḍād 其实读成了 dāl。
+
+### 两个都用的一周​
+
+- 上课那天，诵读给老师听。笔记进入 Tilawah。
+
+- 之后每天，在这里打开你的复习，看看哪些段落到期了。
+
+- 在 Tarteel 里诵读，如果你喜欢漏了词马上知道。
+
+- 回到这里，把每段标为已记牢或忘了。
+
+- 下次课之前，为老师录下新课。
+
+让一份清单决定该复习什么，不然你就是在为两个应用复习。我们会让老师的清单来决定。
+
+### 如果你确实想停掉一个​
+
+已经完整背下古兰经又没有老师的人，也许单用 Tarteel 更合适。初学者先需要老师，再需要应用，不管是哪个应用。
+
+### 哪些带不过来​
+
+Tilawah 读不了 Tarteel 里你的错误记录。告诉老师你总在哪里忘，老师可以把那些阿亚放进你的清单。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Tarteel 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Tarteel 的价格免费免费Premium每月 $7.50 按年付费Family，五个账户每月 $13 按年付费
+对方页面上写着有什么项目TarteelTilawah内置古兰经经文有有逐节的希夫兹记录部分支持 保存你的错误历史有独自诵读并听出错处有有 老师会回复你的录音应用商店里的应用有没有 可从网站安装
+
+最后于 2027年1月1日 更新
+
+## 同时使用 Quranly 和 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quranly/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quranly/)
+
+每天的阅读留在 Quranly，用 Tilawah 加上老师和复习；或者用两分钟把诵读计划搬过来。会有什么不同，也写在这里。
+
+本页总览
+同时使用 Quranly 和 Tilawah
+Quranly 让你每天打开古兰经。在那里没有人听你诵读，Tilawah 就从这里开始。
+
+### 两个都用​
+
+在 Quranly 读，在这里诵读给老师听。两者互不干扰。如果连续天数能让你坚持，就没有理由打断它。
+
+### 把阅读搬到这里​
+
+- 记住你读到哪一页。
+
+- 打开诵读计划，选择时长，或选择每天能坚持的页数。
+
+- 在阅读页翻到你那一页。从那里起，它会记住你的位置。
+
+这里没有连续天数。漏一天，计划会跟着你顺延。有人会怀念连续天数，也有人很高兴摆脱它。
+
+### 加上老师​
+
+这才是来这里的理由。预约免费试课，诵读一页，看看二十分钟里你对自己的诵读会有什么新发现。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Quranly 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Quranly 的价格应用免费 含应用内购买
+对方页面上写着有什么项目QuranlyTilawah内置古兰经经文有有应用商店里的应用有没有 可从网站安装
+
+最后于 2027年1月1日 更新
+
+## 同时使用 Bayyinah TV 和 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/bayyinah-tv/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/bayyinah-tv/)
+
+用 Bayyinah TV 学含义，在 Tilawah 上诵读给老师听。怎样把两者放进同一周，又不落下哪一个。附一个晚上的安排。
+
+本页总览
+同时使用 Bayyinah TV 和 Tilawah
+一个教你这些词是什么意思，另一个有老师听你读出来。谁也代替不了谁，所以这其实不算迁移。
+
+### 让两者衔接​
+
+- 请这里的老师，把下一段新课放在你正在那边学的苏拉里。
+
+- 开始背之前，先看讲解它含义的那一课。理解了的词记得更牢。
+
+- 在阅读页里，让那几节阿亚循环播放。
+
+- 学习笔记放那边，诵读笔记放这边。
+
+一小时视频加十五分钟复习，是个不错的晚上。如果只有十五分钟，就做复习；视频明天还在。
+
+### 如果你想要泰吉威德的录播课​
+
+这里的老师也发布课程，加入免费。数量不多，也比较短。阿拉伯语和古兰经的含义，还是留在 Bayyinah 学。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Bayyinah TV 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Bayyinah TV 的价格Premium每月 $11 免费 7 天；按年付费便宜 15%
+对方页面上写着有什么项目Bayyinah TVTilawah应用商店里的应用有没有 可从网站安装
+
+最后于 2027年1月1日 更新
+
+## 从 eQuranSchool 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/equranschool/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/equranschool/)
+
+从按月收费的学校，到你自己选的老师：怎样安排离开 eQuranSchool，试课时问什么。五个简短步骤。
+
+本页总览
+从 eQuranSchool 迁移到 Tilawah
+在 eQuranSchool，你付钱给学校，学校给你安排老师。在这里，你自己选人，并跟老师商定费用。更自由，也多一点点事。
+
+### 找到人之前，先继续上​
+
+- 现在的课保持不变。
+
+- 在同一周里跟两位老师预约免费试课。孩子会说出更喜欢哪一位。
+
+- 两位都问：一周能上几次课？费用是多少？
+
+- 选定一位，预约每周固定时间。
+
+- 向学校提出停课，让那边的最后一课和这里的第一课在同一周。
+
+### 一周五节课​
+
+如果习惯了每个工作日一节，试课时就要问，因为不是每位老师都有这么多时间。两节课，中间的日子做复习，记牢的可以跟没有复习的五节课一样多。
+
+### 要带上什么​
+
+孩子现在在哪一页或哪个苏拉，以及背过了什么。如果学校给过报告，把最近一份读给老师听。
+
+### 如果是这样，就留下​
+
+你想一次付清，不想自己挑，还希望学校负责找代课老师。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 eQuranSchool 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。eQuranSchool 的价格英国，每周 2 节课每月 £24 每节 30 分钟英国，每周 5 节课每月 £48 每节 30 分钟美国，每月 20 节课每月 $74 每节 30 分钟；兄弟姐妹 $60
+对方页面上写着有什么项目eQuranSchoolTilawah与老师一对一上课有有第一节课免费有有
+
+最后于 2027年1月1日 更新
+
+## 从 Quran for Kids 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quran-for-kids/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quran-for-kids/)
+
+帮年幼的孩子从 Quran for Kids 换到 Tilawah 的老师：跟孩子说什么，问老师什么，怎样添加兄弟姐妹。
+
+本页总览
+从 Quran for Kids 迁移到 Tilawah
+对孩子来说，换老师比换网站重要得多。围绕这一点来安排。
+
+### 跟新老师说说你的孩子​
+
+预约试课时，在留言里写下你在教室门口会说的话：她六岁，卡伊达学到第 14 页，在哥哥面前被纠正就不吭声了。
+
+### 换过来​
+
+- 添加孩子，用孩子喜欢的称呼。
+
+- 试课时坐在旁边。课后问问老师怎么样，别问学会了没有。
+
+- 如果顺利，就约孩子习惯的那个星期几。
+
+- 把已经付费的课上完，让孩子好好道别。
+
+只在周末上课的孩子可以照旧。找时间里有周六或周日的老师。
+
+### 兄弟姐妹​
+
+家庭页面上每个孩子有一栏，可以跟不同的老师。每个孩子也都有免费试课。
+
+### 如果是这样，就留下​
+
+你想要固定课数、固定价格，或者想先免费上满一周再决定。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Quran for Kids 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Quran for Kids 的价格周六和周日每月 $23 8 节课，每节 30 分钟每周 2 个平日每月 $39 8 节课，每节 30 分钟每周 3 个平日每月 $45 12 节课，每节 30 分钟每周 5 个平日每月 $69 20 节课，每节 30 分钟
+对方页面上写着有什么项目Quran for KidsTilawah与老师一对一上课有有女老师有有第一节课免费有有
+
+最后于 2027年1月1日 更新
+
+## 从 Super Muslim 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/super-muslim/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/super-muslim/)
+
+家长从 Super Muslim 搬过来会有什么变化：每次课后都有笔记，伊斯兰知识要去别处学，老师由你自己选。分步骤说明。
+
+本页总览
+从 Super Muslim 迁移到 Tilawah
+有两样这里没有。Super Muslim 教伊斯兰知识，老师都在爱资哈尔学习过。Tilawah 上的老师也可能是，但我们不核实，所以要你自己问。
+
+### 如果这些对你很重要，就留下​
+
+或者只在那里学伊斯兰知识，古兰经跟这里的老师学。
+
+### 如果你想知道得更多、更早​
+
+那边每月一份报告。这里的笔记当天就到：哪些阿亚记牢了，哪些需重背，下次课之前做什么。
+
+- 离开之前，要一份最新的报告。它能告诉新老师从哪里开始。
+
+- 找老师，并在留言里提到这份报告。
+
+- 上试课，合适的话就约每周固定时间。
+
+- 第一个晚上，和孩子一起打开复习，诵读一段。笔记就是为了养成这个习惯。
+
+### 一个月十二节课​
+
+也就是一周三节。如果老师有空，可以跟同一位老师约三个每周时间。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Super Muslim 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Super Muslim 的价格每月 12 节课每月 $60 每节 30 分钟；页面标为比 $96 便宜 40%
+对方页面上写着有什么项目Super MuslimTilawah与老师一对一上课有有女老师有有第一节课免费有有家长查看页面部分支持 每月一份进度报告有
+
+最后于 2027年1月1日 更新
+
+## 从 Quran Sheikh 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quran-sheikh/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/quran-sheikh/)
+
+在 Quran Sheikh 每天上课的学习者，只要时间合适，在 Tilawah 也能保持节奏。怎样确认、怎样换过来、怎样保留背诵记录。
+
+本页总览
+从 Quran Sheikh 迁移到 Tilawah
+Quran Sheikh 可以用一个价格每天给你上课。离开之前，先确认这里能给你需要的节奏。
+
+### 先数时间​
+
+- 在名录里打开教背诵的老师，看看有多少时间跟你合得上。
+
+- 试课时提出你想要的课数，并问清费用。
+
+- 一位老师时间不够，可以找两位。一位教新的段落，另一位听复习。每位只看得到自己跟你的课时，所以要告诉他们彼此的存在。
+
+### 无缝衔接​
+
+课一停，背过的就会忘，哪怕只停两周。
+
+- 在当前那个月的最后一周，从这里开始。
+
+- 把最近五段诵读给新老师听，请老师逐段标记。
+
+- 从第二天起，不管有没有课，都做今天的复习。
+
+### 记录是你的​
+
+以后再换老师，你的背诵、笔记和录音仍留在你自己的账户里。
+
+### 如果是这样，就留下​
+
+你正在完整背诵的中途，进展顺利，也喜欢现在的老师。那就先完成它。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Quran Sheikh 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Quran Sheikh 的价格每月 8 节课每月 $39 每节 30 分钟每月 12 节课每月 $52 每节 30 分钟每月 16 节课每月 $69 每节 30 分钟每月 20 节课每月 $85 每节 30 分钟
+对方页面上写着有什么项目Quran SheikhTilawah与老师一对一上课有有女老师有有第一节课免费有有
+
+最后于 2027年1月1日 更新
+
+## 从 Tarteele Quran 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tarteele-quran/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/tarteele-quran/)
+
+怎样离开 Tarteele Quran 学院，到 Tilawah 跟自己选的老师学，走之前就背诵课程该问些什么。步骤简短。
+
+本页总览
+从 Tarteele Quran 迁移到 Tilawah
+Tarteele Quran 是有老师的学院。如果你要找的是会听你诵读的应用，那是 Tarteel。
+
+### 向学院问三件事​
+
+- 哪些段落算已经完成，哪些还在复习？
+
+- 老师教你的是哪种诵读法，停顿遵循哪些规则？
+
+- 已付费的月份什么时候结束？
+
+### 然后搬过来​
+
+- 为背诵找老师。如果想要阿拉伯或巴基斯坦的老师，看资料和语言就知道。
+
+- 把那三个答案写进预约留言。
+
+- 商定日子。学院替你安排课程；在这里，由你和老师一起定。
+
+- 第一节课后，看看你的三十个朱兹地图。老师每听完一部分，它就填上一点。
+
+### 和别人一起上课​
+
+如果你以前在小组里学，问问老师有没有开小组课。不是每位老师都开。
+
+### 如果是这样，就留下​
+
+固定的日子、固定的课程，正是让你坚持下去的东西。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Tarteele Quran 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Tarteele Quran 的价格每周 2 天每月 $40 每节 30 分钟每周 3 天每月 $54 每节 30 分钟每周 5 天每月 $88 每节 30 分钟背诵每月 $175
+对方页面上写着有什么项目Tarteele QuranTilawah与老师一对一上课有有女老师有有第一节课免费有有
+
+最后于 2027年1月1日 更新
+
+## 从 Noor Academy 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/noor-academy/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/noor-academy/)
+
+Noor Academy 除了古兰经，还教伊斯兰知识和阿拉伯语。怎样只把诵读搬到 Tilawah，其余留下。四个简短步骤。
+
+本页总览
+从 Noor Academy 迁移到 Tilawah
+Tilawah 只教古兰经，不教别的。如果孩子在 Noor Academy 还上伊斯兰知识和阿拉伯语，可以考虑只搬一样，其余留下。
+
+### 只搬诵读​
+
+- 请 Noor Academy 把孩子的课改成你要留下的科目。
+
+- 在这里添加孩子，并为泰吉威德或背诵预约试课。
+
+- 两边安排在不同的日子。一个晚上对着屏幕上两个半小时，对七岁的孩子来说太多了。
+
+- 一起看周日报告，选一个苏拉在晚饭时诵读。
+
+### 一起学习的孩子们​
+
+在 Noor Academy，兄弟姐妹可以同班。在这里，每个孩子有自己的课时和记录。不过仍然可以跟同一位老师，一个接一个地上。
+
+### 如果是这样，就留下​
+
+你喜欢所有科目都在一所学校，或者兄弟姐妹的优惠价对你很重要。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Noor Academy 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Noor Academy 的价格每周一节课每月 $39 30 分钟；页面同时标出原价 $49每周两节课每月 $56 30 分钟；原价 $75每周三节课每月 $84 30 分钟；原价 $112每周五节课每月 $140 30 分钟；原价 $185
+对方页面上写着有什么项目Noor AcademyTilawah与老师一对一上课有有
+
+最后于 2027年1月1日 更新
+
+## 从 Al-Kunuz 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/al-kunuz/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/al-kunuz/)
+
+离开 Al-Kunuz 后，在 Tilawah 找一位讲阿拉伯语的古兰经老师，商定更长的课时，并带上你在经本里的进度。只要几步。
+
+本页总览
+从 Al-Kunuz 迁移到 Tilawah
+在 Al-Kunuz，课本身就用阿拉伯语上，每节四十五分钟。这两样在这里都可以找，但都不能保证。
+
+### 找讲阿拉伯语的老师​
+
+- 把名录的语言筛选设为阿拉伯语。
+
+- 如果可以，留言就用阿拉伯语写。从回复里你会看出是否合得来。
+
+- 课时长度由老师自己定，资料的时间里会显示。试课时问问能不能上长一点。
+
+### 已经预付的课​
+
+Al-Kunuz 一次要付好几周的费用。把那些课上完，把这里的试课安排在最后一周。
+
+### 带上你的进度​
+
+打开阅读页，给你停下的那节阿亚加星标。第一节课上，老师会标记你已记牢的内容，第二天起它就在你的复习清单里。
+
+### 如果是这样，就留下​
+
+整节课都听到阿拉伯语，正是你去那里的一半理由。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Al-Kunuz 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Al-Kunuz 的价格每周一节课每月 $37 45 分钟；五节课，每五周付一次
+对方页面上写着有什么项目Al-KunuzTilawah与老师一对一上课有有由你选择老师有有女老师有有
+
+最后于 2027年1月1日 更新
+
+## 从 Riwaq Al Quran 迁移到 Tilawah
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/moving/riwaq-al-quran/](https://tilawah-docs.aoneahsan.com/zh-Hans/moving/riwaq-al-quran/)
+
+正在 Riwaq Al Quran 攻读伊贾扎？先完成它。其他人：怎样收尾课时、报告和录音，在这里开始。
+
+本页总览
+从 Riwaq Al Quran 迁移到 Tilawah
+如果伊贾扎已经走了一段路，就在那里完成。Tilawah 不颁发伊贾扎，换人重新开始可能要多花几个月。
+
+### 对其他人​
+
+- 课是按小时卖的，所以先把剩下的用完。
+
+- 下载你想保留的课堂录像，以及最近一份报告。
+
+- 在这里找老师，并在留言里写明你之前上的是哪门课程。
+
+- 商定如果有一方缺课怎么办。Riwaq 有补课；在这里由你和老师商量，老师可以建议其他时间。
+
+### 报告​
+
+Riwaq 在每节课后和每个季度都写报告。在这里，每次课后都有笔记，逐节标记。没有季度报告，但地图会显示你走了多远。
+
+### 课堂没有录像​
+
+通话不会录下来。如果你靠反复听来学，就请老师把新段落诵读给你听，并在一周中间发送你自己的录音。
+
+### 继续跟 Riwaq 的老师​
+
+如果你已经有老师，只想要复习清单和阅读页，就以学习者身份开账户。这是免费的，没有这里的老师也能用阅读页。
+
+### 价格和功能，并排对比​
+
+于 2026年12月31日 查阅 Riwaq Al Quran 自己的页面。如果对方网站今天写的不一样，请以对方为准。完整对比见 tilawah.aoneahsan.com。Riwaq Al Quran 的价格标准课程每小时 $10儿童伊斯兰研究每小时 $11进阶课程每小时 $12
+对方页面上写着有什么项目Riwaq Al QuranTilawah与老师一对一上课有有女老师有有第一节课免费有有回看课程有没有家长查看页面部分支持 每节课后和每季度的报告有应用商店里的应用有没有 可从网站安装
+
+最后于 2027年1月1日 更新
+
+## Zaions 的更多产品
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/)
+
+除了 Tilawah，Ahsan Mahmood 和 Zaions 还做了这些应用、软件包和工具，说明各自的用途和运行平台。每个在这里都有自己的页面。
+
+本页总览
+Zaions 的更多产品
+Tilawah 由 Ahsan Mahmood 和 Zaions 制作。他们还做别的东西：有的用在你上课前后的时间里，有的跟上课毫无关系。
+
+### 全部​
+
+卡片列表表格
+
+#### Rent Party
+适合周五晚上：一款买卖地产的游戏，全家可以暂停，改天再玩完。前往 Rent Party （在新标签页打开）
+
+## Rent Party
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/rentparty/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/rentparty/)
+
+一款会等你的桌游。在 Rent Party 里，你买下街道、收取租金，有人该睡觉了就停下，几天后再接着玩完。
+
+本页总览
+Rent Party
+下课之后玩什么？
+
+一款会等你的桌游。在 Rent Party 里，你买下街道、收取租金，有人该睡觉了就停下，几天后再接着玩完。一部手机可以在桌上传着玩，空位由电脑角色补上。住在别的城市的表亲，可以用房间号加入线上房间。租金、拍卖和抵押都由应用计算，谁也不用当银行。
+
+### 值得一提​
+
+在浏览器里就能开始，不用账户。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架
+
+前往 Rent Party
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+LifeWell · Native Update · Ahsan Mahmood
+
+最后于 2027年1月1日 更新
+
+## LifeWell
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/lifewell/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/lifewell/)
+
+写在那个人自己的页面上。LifeWell 给你在乎的每个人一页，笔记和照片都放在对应的人和日子下面。
+
+本页总览
+LifeWell
+我老师的老师是谁，该记在哪里？
+
+写在那个人自己的页面上。LifeWell 给你在乎的每个人一页，笔记和照片都放在对应的人和日子下面。一个三代都诵读古兰经的家庭，可以把大家放进同一棵家谱，并记下谁教了谁。健康和人生阶段也可以记录，在你要看之前一直隐藏。
+
+### 值得一提​
+
+你保存的一切都可以导出。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架
+
+前往 LifeWell
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Native Update · Ahsan Mahmood · LabFlow
+
+最后于 2027年1月1日 更新
+
+## Native Update
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/native-update/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/native-update/)
+
+把改动的部分作为签名更新发出去。Native Update 会把它送到大家已经安装的应用里。稳妥起见，先给少数人。
+
+本页总览
+Native Update
+不经过应用商店，怎样修好我的应用？
+
+把改动的部分作为签名更新发出去。Native Update 会把它送到大家已经安装的应用里。先给一小部分人，观察一下。如果弄错了，就撤回。支持 Capacitor、React Native、Flutter 和 Android。
+
+### 值得一提​
+
+Free 方案就有全部功能。如果你是为我们的 API 而来，这是同一位开发者的工具，用来发布你自己的应用。
+
+### 在哪里运行​
+
+在浏览器里 · 来自 npm · 来自 pub.dev
+
+前往 Native Update
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Ahsan Mahmood · LabFlow · Video Controls Plus
+
+最后于 2027年1月1日 更新
+
+## Ahsan Mahmood
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/aoneahsan-portfolio/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/aoneahsan-portfolio/)
+
+可以。Ahsan Mahmood 是拉合尔的全栈开发者，接受世界各地的委托。网页应用、Android 应用和扩展，从数据库到界面。
+
+本页总览
+Ahsan Mahmood
+能请做 Tilawah 的人帮我做项目吗？
+
+可以。Ahsan Mahmood 是拉合尔的全栈开发者，接受世界各地的委托，开发网页应用、Android 应用和浏览器扩展，有八年多的交付经验。你会拿到带完整历史的代码仓库，头三十天发现的错误免费修复。
+
+### 值得一提​
+
+如果你只是想以自己学堂的名义使用 Tilawah，白标是更短的路。
+
+### 在哪里运行​
+
+拉合尔，服务各地客户
+
+前往 aoneahsan.com
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+LabFlow · Video Controls Plus · ZTools
+
+最后于 2027年1月1日 更新
+
+## LabFlow
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/labflow/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/labflow/)
+
+一份谁批准了什么的记录。LabFlow 跟踪患者样本，从开单到出结果，每个结果发出前都要由第二个人批准。
+
+本页总览
+LabFlow
+实验室需要什么，是电子表格给不了的？
+
+一份谁批准了什么的记录。LabFlow 跟踪患者样本，从开单到出结果，每个结果发出前都要由第二个人批准。更正后的结果成为新版本，原来的那份保留不动。危急结果必须先记录已通知了谁，才能发出。
+
+### 值得一提​
+
+分享出去的报告是一份定格的副本，有截止日期，你也可以收回。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架
+
+前往 LabFlow
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Video Controls Plus · ZTools · windowsweep
+
+最后于 2027年1月1日 更新
+
+## Video Controls Plus
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus/)
+
+放慢速度，边看边写。在 Video Controls Plus 里，每条笔记都记得自己属于视频的哪一刻。它是浏览器扩展。
+
+本页总览
+Video Controls Plus
+听很长的讲座，怎么记笔记？
+
+放慢速度，边看边写。在 Video Controls Plus 里，每条笔记都记得自己属于视频的哪一刻。标出两个点，那一段就会重复，直到你听懂，很像我们阅读页里的 A–B 循环。速度从 0.1 到 16 倍，声音小的话最高可以放大到 400%。
+
+### 值得一提​
+
+它是电脑上 Chrome、Firefox 和 Edge 的扩展。
+
+### 在哪里运行​
+
+在浏览器里 · Chrome，来自 Web Store
+
+前往 Video Controls Plus
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+ZTools · windowsweep · AchatAI
+
+最后于 2027年1月1日 更新
+
+## ZTools
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/ztools/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/ztools/)
+
+转换一下。ZTools 把 500 多个小工具放在一处，其中就有转换和格式化工具。适合手里的文件格式不对的老师。
+
+本页总览
+ZTools
+我的练习纸格式不对，怎么办？
+
+转换一下。ZTools 把 500 多个小工具放在一处，其中就有转换和格式化工具。在往课程里加文件之前很方便。许多工具直接在你的浏览器里运行，需要把文件或文字发到服务器时，它会告诉你。
+
+### 值得一提​
+
+在电脑上不用安装，不过 Google Play 和 Chrome Web Store 里也有。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架 · Chrome，来自 Web Store
+
+前往 ZTools
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+windowsweep · AchatAI · ClearHire
+
+最后于 2027年1月1日 更新
+
+## windowsweep
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep/)
+
+大多是缓存和更新留下的残余。windowsweep 会找出它们，在动手之前列出每一个路径。试运行全部列给你看，什么都不删。
+
+本页总览
+windowsweep
+我的 Windows 笔记本满了，可以删什么？
+
+大多是缓存和更新留下的残余。windowsweep 会找出它们，在动手之前列出每一个路径。先做试运行，它什么都不删。文档、保存的密码和浏览器配置一概不碰，它也不会替你挑自己的旧文件来删。
+
+### 值得一提​
+
+可以用 npx 运行，也有桌面应用。
+
+### 在哪里运行​
+
+Windows · 来自 npm
+
+前往 windowsweep
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+AchatAI · ClearHire · NetCage
+
+最后于 2027年1月1日 更新
+
+## AchatAI
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/achat/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/achat/)
+
+用 AchatAI 就可以。别人通过用户名、链接或二维码找到你，谁也看不到手机号。适合课外跟家人朋友聊天。
+
+本页总览
+AchatAI
+家长之间能不交换手机号就聊天吗？
+
+用 AchatAI 就可以。别人通过用户名、链接或二维码找到你，谁也看不到手机号。Tilawah 自己的消息只在家庭和老师之间。家长群需要别的工具，而它除了私聊，还有群组和社区。
+
+### 值得一提​
+
+你离线时收到的消息，会等你回来。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架
+
+前往 AchatAI
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+ClearHire · NetCage · HabitForge
+
+最后于 2027年1月1日 更新
+
+## ClearHire
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire/)
+
+通过核实日期。ClearHire 会询问前雇主你是否在那里工作过、担任什么职务、什么时候，并把答复显示在那一行旁边。
+
+本页总览
+ClearHire
+学校怎样确认老师过去的经历？
+
+通过核实日期。ClearHire 会询问前雇主你是否在那里工作过、担任什么职务、什么时候，并把答复显示在那一行旁边。简历可以导出为真正的 PDF 或 DOCX 文件。在你发布之前，任何内容都不公开。
+
+### 值得一提​
+
+在 Tilawah 上，老师自己填写资历，没有人核实，所以一份经过确认的记录很有价值。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架
+
+前往 ClearHire
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+NetCage · HabitForge · Empora
+
+最后于 2027年1月1日 更新
+
+## NetCage
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/netcage/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/netcage/)
+
+那一小时把它的网络断开。NetCage 只对一个 Android 应用这样做，通话和地图不受影响。换来一小时安静的阅读。
+
+本页总览
+NetCage
+复习的时候，怎样让某个应用安静下来？
+
+那一小时把它的网络断开。NetCage 只对一个 Android 应用这样做，通话和地图不受影响。为复习时间设一个方案，到了那些日子规则会自动生效。可以作用于 Wi-Fi、移动数据或两者。
+
+### 值得一提​
+
+它只看到地址和端口，从不看里面的内容。它不是广告拦截器。
+
+### 在哪里运行​
+
+Android
+
+前往 NetCage
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+HabitForge · Empora · Trizlink
+
+最后于 2027年1月1日 更新
+
+## HabitForge
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge/)
+
+在一根绳子上。在 HabitForge 里每打一次卡，绳子就粗一点；停下的地方会起毛，但不会断。适合想每晚都回到那一页的人。
+
+本页总览
+HabitForge
+在哪里能看到自己一直在坚持？
+
+在一根绳子上。在 HabitForge 里每打一次卡，绳子就粗一点；停下的地方会起毛，但不会断。每天一页古兰经很适合它。漏一天不会让你归零，我们的复习清单也是这样对待你的。朋友可以和你一起参加挑战。
+
+### 值得一提​
+
+如果排行榜让你扫兴，退出排行榜就好。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架
+
+前往 HabitForge
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Empora · Trizlink · CallVault
+
+最后于 2027年1月1日 更新
+
+## Empora
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/empora/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/empora/)
+
+用 Empora，只要一个。它是给 WooCommerce 店铺的单个 WordPress 插件，里面有许多小模块。店铺用什么就打开什么，其余关着。
+
+本页总览
+Empora
+我们清真寺用 WordPress 卖书，要装多少个插件？
+
+用 Empora，只要一个。它是给 WooCommerce 店铺的单个 WordPress 插件，里面有许多小模块。需要什么就打开什么，其余关着。筛选、心愿单和商品对比都在免费模块里，没有许可证也一直能用。
+
+### 值得一提​
+
+许可证和已连接的店铺，在网页控制台里管理。
+
+### 在哪里运行​
+
+WordPress，配合 WooCommerce
+
+前往 Empora
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Trizlink · CallVault · PregnancyPal
+
+最后于 2027年1月1日 更新
+
+## Trizlink
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink/)
+
+把它缩短，再打印二维码。在 Trizlink 里，末尾的文字由你来定，所以别人也能手动输入。之后还可以改变它指向哪里。
+
+本页总览
+Trizlink
+怎样把学堂的链接贴到布告栏上？
+
+把它缩短，再打印二维码。在 Trizlink 里，末尾的文字由你来定，所以别人也能手动输入。让它指向你的老师资料。以后地址变了，改一下链接的去向就行，印好的卡片仍然有效。
+
+### 值得一提​
+
+网页版和 Android 版都免费。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架
+
+前往 Trizlink
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+CallVault · PregnancyPal · macleanup
+
+最后于 2027年1月1日 更新
+
+## CallVault
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/callvault/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/callvault/)
+
+如果你是通话的一方，可以；很多地方规定要先告知对方。CallVault 在 Android 手机上录下你自己的通话。
+
+本页总览
+CallVault
+能把一通电话留下来再听吗？
+
+如果你是通话的一方，可以；很多地方规定要先告知对方。CallVault 在 Android 手机上录下你自己的通话。录音留在手机上。也有私人云备份，默认关闭，由你决定是否打开。可以搜索、写备注和导出。
+
+### 值得一提​
+
+如果是诵读，请在这里发送录音。老师可以精确到秒地回复。
+
+### 在哪里运行​
+
+Android
+
+前往 CallVault
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+PregnancyPal · macleanup · linux-cleanup
+
+最后于 2027年1月1日 更新
+
+## PregnancyPal
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal/)
+
+PregnancyPal 把它们都放在一份记录里：产检、用药、胎动，以及后来的喂奶。从怀孕之前到生产之后很久。伴侣能看到什么，由你决定。
+
+本页总览
+PregnancyPal
+有没有一个地方，能放下关于怀孕的一切？
+
+PregnancyPal 把它们都放在一份记录里：产检、用药、胎动，以及后来的喂奶。想到问题就写下来，下次产检时拿出来问。伴侣能看到什么，由你决定。
+
+### 值得一提​
+
+它只提建议。给出医嘱的是你的医生。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架
+
+前往 PregnancyPal
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+macleanup · linux-cleanup · Waylock
+
+最后于 2027年1月1日 更新
+
+## macleanup
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup/)
+
+用 macleanup，可以先读清楚。工作分成 28 个编号的部分，每个都写明会删除什么。试运行什么都不会删。
+
+本页总览
+macleanup
+清理工具会从我的 Mac 上删掉什么？
+
+用 macleanup，可以先读清楚。工作分成 28 个编号的部分，每个都写明会删除什么。试运行不删除任何文件，会删除的部分都先问你，除非你改了这项设置。
+
+### 值得一提​
+
+命令行版采用 MIT 许可证，没有限制。
+
+### 在哪里运行​
+
+Mac · 来自 npm
+
+前往 macleanup
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+linux-cleanup · Waylock · Capacitor Auth Manager
+
+最后于 2027年1月1日 更新
+
+## linux-cleanup
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup/)
+
+先看再清。linux-cleanup 会列出可以清除的缓存，扫描从不删除任何东西。适合硬盘总是装满的旧学习电脑。
+
+本页总览
+linux-cleanup
+怎样给旧 Linux 电脑腾出空间？
+
+先看再清。linux-cleanup 会列出可以清除的缓存，扫描从不删除任何东西。真正清理之后，桌面应用会给你一张清单，写明删了什么。你的文件路径不会离开电脑。
+
+### 值得一提​
+
+可以用 AppImage、.deb 或 npx 命令。
+
+### 在哪里运行​
+
+Linux · 来自 npm
+
+前往 linux-cleanup
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Waylock · Capacitor Auth Manager · Eat This
+
+最后于 2027年1月1日 更新
+
+## Waylock
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/waylock/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/waylock/)
+
+Waylock 把一天要去的地方排好顺序，并在 Google Maps 里打开路线。适合开斋节早上要去六家，或者任何地方太多的日子。
+
+本页总览
+Waylock
+我上门教学习者，应该按什么顺序走？
+
+Waylock 把一天要去的地方排好顺序，并在 Google Maps 里打开路线。它的指南现在就能读。Android 应用还在内部测试，所以暂时不能从商店安装。
+
+### 值得一提​
+
+把某一站固定在原位，例如只有四点有空的学习者，这个功能已在计划中，还没有做出来。
+
+### 在哪里运行​
+
+Android，内部测试中
+
+前往 Waylock
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Capacitor Auth Manager · Eat This · LearnQuest
+
+最后于 2027年1月1日 更新
+
+## Capacitor Auth Manager
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager/)
+
+用一个软件包，覆盖网页、Android 和 iOS。Capacitor Auth Manager 让你的代码在三个平台上用同样的调用。在你自己的应用里可以免费使用。
+
+本页总览
+Capacitor Auth Manager
+怎样给 Capacitor 应用加上 Google 登录？
+
+用一个软件包，覆盖网页、Android 和 iOS。Capacitor Auth Manager 让你的代码在三个平台上用同样的调用。Tilawah 的登录用的就是它。版本 4 只开放了 Google，而且不需要 Firebase。
+
+### 值得一提​
+
+从 npm 安装 capacitor-auth-manager。
+
+### 在哪里运行​
+
+来自 npm
+
+前往 Capacitor Auth Manager
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Eat This · LearnQuest · SlackVault
+
+最后于 2027年1月1日 更新
+
+## Eat This
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis/)
+
+问问 Eat This。它按你此刻的情况推荐食物：时间晚了、累了，或者缺铁。孩子在上课前一小时饿着肚子回家时很有用。
+
+本页总览
+Eat This
+晚上上课前，孩子可以吃点什么？
+
+问问 Eat This。它按你此刻的情况推荐食物：时间晚了、累了，或者缺铁。每样都逐项列出一份能提供多少营养，还会标出便宜的选择。
+
+### 值得一提​
+
+该问医生的问题，它会直说。
+
+### 在哪里运行​
+
+在浏览器里 · Android，Google Play 上架
+
+前往 Eat This
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+LearnQuest · SlackVault · SMS App
+
+最后于 2027年1月1日 更新
+
+## LearnQuest
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/learnquest/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/learnquest/)
+
+用 LearnQuest 学数字、词语、科学、美术和编程。任务由许多短站点组成，适合 1 到 15 岁的孩子，每道题都可以读，也可以听。
+
+本页总览
+LearnQuest
+没有课的日子，孩子可以学什么？
+
+用 LearnQuest 学数字、词语、科学、美术和编程。任务由许多短站点组成，适合 1 到 15 岁的孩子，每道题都可以读，也可以听。孩子卡住时会得到提示，从不给出答案；家长可以读每周日志，看每个孩子练了什么。
+
+### 值得一提​
+
+孩子们用印章互相加油。没有任何地方可以输入消息。
+
+### 在哪里运行​
+
+在浏览器里
+
+前往 LearnQuest
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+SlackVault · SMS App · Strata Storage
+
+最后于 2027年1月1日 更新
+
+## SlackVault
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/slackvault/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/slackvault/)
+
+可以，存成你自己拥有的副本。SlackVault 把频道连同讨论串和表情回应，存进属于学校自己的 Firebase 项目。它只读取，不做别的。
+
+本页总览
+SlackVault
+学校能永久保存 Slack 消息吗？
+
+可以，存成你自己拥有的副本。SlackVault 把频道连同讨论串和表情回应，存进属于学校自己的 Firebase 项目。它对 Slack 只有读取权限，所以不能在那里发帖或删除。浏览器开着时，副本最多落后一刻钟。
+
+### 值得一提​
+
+可以免费导出为网页、表格文件、Markdown 或 JSON。
+
+### 在哪里运行​
+
+浏览器扩展形式
+
+前往 SlackVault
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+SMS App · Strata Storage · Rent Party
+
+最后于 2027年1月1日 更新
+
+## SMS App
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp/)
+
+发短信。SMS App 用你的 Android 手机，给名单上每个巴基斯坦手机号发一条消息。在你放行之前，一条都不会发出。
+
+本页总览
+SMS App
+有些家长不看邮件，怎么联系他们？
+
+发短信。SMS App 用你的 Android 手机，给名单上每个巴基斯坦手机号发一条消息。号码可以从通讯录或 CSV 文件导入。你说发才会发，而且一条一条地发，所以随时可以暂停或取消剩下的。
+
+### 值得一提​
+
+对于使用 Tilawah 的家长，发通知公告更快。
+
+### 在哪里运行​
+
+Android，Google Play 上架 · 在浏览器里
+
+前往 SMS App
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Strata Storage · Rent Party · LifeWell
+
+最后于 2027年1月1日 更新
+
+## Strata Storage
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage/](https://tilawah-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage/)
+
+靠 Strata Storage，一个任何开发者都能用的软件包。它用一套 API 把设置保存在设备上。Tilawah 就用它记住你的文字大小和主题。
+
+本页总览
+Strata Storage
+Tilawah 怎么记住我的文字大小？
+
+靠 Strata Storage，一个任何开发者都能用的软件包。它用一套 API 把设置保存在设备上。这套 API 背后是 localStorage、IndexedDB、cookie 和原生存储。机密内容存入 iOS 钥匙串，或由 Android Keystore 的密钥保护。
+
+### 值得一提​
+
+它不会带来任何其他软件包。
+
+### 在哪里运行​
+
+在浏览器里 · 来自 npm
+
+前往 Strata Storage
+Tilawah 官网上也有它的介绍。
+
+### 看看别的​
+
+Rent Party · LifeWell · Native Update
+
+最后于 2027年1月1日 更新
+
+## 新变化
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/](https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/)
+
+Tilawah 和这些指南有哪些变化，最新的在最前。新功能、新页面和新文章，每条都附有讲解它的指南链接。
+
+### Tilawah 有十种语言了
+2027年1月1日
+Tilawah 团队
+
+现在可以用 English、简体中文、हिन्दी、Español、العربية、Français、Português、Русский、日本語 和 اردو 阅读 Tilawah。网站、登录后的应用、我们发的邮件和这里的指南都一样。
+阅读更多
+
+## Tilawah 有十种语言了
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/ten-languages/](https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/ten-languages/)
+
+应用、邮件和这些指南现在都有十种语言，从乌尔都语、阿拉伯语到日语。在哪里更换语言，哪些没有变。
+
+Tilawah 有十种语言了
+2027年1月1日
+Tilawah 团队
+
+现在可以用 English、简体中文、हिन्दी、Español、العربية、Français、Português、Русский、日本語 和 اردو 阅读 Tilawah。网站、登录后的应用、我们发的邮件和这里的指南都一样。
+
+- 点任意页面顶部的地球图标，或底部的语言按钮，选择你的语言。
+
+- 登录后，你的选择会保存在账户里：你的其他设备和邮件都会跟着变。
+
+- 阿拉伯语和乌尔都语的页面从右向左排。
+
+- 古兰经本身没有变：每种语言的每一页，都是同样的阿拉伯文。
+
+### 这次还更新了​
+
+如果你在网页上使用两步验证，你信任的浏览器现在会被记住 30 天。两步验证怎么用。
+
+如果你的语言里有哪句话读着别扭，请告诉我们它在哪一页。
+
+## 年初的三篇文章
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/first-articles/](https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/first-articles/)
+
+Tilawah 博客有了头三篇文章：背诵的几个部分、能坚持下去的复习安排，以及孩子怎样在线上跟老师学习。
+
+年初的三篇文章
+2027年1月1日
+Tilawah 团队
+
+官网的博客有了头三篇文章。它们讲的是学习古兰经，不是讲 Tilawah，跟任何地方的老师学都用得上。
+
+- 新课、近期复习和旧课复习：背诵的三个部分，附一周的示例。
+
+- 越记牢、间隔越长的复习安排，以及某段忘了该怎么办。
+
+- 孩子怎样在线上跟老师学古兰经，写给坐在隔壁房间的家长。
+
+如果想看 Tilawah 里的具体步骤，请读复习是怎么进行的或给家长的页面。新文章也会出现在官网的订阅源里。
+
+## 从其他服务过来？
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/moving-to-tilawah/](https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/moving-to-tilawah/)
+
+现在，另外 24 个服务各有一页：离开前复制什么，放到 Tilawah 的哪里，以及什么时候留在那里更好。
+
+从其他服务过来？
+2026年12月31日
+Tilawah 团队
+
+如果你现在在别处教学或学习，这里有一页讲怎样从那里过来。其中有几页会说，你留在那里更好。
+
+迁移到 Tilawah 涵盖 24 个服务。每一页都写明先复制什么，Tilawah 接手什么，不碰什么。举几个例子：
+
+- TutorBird 会发账单，我们不会，所以许多老师会为此留着它。
+
+- Tarteel 和老师做的是不同的事。那一页有两个都用的一周安排。
+
+- Riwaq Al Quran 的终点可以是伊贾扎。如果你快拿到了，就先完成它。
+
+价格和功能在官网并排列出，附每一项的来源页面和我们查阅的日子。我们每两周重新查一遍。
+
+没有你用的服务，或者有内容过时了？告诉我们。
+
+## 新的 Tilawah，新的指南
+
+[https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/new-guides/](https://tilawah-docs.aoneahsan.com/zh-Hans/whats-new/new-guides/)
+
+Tilawah 从头重写了，这些指南也一样。这里能读到什么，从哪里开始。每类读者都有自己的第一页。
+
+新的 Tilawah，新的指南
+2026年12月31日
+Tilawah 团队
+
+2026 年最后几个月，Tilawah 围绕一件事重新开始：老师为你的诵读所做的记录。这些指南就是为这个 Tilawah 写的。
+
+如果你在学习，从一周是怎么过的开始。如果你教学，开办你的学堂大约要半小时。家长有自己的一页。
+
+这里还有这些新内容：
+
+- 口述笔记：课后说说怎么样，Tilawah 写下来给你检查。
+
+- 遮住文字：凭记忆诵读时，阅读页可以把苏拉藏起来。
+
+- 你自己的工具：有 API、webhook，还能连接 AI 助手。
+
+- 你学校自己的名字：清真寺或学校可以把 Tilawah 当作自己的来运行。
+
+如果你一直在用其他服务，迁移到 Tilawah 会告诉你带上什么、每样放到哪里。

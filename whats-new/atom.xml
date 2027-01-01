@@ -2,17 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://tilawah-docs.aoneahsan.com/whats-new/</id>
     <title>What’s new in Tilawah</title>
-    <updated>2026-12-31T00:00:00.000Z</updated>
+    <updated>2027-01-01T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://tilawah-docs.aoneahsan.com/whats-new/"/>
     <subtitle>What has changed in Tilawah and in these guides, newest first.</subtitle>
     <icon>https://tilawah-docs.aoneahsan.com/img/favicon.svg</icon>
     <entry>
+        <title type="html"><![CDATA[Tilawah speaks ten languages]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/whats-new/ten-languages/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/whats-new/ten-languages/"/>
+        <updated>2027-01-01T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The app, its emails and these guides can be read in ten languages, from Urdu and Arabic to Japanese. Where to change yours, and what stays as it was.]]></summary>
+        <content type="html"><![CDATA[<p>You can now read Tilawah in English, 简体中文, हिन्दी, Español, العربية, Français, Português, Русский, 日本語 and اردو. That goes for the website, the app behind it, the emails we send and the guides here.</p>
+<!-- -->
+<ul>
+<li class="">Press the globe at the top of any page, or the language button at the bottom, and pick yours.</li>
+<li class="">Signed in, your choice is kept with your account: your other devices follow it, and so do your emails.</li>
+<li class="">Arabic and Urdu pages run from right to left.</li>
+<li class="">The Quran itself is unchanged: the same Arabic text on every page, in every language.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also">Also in this release<a href="https://tilawah-docs.aoneahsan.com/whats-new/ten-languages/#also" class="hash-link" aria-label="Direct link to Also in this release" title="Direct link to Also in this release" translate="no">​</a></h2>
+<p>If you use two-step sign-in on the web, a browser you trust is now remembered for 30 days. <a class="" href="https://tilawah-docs.aoneahsan.com/account/security/">How two-step sign-in works</a>.</p>
+<p>If a sentence reads oddly in your language, <a href="https://tilawah.aoneahsan.com/contact" target="_blank" rel="noopener" class="">tell us</a> which page it is on.</p>]]></content>
+        <author>
+            <name>The Tilawah team</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Three articles to begin the year]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/whats-new/first-articles/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/whats-new/first-articles/"/>
+        <updated>2027-01-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Tilawah blog has its first three articles, about the parts of hifz, a revision schedule that lasts, and how a child learns online with a teacher.]]></summary>
+        <content type="html"><![CDATA[<p>The blog on the main site has its first three articles. They're about learning the Quran, not about Tilawah, and you can use all of it with a teacher anywhere.</p>
+<!-- -->
+<ul>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/sabaq-sabqi-manzil" target="_blank" rel="noopener" class="">Sabaq, Sabqi and Manzil: the three parts of hifz</a>, with a sample week.</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/hifz-revision-schedule" target="_blank" rel="noopener" class="">A revision schedule that widens as it holds</a>, and what to do when a portion slips.</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/child-quran-online" target="_blank" rel="noopener" class="">How a child learns the Quran online with a teacher</a>, written for the parent in the next room.</li>
+</ul>
+<p>If you'd like the steps inside Tilawah instead, read <a class="" href="https://tilawah-docs.aoneahsan.com/learn/revision/">how revision works</a> or <a class="" href="https://tilawah-docs.aoneahsan.com/learn/family/">the page for parents</a>. New articles also arrive in <a href="https://tilawah.aoneahsan.com/feed" target="_blank" rel="noopener" class="">the main site's feed</a>.</p>]]></content>
+        <author>
+            <name>The Tilawah team</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Coming from another service?]]></title>
+        <id>https://tilawah-docs.aoneahsan.com/whats-new/moving-to-tilawah/</id>
+        <link href="https://tilawah-docs.aoneahsan.com/whats-new/moving-to-tilawah/"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[There's now a page for each of 24 other services, with what to copy before you leave, where it goes in Tilawah, and when you'd do better to stay there.]]></summary>
+        <content type="html"><![CDATA[<p>If you teach or learn somewhere else today, there's now a page about getting from there to here. Some of them say you'd do better to stay.</p>
+<!-- -->
+<p><a class="" href="https://tilawah-docs.aoneahsan.com/moving/">Moving to Tilawah</a> covers 24 services. Each page says what to copy first, what Tilawah takes over, and what it leaves alone. A few examples:</p>
+<ul>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/moving/tutorbird/">TutorBird</a> sends invoices and we don't, so many teachers will keep it for that.</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/moving/tarteel/">Tarteel</a> and a teacher do different jobs. The page has a week that uses both.</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/moving/riwaq-al-quran/">Riwaq Al Quran</a> can end in an ijazah. If you're close to yours, finish it first.</li>
+</ul>
+<p>Prices and features are <a href="https://tilawah.aoneahsan.com/compare" target="_blank" rel="noopener" class="">side by side on the main site</a>, with the page each one came from and the day we read it. We read them again every two weeks.</p>
+<p>Is your service missing, or is something out of date? <a href="https://tilawah.aoneahsan.com/contact" target="_blank" rel="noopener" class="">Tell us</a>.</p>]]></content>
+        <author>
+            <name>The Tilawah team</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[New guides, for a new Tilawah]]></title>
         <id>https://tilawah-docs.aoneahsan.com/whats-new/new-guides/</id>
         <link href="https://tilawah-docs.aoneahsan.com/whats-new/new-guides/"/>
         <updated>2026-12-31T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Tilawah has been written again from the start, and these guides with it. What you can read here, and where to begin.]]></summary>
+        <summary type="html"><![CDATA[Tilawah has been written again from the start, and these guides with it. What you can read here, and where to begin. A first page for each reader.]]></summary>
         <content type="html"><![CDATA[<p>Tilawah was begun again this autumn, around one thing: the record a teacher keeps of what you recite. These guides are for that Tilawah.</p>
 <!-- -->
 <p>If you're learning, start with <a class="" href="https://tilawah-docs.aoneahsan.com/learn/">how a week goes</a>. If you teach, <a class="" href="https://tilawah-docs.aoneahsan.com/teach/open-your-school/">open your school</a> takes about half an hour. Parents have <a class="" href="https://tilawah-docs.aoneahsan.com/learn/family/">a page of their own</a>.</p>

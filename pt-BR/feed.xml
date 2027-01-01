@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="/pt-BR/whats-new/rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <atom:link href="https://tilawah-docs.aoneahsan.com/pt-BR/feed.xml" rel="self" type="application/rss+xml"/>
+        <title>Novidades do Tilawah</title>
+        <link>https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/</link>
+        <description>O que mudou no Tilawah e nestes guias, começando pelo mais recente.</description>
+        <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>pt-BR</language>
+        <item>
+            <title><![CDATA[O Tilawah fala dez idiomas]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/ten-languages/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/ten-languages/</guid>
+            <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+            <description><![CDATA[O aplicativo, os e-mails e estes guias agora podem ser lidos em dez idiomas, do urdu e do árabe ao japonês. Onde trocar o seu e o que continua igual.]]></description>
+            <content:encoded><![CDATA[<p>Agora você pode ler o Tilawah em English, 简体中文, हिन्दी, Español, العربية, Français, Português, Русский, 日本語 e اردو. Isso vale para o site, o aplicativo, os e-mails que enviamos e estes guias.</p>
+<!-- -->
+<ul>
+<li class="">Toque no globo no alto de qualquer página, ou no botão de idioma no fim dela, e escolha o seu.</li>
+<li class="">Com a conta aberta, sua escolha fica guardada nela: seus outros aparelhos seguem, e seus e-mails também.</li>
+<li class="">As páginas em árabe e em urdu vão da direita para a esquerda.</li>
+<li class="">O Alcorão não muda: o mesmo texto árabe em cada página, em cada idioma.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="also">Também nesta versão<a href="https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/ten-languages/#also" class="hash-link" aria-label="Link direto para Também nesta versão" title="Link direto para Também nesta versão" translate="no">​</a></h2>
+<p>Se você usa a verificação em duas etapas na web, um navegador de confiança agora é lembrado por 30 dias. <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/account/security/">Como funciona a verificação em duas etapas</a>.</p>
+<p>Se uma frase soar estranha no seu idioma, <a href="https://tilawah.aoneahsan.com/pt-BR/contact" target="_blank" rel="noopener" class="">conte para nós</a> em que página ela está.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Três artigos para começar o ano]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/first-articles/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/first-articles/</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[O blog do Tilawah tem seus três primeiros artigos: as partes do hifz, um calendário de revisão que dura e como uma criança aprende on-line com um professor.]]></description>
+            <content:encoded><![CDATA[<p>O blog do site principal tem seus três primeiros artigos. Eles tratam de aprender o Alcorão, não do Tilawah, e você pode usar tudo com um professor de qualquer lugar.</p>
+<!-- -->
+<ul>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/sabaq-sabqi-manzil" target="_blank" rel="noopener" class="">Sabaq, Sabqi e Manzil: as três partes do hifz</a>, com uma semana de exemplo.</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/hifz-revision-schedule" target="_blank" rel="noopener" class="">Um calendário de revisão que se alarga à medida que firma</a>, e o que fazer quando um trecho escapa.</li>
+<li class=""><a href="https://tilawah.aoneahsan.com/blog/child-quran-online" target="_blank" rel="noopener" class="">Como uma criança aprende o Alcorão on-line com um professor</a>, escrito para quem está no cômodo ao lado.</li>
+</ul>
+<p>Se preferir os passos dentro do Tilawah, leia <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/learn/revision/">como funciona a revisão</a> ou <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/learn/family/">a página para responsáveis</a>. Os artigos novos também chegam pelo <a href="https://tilawah.aoneahsan.com/pt-BR/feed" target="_blank" rel="noopener" class="">feed do site principal</a>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Vem de outro serviço?]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/moving-to-tilawah/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/moving-to-tilawah/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Agora há uma página para cada um de outros 24 serviços, com o que copiar antes de sair, para onde vai no Tilawah e quando é melhor ficar lá.]]></description>
+            <content:encoded><![CDATA[<p>Se hoje você ensina ou aprende em outro lugar, agora há uma página sobre como vir de lá para cá. Algumas dizem que é melhor ficar.</p>
+<!-- -->
+<p><a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/moving/">Vir para o Tilawah</a> cobre 24 serviços. Cada página diz o que copiar primeiro, o que o Tilawah assume e o que deixa em paz. Alguns exemplos:</p>
+<ul>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/moving/tutorbird/">TutorBird</a> envia faturas e nós não, então muitos professores vão mantê-lo para isso.</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/moving/tarteel/">Tarteel</a> e um professor fazem trabalhos diferentes. A página tem uma semana que usa os dois.</li>
+<li class=""><a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/moving/riwaq-al-quran/">Riwaq Al Quran</a> pode terminar em uma ijazah. Se você está perto da sua, termine primeiro.</li>
+</ul>
+<p>Os preços e os recursos estão <a href="https://tilawah.aoneahsan.com/pt-BR/compare" target="_blank" rel="noopener" class="">lado a lado no site principal</a>, com a página de onde cada um veio e o dia em que a lemos. Nós as relemos a cada duas semanas.</p>
+<p>Falta o seu serviço, ou algo está desatualizado? <a href="https://tilawah.aoneahsan.com/pt-BR/contact" target="_blank" rel="noopener" class="">Conte para nós</a>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Guias novos, para um Tilawah novo]]></title>
+            <link>https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/new-guides/</link>
+            <guid>https://tilawah-docs.aoneahsan.com/pt-BR/whats-new/new-guides/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[O Tilawah foi escrito de novo desde o começo, e estes guias com ele. O que você pode ler aqui e por onde começar. Uma primeira página para cada leitor.]]></description>
+            <content:encoded><![CDATA[<p>O Tilawah recomeçou nos últimos meses de 2026 em torno de uma só coisa: o registro que um professor faz do que você recita. Estes guias são para esse Tilawah.</p>
+<!-- -->
+<p>Se você está aprendendo, comece por <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/learn/">como é uma semana</a>. Se ensina, <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/teach/open-your-school/">abrir sua escola</a> leva cerca de meia hora. Os responsáveis têm <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/learn/family/">uma página própria</a>.</p>
+<p>Também é novo aqui:</p>
+<ul>
+<li class=""><strong>Ditar suas notas.</strong> Depois de uma aula, diga como foi e o Tilawah <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/teach/session-notes/#talk">escreve para você conferir</a>.</li>
+<li class=""><strong>Cobrir as palavras.</strong> O leitor pode <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/learn/quran-reader/#cover">esconder uma surata enquanto você a recita</a> de memória.</li>
+<li class=""><strong>Suas próprias ferramentas.</strong> Há <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/developers/">uma API, webhooks e uma conexão para assistentes de IA</a>.</li>
+<li class=""><strong>O nome da sua escola.</strong> Uma mesquita ou escola pode <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/white-label/">usar o Tilawah como seu</a>.</li>
+</ul>
+<p>Se você usava outro serviço até agora, <a class="" href="https://tilawah-docs.aoneahsan.com/pt-BR/moving/">Vir para o Tilawah</a> diz o que trazer dele e para onde vai cada coisa.</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

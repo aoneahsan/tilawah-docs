@@ -1,0 +1,134 @@
+# Tilawahガイド
+
+> Tilawahで先生からクルアーンを学ぶ方法、教える方法、そしてご自分のツールをつなぐ方法。
+
+Tilawah: https://tilawah.aoneahsan.com/ja · https://tilawah.aoneahsan.com/llms.txt
+
+## ここから始める
+
+- [Tilawah、最初のレッスンから](https://tilawah-docs.aoneahsan.com/ja/): Tilawahとは何か、誰のためのものか、どこから始めるか。先生とクルアーンを学ぶ、お子さんのレッスンを見守る、教える、ご自分のツールをつなぐ。
+- [よくある質問](https://tilawah-docs.aoneahsan.com/ja/faq/): Tilawahの料金、お子さん、先生、タイムゾーン、修了証、スマートフォン、データについての短い答えです。それぞれ詳しいガイドへのリンクがあります。まずはここから。
+- [困ったとき](https://tilawah-docs.aoneahsan.com/ja/help/): セッションのリンク、マイク、録音、ログインがうまくいかないときに試すことと、Tilawahチームへの連絡方法。7日以内にお返事します。
+- [Tilawah を入手](https://tilawah-docs.aoneahsan.com/ja/apps/): Tilawahが今どこで動くか、スマートフォンやパソコンへの置き方、APIとガイドのある場所。Android、iPhone、パソコンそれぞれの手順付きです。
+- [Tilawahを作っている人](https://tilawah-docs.aoneahsan.com/ja/about-developer/): Tilawahを作っているのはAhsan MahmoodとZaionsです。始めた理由、クルアーンを学ぶ人にとってどんな場所でありたいか、そして各部分ができた日をまとめました。
+
+## 学ぶ
+
+- [先生と学ぶ](https://tilawah-docs.aoneahsan.com/ja/learn/): 学習者から見たTilawahの1週間です。予約とレッスン、そのあとのノート、宿題、復習まで。初めての方はここからどうぞ。
+- [先生を探す](https://tilawah-docs.aoneahsan.com/ja/learn/find-a-teacher/): 科目、言語、女性の先生か男性の先生かで絞り込み、無料体験レッスンを1回予約して、教え方を聞いてみましょう。先生に聞くとよいことも載せています。
+- [セッションに参加する、変更する、キャンセルする](https://tilawah-docs.aoneahsan.com/ja/learn/sessions/): ミーティングのリンクが出る場所、別の時間の頼み方、1回だけ、または毎週の予約をキャンセルする方法、ノートの場所。学習者と保護者の方へ。
+- [サバク、サブキー、マンズィル：復習のしくみ](https://tilawah-docs.aoneahsan.com/ja/learn/revision/): 覚えた範囲が1、3、7、14、30、90日後に戻ってくるしくみ、抜けたときにどうなるか、今日のリストの進め方。例も1つあります。
+- [クルアーンを読み、聞き、自分を試す](https://tilawah-docs.aoneahsan.com/ja/learn/quran-reader/): タジュウィードの色付きでウスマーニー書体の本文を読み、いくつかのアーヤを繰り返し再生し、言葉を隠して暗誦し、読んだ場所を残せます。スマートフォンでも使えます。
+- [先生に録音を送る](https://tilawah-docs.aoneahsan.com/ja/learn/recordings/): レッスンの合間に範囲を録音するか、スマートフォンからアップロードし、先生の答えをその秒の上で読みます。レッスンの代わりになるものではありません。
+- [宿題](https://tilawah-docs.aoneahsan.com/ja/learn/homework/): 宿題がどこに表示されるか、あなたのタイムゾーンでいつまでか、どう完了になるか。先生に見えるものと、遅れた宿題の見え方も説明します。
+- [録画講座、小テスト、修了証](https://tilawah-docs.aoneahsan.com/ja/learn/courses/): 録画講座に参加し、レッスンの横にノートを残し、小テストを好きなだけ受け、修了証が本物かどうかを確認する方法。参加は無料です。
+- [お子さんのレッスンを見守る](https://tilawah-docs.aoneahsan.com/ja/learn/family/): お子さんを追加し、先生に見せる範囲を決め、セッション、宿題、ヒフズを1ページで見守り、日曜日に短いレポートを受け取ります。お子さんが一人でログインすることはありません。
+- [リマインダーと通知](https://tilawah-docs.aoneahsan.com/ja/learn/reminders/): Tilawahがメールとサイトの受信箱で何をいつ知らせるか、それぞれを止める方法。日曜日のメールは、自分でオンにするまで届きません。
+
+## 教える
+
+- [Tilawahで教える](https://tilawah-docs.aoneahsan.com/ja/teach/): 先生のスタジオにあるもの。予約とノートから、ヒフズの評価、録音、講座、クラス、お知らせまで。それぞれ詳しいガイドへのリンク付きです。
+- [教室を開く](https://tilawah-docs.aoneahsan.com/ja/teach/open-your-school/): 一晩で、先生のプロフィール、毎週の時間、ミーティングのリンクを用意します。家族があなたを見つけ、無料体験を予約できるようになります。誰かの承認は必要ありません。
+- [予約とグループクラス](https://tilawah-docs.aoneahsan.com/ja/teach/bookings/): 申し込みを承諾する、別の時間を提案する、毎週の学習者を一時停止する、全員が同じ時間と同じリンクのクラスを開く。家族からの見え方も説明します。
+- [ノートを書く、または話す](https://tilawah-docs.aoneahsan.com/ja/teach/session-notes/): レッスンのあと、アーヤごとに定着かもう一度かを付け、宿題を出します。1分話せばTilawahが書き取り、あなたが確かめることもできます。家族が読みます。
+- [学習者と、その宿題と録音](https://tilawah-docs.aoneahsan.com/ja/teach/learners/): 復習の番の人を見る、レッスンの合間に宿題を出す、録音にちょうどその秒で答える、全員に1通送る。すべてスタジオから。
+- [講座を録画し、小テストを付ける](https://tilawah-docs.aoneahsan.com/ja/teach/courses/): 毎週繰り返している説明を、動画、録音、資料の講座にします。最後に小テスト、修了したら修了証も。手順を追って説明します。
+- [先生のプラン](https://tilawah-docs.aoneahsan.com/ja/teach/plans/): Free、Pro、Teamで使える量、Wiseの送金での払い方、先生が何人もいる教室のしくみ、期間が終わるとどうなるか。
+
+## アカウント
+
+- [アカウント](https://tilawah-docs.aoneahsan.com/ja/account/): Googleでログインし、Tilawahをホーム画面に置き、タイムゾーンと文字の大きさを決め、受け取るお知らせを選びます。それぞれ詳しいガイドへのリンク付きです。
+- [2段階認証](https://tilawah-docs.aoneahsan.com/ja/account/security/): Googleログインに、スマートフォンの6桁のコードを加えます。復旧コードを保管し、電話をなくしたときに戻る方法も。使うかどうかは自由ですが、おすすめです。
+- [カレンダー](https://tilawah-docs.aoneahsan.com/ja/account/calendar/): 専用のリンク1つで、TilawahのセッションをGoogle Calendar、Apple Calendar、Outlookに表示できます。内容は自動で新しくなり、リンクはいつでも作り直せます。
+- [アカウントやお子さんのプロフィールを削除する](https://tilawah-docs.aoneahsan.com/ja/account/delete/): すべて、またはお子さん一人のプロフィールを削除する方法。すぐに消えるもの、30日以内に消えるもの、法律で残す必要のあるもの。ログインできなくても手続きできます。
+
+## 開発者向け
+
+- [自分のツールをつなぐ](https://tilawah-docs.aoneahsan.com/ja/developers/): TilawahのAPI、Webhook、アシスタント接続でできること、決して見せないもの、そして2分で自分で試せる最初のリクエスト。
+- [キーを作り、管理する](https://tilawah-docs.aoneahsan.com/ja/developers/keys/): 必要な権限だけのTilawah APIキーを作り、ログインから10分以内ならもう一度表示し、途切れなく更新し、または無効にします。
+- [APIのしくみ](https://tilawah-docs.aoneahsan.com/ja/developers/api/): Tilawah APIのどの部分にも共通する、アドレス、権限、ページ分け、安全な再試行、上限、エラーコード。始める前に一度読んでください。
+- [セッション](https://tilawah-docs.aoneahsan.com/ja/developers/api/sessions/): TilawahのセッションをAPIで読み、申し込み、時間を変え、キャンセルします。すべてのフィールドと絞り込み、呼び出しごとの例付きです。時刻はUTCです。
+- [空き時間](https://tilawah-docs.aoneahsan.com/ja/developers/api/open-times/): アカウントがすでに教わっている先生の、これから2週間の空き時間を探します。すべてのフィールドと絞り込み、呼び出しの例付きです。
+- [宿題](https://tilawah-docs.aoneahsan.com/ja/developers/api/homework/): アカウントの本人とお子さんに出された宿題を、Tilawah APIで読み、完了にします。すべてのフィールドと絞り込み、呼び出しごとの例付きです。
+- [先生のノート](https://tilawah-docs.aoneahsan.com/ja/developers/api/teacher-notes/): セッションのあとに先生が送ったノートを、Tilawah APIで読みます。すべてのフィールドと絞り込み、決して含まれないもの、呼び出しの例付きです。
+- [復習](https://tilawah-docs.aoneahsan.com/ja/developers/api/revision/): 覚えた範囲のうち、どれをどの日に復習するかを、Tilawah APIで読みます。すべてのフィールドと絞り込み、呼び出しの例付きです。
+- [読誦の記録](https://tilawah-docs.aoneahsan.com/ja/developers/api/recitations/): 先生が聞いた範囲、もう一度のところ、次に出された範囲を、Tilawah APIで読みます。すべてのフィールドと絞り込み、呼び出しの例付きです。
+- [Webhooks](https://tilawah-docs.aoneahsan.com/ja/developers/webhooks/): セッションの予約、宿題、範囲の合格を、Tilawahからご自分のシステムへ知らせます。どのメッセージも本当に私たちからのものか、確かめる方法も説明します。
+- [Claude、ChatGPT、Claude Code、Cursorをつなぐ](https://tilawah-docs.aoneahsan.com/ja/developers/assistants/): AIアシスタントにレッスン、宿題、復習を調べてもらいます。できることはあなたが選び、いつでも止められます。4つとも同じアドレスで使えます。
+
+## ホワイトラベル
+
+- [自分の教室の名前でTilawahを使う](https://tilawah-docs.aoneahsan.com/ja/white-label/): Tilawahのホワイトラベルライセンスでモスクや学校が得るもの、私たちが準備すること、用意していただくもの、製品の買い取りとの違い。
+- [自分のTilawahを準備する](https://tilawah-docs.aoneahsan.com/ja/white-label/setting-up/): ホワイトラベルのTilawahのために送っていただくもの、ドメインのつなぎ方、公開前に確かめること、誰が何をするか。短い4つの手順です。
+- [アップデートと更新](https://tilawah-docs.aoneahsan.com/ja/white-label/updates/): ホワイトラベルのTilawahのアップデートに含まれるもの、続く期間、延長の方法、延長しないとどうなるか。サイトそのものは動き続けます。
+- [ライセンスを確かめる](https://tilawah-docs.aoneahsan.com/ja/white-label/verify/): 学校のTilawahがライセンスを受けているかを誰でも確かめる方法、それぞれの答えの意味、そして「このライセンスは有効ではありません」が家族に伝えること。
+- [ホワイトラベルの質問](https://tilawah-docs.aoneahsan.com/ja/white-label/questions/): データ、ほかのライセンス先、今の学習者の移行、月謝の受け取り、ホワイトラベルのTilawahをやめるとき。学校からの質問に答えます。見つからなければ書いてください。
+
+## Tilawahへの移行
+
+- [ほかのサービスからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/): 今のサービスから写しておくもの、ヒフズ、予約、学習者をTilawahに入れる方法、24のサービスそれぞれのページ。残していくものも書きました。
+- [TutorBirdからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/tutorbird/): 請求書はTutorBirdか表計算ソフトに残し、クルアーンのレッスン、毎週の時間、ヒフズの記録をTilawahへ移します。進める順番も書きました。
+- [TeachworksからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/teachworks/): 一対一のクルアーンのレッスンを、TeachworksからTilawahへ。まず毎週の時間、次に家族、それからヒフズの記録。Teachworksに残すものも。
+- [TutorCruncherからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/tutorcruncher/): クルアーンの先生がTutorCruncherからTilawahに移るときに手放すものと、通話、時間、記録の準備のしかた。順を追って。
+- [WiseからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/wise/): 個別指導プラットフォームのWiseからTilawahへ。付属のZoomの部屋の代わりを用意し、必要な録画を写し、1週間で学習者を移します。手順付きです。
+- [ClasscardからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/classcard/): Classcardを使っているクルアーンの先生へ。Tilawahが代わりになるところ、ならないところ、グループクラスと学習者の移し方を、小さな手順で。
+- [Teach 'n GoからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/teach-n-go/): 小さなオンラインのクルアーン教室を、Teach 'n GoからTilawahへ。保存するもの、家族のログイン方法、保護者ポータルの代わりになるもの。短い手順で。
+- [DreamClassからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/dreamclass/): DreamClassは学校の事務を、Tilawahは読誦を受け持ちます。マドラサがヒフズにTilawahを使い、事務はそのまま残す方法を、順を追って。
+- [Oases OnlineからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/oases-online/): 学習センターのシステムを離れるクルアーンの先生へ。Oasesから書き出すもの、Tilawahが代わりになるもの、事務に残るものを、順を追って。
+- [SabaqからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/sabaq/): Sabaqアプリのサバク、サブキー、マンズィルを、範囲ごとにTilawahへ移します。レッスンや予約の機能が必要かどうかの見分け方も。順を追って。
+- [QuranRecordからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/quranrecord/): QuranRecordは無料で、アーヤごとに印を付けます。学校が使い続けたほうがよい場合と、オンラインの先生が記録をTilawahに移す方法。短い5つの手順です。
+- [MuntazimからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/muntazim/): イスラーム学校の事務とクルアーンの先生では、必要な道具が違います。Muntazimに残すものと、その隣にオンラインのヒフズを置く方法を、4つの手順で。
+- [SchoolCuesからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/schoolcues/): SchoolCuesは年払いです。Tilawahに移る時期の決め方、保存しておくもの、そのままのほうがよい小さな学校について。手順は順番どおりに。
+- [QutorからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/qutor/): Qutorのクレジットを使い切り、Tilawahで先生を探すか今の先生に来てもらい、最初のセッションからヒフズの記録を始めます。何が違って感じられるかも。
+- [TarteelとTilawahを一緒に使う](https://tilawah-docs.aoneahsan.com/ja/moving/tarteel/): 一人で読誦するときはTarteelが聞き、先生が聞いたことはTilawahが残します。2つのリストに追われずに両方使う方法。両方を使う1週間の例付きです。
+- [QuranlyとTilawahを一緒に使う](https://tilawah-docs.aoneahsan.com/ja/moving/quranly/): 毎日の読書はQuranlyで続け、Tilawahで先生と復習を加える。または、読誦計画を2分でこちらに移す。何が変わるかも書きました。
+- [Bayyinah TVとTilawahを一緒に使う](https://tilawah-docs.aoneahsan.com/ja/moving/bayyinah-tv/): 意味はBayyinah TVで学び、読誦はTilawahで先生に聞いてもらう。どちらもおろそかにせず1週間に収める方法です。ある晩の予定の例付き。
+- [eQuranSchoolからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/equranschool/): 月謝制の学校から、自分で選ぶ先生へ。eQuranSchoolからの切り替えの計画と、体験で聞くこと。短い5つの手順です。
+- [Quran for KidsからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/quran-for-kids/): 小さなお子さんがQuran for KidsからTilawahの先生に替わるときに。お子さんへの伝え方、先生に聞くこと、きょうだいの追加のしかた。
+- [Super MuslimからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/super-muslim/): Super Muslimから移る保護者にとって変わること。レッスンごとのノート、イスラーム学は別の場所で、先生は自分で選ぶ。手順付きです。
+- [Quran SheikhからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/quran-sheikh/): Quran Sheikhで毎日レッスンを受けている人も、時間が合えばTilawahで同じペースを続けられます。確かめ方、替え方、ヒフズの記録の残し方。
+- [Tarteele QuranからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/tarteele-quran/): アカデミーのTarteele Quranを離れ、Tilawahで自分の選んだ先生に替わる方法。やめる前にヒフズのプログラムについて聞いておくことも。短い手順で。
+- [Noor AcademyからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/noor-academy/): Noor Academyは、クルアーンのほかにイスラーム学とアラビア語も教えています。読誦だけをTilawahに移し、残りはそのままにする方法を、短い4つの手順で。
+- [Al-KunuzからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/al-kunuz/): Al-Kunuzのあと、Tilawahでアラビア語を話すクルアーンの先生を探し、長めのレッスンを相談し、ムスハフの進み具合も持ってきます。手順は少しだけです。
+- [Riwaq Al QuranからTilawahへ](https://tilawah-docs.aoneahsan.com/ja/moving/riwaq-al-quran/): Riwaq Al Quranでイジャーザを目指していますか。まず最後まで進んでください。ほかの方には、時間、レポート、録画の締めくくり方と、ここでの始め方を。
+
+## Zaions のほかの製品
+
+- [Zaions のほかの製品](https://tilawah-docs.aoneahsan.com/ja/ecosystem/): Ahsan MahmoodとZaionsがTilawahのほかに作っているアプリ、パッケージ、ツール。何のためのもので、どこで動くかを紹介します。それぞれに専用のページがあります。
+- [Rent Party](https://tilawah-docs.aoneahsan.com/ja/ecosystem/rentparty/): 待っていてくれるボードゲームを。Rent Partyでは通りを買って家賃を集めます。誰かが寝る時間になったら止めて、何日か後に最後まで遊べます。
+- [LifeWell](https://tilawah-docs.aoneahsan.com/ja/ecosystem/lifewell/): その人自身のページに。LifeWellでは大切な人それぞれにページがあり、ノートと写真がその人のその日の下に残ります。
+- [Native Update](https://tilawah-docs.aoneahsan.com/ja/ecosystem/native-update/): 変えた部分を、署名付きの更新として送ります。Native Updateが、インストール済みのアプリに届けます。念のため、最初は少人数から。
+- [Ahsan Mahmood](https://tilawah-docs.aoneahsan.com/ja/ecosystem/aoneahsan-portfolio/): はい。Ahsan Mahmoodはラホールのフルスタック開発者で、世界中から仕事を受けています。ウェブアプリ、Androidアプリ、拡張機能を、データベースから画面まで。
+- [LabFlow](https://tilawah-docs.aoneahsan.com/ja/ecosystem/labflow/): 誰が何を承認したかの記録です。LabFlowは患者の検体を依頼から結果まで追い、どの結果も出す前にもう一人が承認します。
+- [Video Controls Plus](https://tilawah-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/): 速度を落として、再生しながら書きましょう。Video Controls Plusでは、どのノートも動画のどの瞬間のものかを覚えています。ブラウザーの拡張機能です。
+- [ZTools](https://tilawah-docs.aoneahsan.com/ja/ecosystem/ztools/): 変換しましょう。ZToolsには500を超える小さなツールが集まっていて、変換や整形のツールもあります。違う形式のファイルで困っている先生に。
+- [windowsweep](https://tilawah-docs.aoneahsan.com/ja/ecosystem/windowsweep/): 多くはキャッシュと、更新の残りです。windowsweepはそれを見つけ、触れる前にすべてのパスを示します。お試し実行は全部見せるだけで、何も消しません。
+- [AchatAI](https://tilawah-docs.aoneahsan.com/ja/ecosystem/achat/): AchatAIならできます。ユーザー名、リンク、QRコードで見つけてもらえて、電話番号は誰にも見えません。レッスンの外で、家族や友人と話すときに。
+- [ClearHire](https://tilawah-docs.aoneahsan.com/ja/ecosystem/clearhire/): 日付を確かめることで。ClearHireは以前の勤め先に、そこで働いていたか、どの役職で、いつだったかを尋ね、答えをその行の横に表示します。
+- [NetCage](https://tilawah-docs.aoneahsan.com/ja/ecosystem/netcage/): その1時間だけ、通信を止めます。NetCageはAndroidアプリ1つだけにそれを行い、通話と地図には触れません。じゃまされずに1時間読むために。
+- [HabitForge](https://tilawah-docs.aoneahsan.com/ja/ecosystem/habitforge/): ロープの中に。HabitForgeでは、記録するたびにロープが太くなり、止まったところはほつれても切れません。毎晩1ページに戻ってきたい人に。
+- [Empora](https://tilawah-docs.aoneahsan.com/ja/ecosystem/empora/): Emporaなら1つです。WooCommerceのお店のための単独のWordPressプラグインで、中に小さなモジュールがたくさんあります。使うものだけオンにして、残りはオフのままに。
+- [Trizlink](https://tilawah-docs.aoneahsan.com/ja/ecosystem/trizlink/): 短くして、QRコードを印刷します。Trizlinkでは最後の言葉を自分で選べるので、手で入力してもらうこともできます。行き先は後から変えられます。
+- [CallVault](https://tilawah-docs.aoneahsan.com/ja/ecosystem/callvault/): 自分が通話の当事者なら、できます。先に相手に伝えることを求めている地域も多くあります。CallVaultは、Androidスマートフォンで自分の通話を録音します。
+- [PregnancyPal](https://tilawah-docs.aoneahsan.com/ja/ecosystem/pregnancypal/): PregnancyPalなら、1つの記録に残せます。健診、薬、胎動、そして後には授乳。始まる前から、産後しばらくまで。パートナーに見せるものは、あなたが選びます。
+- [macleanup](https://tilawah-docs.aoneahsan.com/ja/ecosystem/macleanup/): macleanupなら、先に読めます。作業は番号付きの28の部分に分かれ、それぞれ何を消すかが書いてあります。お試し実行では何も消えません。
+- [linux-cleanup](https://tilawah-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/): 消す前に見ることです。linux-cleanupは削除できるキャッシュを一覧にします。スキャンだけでは何も消えません。ディスクがいつもいっぱいになる、古い勉強用パソコンに。
+- [Waylock](https://tilawah-docs.aoneahsan.com/ja/ecosystem/waylock/): Waylockは1日の行き先を順番に並べ、道順をGoogle Mapsで開きます。イードの朝に6軒まわる日や、行く場所の多すぎる日に。
+- [Capacitor Auth Manager](https://tilawah-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/): ウェブ、Android、iOSに対応した1つのパッケージで。Capacitor Auth Managerなら、3つとも同じ呼び出しで済みます。ご自分のアプリで無料で使えます。
+- [Eat This](https://tilawah-docs.aoneahsan.com/ja/ecosystem/eatthis/): Eat Thisに聞いてみてください。遅い時間、疲れている、鉄分が足りないなど、今の状態に合う食べものを答えます。レッスンの1時間前に、お腹をすかせて帰ってきた日に。
+- [LearnQuest](https://tilawah-docs.aoneahsan.com/ja/ecosystem/learnquest/): LearnQuestで、数、言葉、理科、図工、プログラミングを。クエストは短い区切りでできた道のりで、1歳から15歳の子どもに向いています。どの問題も、読むだけでなく聞くこともできます。
+- [SlackVault](https://tilawah-docs.aoneahsan.com/ja/ecosystem/slackvault/): はい、自分たちの持つ写しとして。SlackVaultは、チャンネルをスレッドやリアクションごと、学校のFirebaseプロジェクトに保存します。読み取るだけです。
+- [SMS App](https://tilawah-docs.aoneahsan.com/ja/ecosystem/smsapp/): SMSで。SMS Appは、お使いのAndroidスマートフォンから、リストにあるパキスタンの携帯番号すべてに1つのメッセージを送ります。許可するまで、何も送られません。
+- [Strata Storage](https://tilawah-docs.aoneahsan.com/ja/ecosystem/strata-storage/): Strata Storageで。どの開発者でも使えるパッケージです。1つのAPIで、設定を端末に残します。Tilawahもこれで、文字の大きさとテーマを覚えています。
+
+## 新しいこと
+
+- [Tilawahが10の言語に対応しました](https://tilawah-docs.aoneahsan.com/ja/whats-new/ten-languages/): アプリ、メール、このガイドを、ウルドゥー語やアラビア語から日本語まで、10の言語で読めるようになりました。言語の変え方と、変わらないもの。
+- [年の初めの3つの記事](https://tilawah-docs.aoneahsan.com/ja/whats-new/first-articles/): Tilawahブログに最初の3つの記事が出ました。ヒフズの3つの部分、長く続く復習の予定、お子さんがオンラインで先生に学ぶ様子についてです。
+- [ほかのサービスから来ますか？](https://tilawah-docs.aoneahsan.com/ja/whats-new/moving-to-tilawah/): 24のサービスそれぞれにページができました。離れる前に写しておくもの、Tilawahのどこに入るか、そしてそのままのほうがよい場合について。
+- [新しいTilawahに、新しいガイド](https://tilawah-docs.aoneahsan.com/ja/whats-new/new-guides/): Tilawahは最初から書き直され、このガイドも一緒に新しくなりました。ここで読めるものと、どこから始めるか。読む人ごとの最初のページです。
+
+## プログラム向け
+
+- [openapi.json](https://tilawah-docs.aoneahsan.com/openapi.json): 機械が読むためのAPIの説明
+- [llms-full.txt](https://tilawah-docs.aoneahsan.com/ja/llms-full.txt): 上のすべてのページを1つのファイルに

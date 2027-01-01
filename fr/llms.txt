@@ -1,0 +1,134 @@
+# Guides de Tilawah
+
+> Comment apprendre le Coran avec un enseignant sur Tilawah, comment y enseigner et comment connecter vos propres outils.
+
+Tilawah: https://tilawah.aoneahsan.com/fr · https://tilawah.aoneahsan.com/llms.txt
+
+## Commencez ici
+
+- [Tilawah, dès la première leçon](https://tilawah-docs.aoneahsan.com/fr/): Ce qu’est Tilawah, à qui il s’adresse et par où commencer : apprendre le Coran avec un enseignant, suivre les leçons d’un enfant, enseigner ou connecter vos outils.
+- [Les questions qu’on nous pose](https://tilawah-docs.aoneahsan.com/fr/faq/): Des réponses courtes sur le prix, les enfants, les enseignants, les fuseaux horaires, les certificats, les téléphones et les données, avec un lien vers le guide complet.
+- [Obtenir de l’aide](https://tilawah-docs.aoneahsan.com/fr/help/): Que faire quand le lien d’une séance, un micro, un enregistrement ou la connexion ne marche pas, et comment écrire à l’équipe. Nous répondons en sept jours au plus.
+- [Obtenir Tilawah](https://tilawah-docs.aoneahsan.com/fr/apps/): Où Tilawah fonctionne aujourd’hui, comment le mettre sur un téléphone ou un ordinateur, et où se trouvent son API et ses guides. Étapes pour Android, iPhone et ordinateur.
+- [Qui fait Tilawah](https://tilawah-docs.aoneahsan.com/fr/about-developer/): Tilawah est fait par Ahsan Mahmood et Zaions. Pourquoi il l’a commencé, ce qu’il veut en faire pour ceux qui apprennent le Coran, et les dates de chaque étape.
+
+## Apprendre
+
+- [Apprendre avec un enseignant](https://tilawah-docs.aoneahsan.com/fr/learn/): Une semaine sur Tilawah du côté de l’apprenant, de la réservation et de la leçon aux notes, aux devoirs et à la révision. Commencez ici si c’est votre première fois.
+- [Trouvez un enseignant](https://tilawah-docs.aoneahsan.com/fr/learn/find-a-teacher/): Filtrez les enseignants par matière, langue et femme ou homme, puis réservez une leçon d’essai gratuite pour entendre comment ils enseignent. Avec les questions à poser.
+- [Rejoindre, déplacer ou annuler une séance](https://tilawah-docs.aoneahsan.com/fr/learn/sessions/): Où apparaît le lien de la réunion, comment demander une autre heure, comment annuler une leçon ou un horaire hebdomadaire, et où sont les notes. Pour apprenants et familles.
+- [Sabaq, Sabqi et Manzil : comment marche la révision](https://tilawah-docs.aoneahsan.com/fr/learn/revision/): Comment Tilawah ramène ce que vous avez mémorisé après 1, 3, 7, 14, 30 et 90 jours, ce qui se passe quand quelque chose échappe et comment faire la liste du jour.
+- [Lire, écouter et se tester dans le lecteur du Coran](https://tilawah-docs.aoneahsan.com/fr/learn/quran-reader/): Lisez le texte uthmani avec les couleurs du tajwid, répétez quelques versets, cachez les mots pour réciter de mémoire et gardez votre place. Marche sur un téléphone.
+- [Envoyez un enregistrement à votre enseignant](https://tilawah-docs.aoneahsan.com/fr/learn/recordings/): Enregistrez une portion entre les leçons ou envoyez-en une depuis votre téléphone, et lisez la réponse de votre enseignant à la seconde concernée. Jamais à la place d’une leçon.
+- [Devoirs](https://tilawah-docs.aoneahsan.com/fr/learn/homework/): Où apparaissent les devoirs, quand ils sont à rendre dans votre fuseau horaire et comment ils sont marqués faits. Avec ce que voit votre enseignant et un devoir en retard.
+- [Cours enregistrés, quiz et certificats](https://tilawah-docs.aoneahsan.com/fr/learn/courses/): Suivez un cours enregistré, gardez vos notes à côté de chaque leçon, refaites le quiz autant que vous voulez et vérifiez si un certificat est vrai. C’est gratuit.
+- [Suivez les leçons de vos enfants](https://tilawah-docs.aoneahsan.com/fr/learn/family/): Ajoutez un enfant, choisissez ce que voit un enseignant, suivez séances, devoirs et hifz sur une page et recevez un court bilan le dimanche. Un enfant ne se connecte jamais seul.
+- [Rappels et notifications](https://tilawah-docs.aoneahsan.com/fr/learn/reminders/): Ce que Tilawah vous dit et quand, par e-mail et dans votre boîte sur le site, et comment couper chaque message. L’e-mail du dimanche reste coupé tant que vous ne l’activez pas.
+
+## Enseigner
+
+- [Enseigner sur Tilawah](https://tilawah-docs.aoneahsan.com/fr/teach/): Ce que contient l’espace d’un enseignant, des réservations et des notes à l’évaluation du hifz, aux enregistrements, aux cours, aux classes et aux annonces.
+- [Ouvrez votre école](https://tilawah-docs.aoneahsan.com/fr/teach/open-your-school/): Préparez un profil, des horaires et un lien de réunion en une soirée, pour que les familles vous trouvent et réservent un essai gratuit. Personne n’a à vous approuver.
+- [Réservations et classes](https://tilawah-docs.aoneahsan.com/fr/teach/bookings/): Acceptez une demande, proposez une autre heure, mettez un apprenant hebdomadaire en pause et ouvrez une classe avec une heure et un lien pour tous.
+- [Écrire les notes, ou les dire](https://tilawah-docs.aoneahsan.com/fr/teach/session-notes/): Notez chaque verset acquis ou à reprendre après une leçon, donnez un devoir, ou parlez une minute et laissez Tilawah l’écrire pour que vous vérifiiez.
+- [Vos apprenants, leurs devoirs et leurs enregistrements](https://tilawah-docs.aoneahsan.com/fr/teach/learners/): Voyez qui a une révision à faire, donnez des devoirs entre les leçons, répondez à un enregistrement à la seconde exacte et écrivez à tous, depuis votre espace.
+- [Enregistrez un cours et ajoutez un quiz](https://tilawah-docs.aoneahsan.com/fr/teach/courses/): Faites de ce que vous répétez chaque semaine un cours de vidéos, d’enregistrements et de fiches, avec un quiz à la fin et un certificat pour ceux qui terminent.
+- [Les formules pour enseignants](https://tilawah-docs.aoneahsan.com/fr/teach/plans/): Ce que permettent Free, Pro et Team, comment payer par virement Wise, comment marche une école à plusieurs enseignants et ce qui se passe à la fin de la période.
+
+## Votre compte
+
+- [Votre compte](https://tilawah-docs.aoneahsan.com/fr/account/): Connectez-vous avec Google, mettez Tilawah sur votre écran d’accueil, réglez votre fuseau horaire et la taille du texte, et choisissez ce qui vous parvient.
+- [Validation en deux étapes](https://tilawah-docs.aoneahsan.com/fr/account/security/): Ajoutez un code à six chiffres de votre téléphone à la connexion Google, gardez des codes de secours et revenez si vous perdez le téléphone. Facultatif, et utile.
+- [Votre agenda](https://tilawah-docs.aoneahsan.com/fr/account/calendar/): Affichez vos séances Tilawah dans Google Agenda, Calendrier d’Apple ou Outlook avec un lien privé qui se tient à jour. Créez-en un autre quand vous voulez.
+- [Supprimer votre compte ou le profil d’un enfant](https://tilawah-docs.aoneahsan.com/fr/account/delete/): Comment tout supprimer, ou le profil d’un seul enfant, ce qui part aussitôt, ce qui part en 30 jours et ce que la loi nous fait garder. Connecté ou non.
+
+## Développeurs
+
+- [Connectez vos propres outils](https://tilawah-docs.aoneahsan.com/fr/developers/): Ce que permettent l’API, les webhooks et la connexion aux assistants de Tilawah, ce qu’ils ne montrent jamais, et une première requête à faire en deux minutes.
+- [Créer une clé et en prendre soin](https://tilawah-docs.aoneahsan.com/fr/developers/keys/): Créez une clé d’API Tilawah avec les seules autorisations utiles, revoyez-la dans les dix minutes après la connexion, renouvelez-la sans coupure ou révoquez-la.
+- [Comment marche l’API](https://tilawah-docs.aoneahsan.com/fr/developers/api/): L’adresse, les autorisations, la pagination, les nouvelles tentatives sans risque, les limites et les erreurs communes à toute l’API de Tilawah. À lire avant de commencer.
+- [Séances](https://tilawah-docs.aoneahsan.com/fr/developers/api/sessions/): Lisez, demandez, déplacez et annulez des séances Tilawah avec l’API, avec chaque champ, chaque filtre et un exemple de chaque appel. Les heures sont en UTC.
+- [Heures libres](https://tilawah-docs.aoneahsan.com/fr/developers/api/open-times/): Trouvez des heures libres dans les deux semaines à venir avec les enseignants d’un compte. Avec chaque champ et chaque filtre, et un exemple de l’appel.
+- [Devoirs](https://tilawah-docs.aoneahsan.com/fr/developers/api/homework/): Lisez les devoirs d’un compte et de ses enfants, et marquez-les faits, avec l’API de Tilawah. Avec chaque champ et chaque filtre, et un exemple de chaque appel.
+- [Notes de l’enseignant](https://tilawah-docs.aoneahsan.com/fr/developers/api/teacher-notes/): Lisez les notes envoyées par un enseignant après chaque séance avec l’API de Tilawah. Chaque champ, chaque filtre, ce qui n’y est jamais et un exemple.
+- [Révision](https://tilawah-docs.aoneahsan.com/fr/developers/api/revision/): Lisez quelles portions mémorisées sont à réviser, et quel jour, avec l’API de Tilawah. Avec chaque champ et chaque filtre, et un exemple de l’appel.
+- [Récitations](https://tilawah-docs.aoneahsan.com/fr/developers/api/recitations/): Lisez les portions qu’un enseignant a entendues, ce qui est à reprendre et ce qui vient ensuite, avec l’API de Tilawah. Chaque champ, chaque filtre et un exemple.
+- [Webhooks](https://tilawah-docs.aoneahsan.com/fr/developers/webhooks/): Tilawah prévient votre système quand une séance est réservée, un devoir donné ou une portion acquise, et vous vérifiez que chaque message vient bien de nous.
+- [Connecter Claude, ChatGPT, Claude Code ou Cursor](https://tilawah-docs.aoneahsan.com/fr/developers/assistants/): Laissez un assistant IA consulter vos leçons, vos devoirs et votre révision, choisissez ce qu’il peut faire et arrêtez-le quand vous voulez. Une même adresse pour les quatre.
+
+## Marque blanche
+
+- [Tilawah au nom de votre école](https://tilawah-docs.aoneahsan.com/fr/white-label/): Ce qu’une licence en marque blanche de Tilawah donne à une mosquée ou une école, ce que nous préparons, ce que vous apportez, et la différence avec un rachat.
+- [Mettre en place votre propre Tilawah](https://tilawah-docs.aoneahsan.com/fr/white-label/setting-up/): Quoi nous envoyer pour un Tilawah en marque blanche, comment votre domaine est connecté, ce que vous vérifiez avant l’ouverture et qui fait quoi. En quatre étapes.
+- [Mises à jour et renouvellements](https://tilawah-docs.aoneahsan.com/fr/white-label/updates/): Ce que contient une mise à jour d’un Tilawah en marque blanche, combien de temps elles durent, comment les renouveler et ce qui se passe sinon. Le site, lui, continue.
+- [Vérifier une licence](https://tilawah-docs.aoneahsan.com/fr/white-label/verify/): Comment chacun peut vérifier si le Tilawah d’une école est sous licence, ce que veut dire chaque réponse et ce que dit aux familles « Cette licence n’est pas active ».
+- [Questions sur la marque blanche](https://tilawah-docs.aoneahsan.com/fr/white-label/questions/): Des réponses pour les écoles sur les données, les autres titulaires, l’arrivée des apprenants, les frais et le départ. Écrivez-nous si la vôtre manque.
+
+## Venir sur Tilawah
+
+- [Venir sur Tilawah depuis un autre service](https://tilawah-docs.aoneahsan.com/fr/moving/): Quoi copier du service que vous utilisez, comment le hifz, les réservations et les apprenants arrivent dans Tilawah, et une page pour chacun de 24 services.
+- [De TutorBird à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/tutorbird/): Gardez vos factures dans TutorBird ou un tableur, et amenez les leçons de Coran, les horaires et le hifz sur Tilawah. Avec l’ordre dans lequel le faire.
+- [De Teachworks à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/teachworks/): Amenez vos leçons individuelles de Coran de Teachworks à Tilawah : les horaires hebdomadaires d’abord, puis les familles, puis le hifz. Et ce qui reste dans Teachworks.
+- [De TutorCruncher à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/tutorcruncher/): Ce qu’un enseignant du Coran laisse derrière lui en passant de TutorCruncher à Tilawah, et comment préparer l’appel, les heures et le suivi. Pas à pas.
+- [De Wise à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/wise/): Quittez la plateforme de cours Wise pour Tilawah : remplacez la salle Zoom incluse, copiez les enregistrements utiles et amenez les apprenants en une semaine.
+- [De Classcard à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/classcard/): Pour un enseignant du Coran sur Classcard : ce que Tilawah remplace, ce qu’il ne remplace pas, et comment faire venir classes et apprenants. Par petites étapes.
+- [De Teach ’n Go à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/teach-n-go/): Amenez une petite classe de Coran en ligne de Teach ’n Go à Tilawah : quoi garder, comment les familles se connectent et ce qui remplace le portail des parents.
+- [De DreamClass à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/dreamclass/): DreamClass tient le bureau d’une école et Tilawah suit la récitation. Comment une madrasa peut utiliser Tilawah pour le hifz et garder son bureau où il est.
+- [D’Oases Online à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/oases-online/): Pour les enseignants du Coran qui quittent le système d’un centre de cours : quoi exporter d’Oases, ce que Tilawah remplace et ce qui reste au bureau. Pas à pas.
+- [De Sabaq à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/sabaq/): Amenez Sabaq, Sabqi et Manzil de l’appli Sabaq à Tilawah, portion par portion, et décidez s’il vous faut les leçons et les réservations. Pas à pas.
+- [De QuranRecord à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/quranrecord/): QuranRecord est gratuit et note chaque verset. Quand une école devrait le garder, et comment un enseignant en ligne amène le suivi sur Tilawah. En cinq étapes courtes.
+- [De Muntazim à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/muntazim/): Le bureau d’une école islamique et un enseignant du Coran n’ont pas besoin des mêmes outils. Ce que Muntazim continue de faire, et la place du hifz en ligne à côté.
+- [De SchoolCues à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/schoolcues/): SchoolCues se paie à l’année. Comment choisir le moment de venir sur Tilawah, quoi en garder et quelles petites écoles devraient rester. Avec les étapes dans l’ordre.
+- [De Qutor à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/qutor/): Utilisez vos crédits Qutor, trouvez un enseignant sur Tilawah ou amenez le vôtre, et commencez le suivi du hifz dès la première séance. Et ce qui vous semblera différent.
+- [Utiliser Tarteel et Tilawah ensemble](https://tilawah-docs.aoneahsan.com/fr/moving/tarteel/): Tarteel vous entend quand vous récitez seul, et Tilawah garde ce que votre enseignant a entendu. Comment utiliser les deux sans suivre deux listes. Avec une semaine type.
+- [Utiliser Quranly et Tilawah ensemble](https://tilawah-docs.aoneahsan.com/fr/moving/quranly/): Gardez votre lecture quotidienne dans Quranly et ajoutez un enseignant et la révision avec Tilawah, ou amenez votre plan de lecture en deux minutes. Et ce qui sera différent.
+- [Utiliser Bayyinah TV et Tilawah ensemble](https://tilawah-docs.aoneahsan.com/fr/moving/bayyinah-tv/): Étudiez le sens avec Bayyinah TV et récitez avec un enseignant sur Tilawah. Comment loger les deux dans une semaine sans négliger l’un ou l’autre. Avec une soirée type.
+- [D’eQuranSchool à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/equranschool/): D’une école avec des frais mensuels à un enseignant que vous choisissez : comment préparer le départ d’eQuranSchool et quoi demander à l’essai. En cinq étapes courtes.
+- [De Quran for Kids à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/quran-for-kids/): Aidez un jeune enfant à passer de Quran for Kids à un enseignant sur Tilawah : quoi lui dire, quoi demander et comment ajouter ses frères et sœurs.
+- [De Super Muslim à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/super-muslim/): Ce qui change pour un parent venant de Super Muslim : des notes après chaque leçon, les études islamiques ailleurs et un enseignant que vous choisissez vous-même.
+- [De Quran Sheikh à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/quran-sheikh/): Qui prend une leçon par jour avec Quran Sheikh peut garder ce rythme sur Tilawah si les heures conviennent. Comment vérifier, changer et garder le suivi du hifz.
+- [De Tarteele Quran à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/tarteele-quran/): Comment quitter l’académie Tarteele Quran pour un enseignant que vous choisissez sur Tilawah, et quoi demander sur son programme de hifz avant de partir.
+- [De Noor Academy à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/noor-academy/): Noor Academy enseigne les études islamiques et l’arabe à côté du Coran. Comment n’amener que la récitation sur Tilawah et garder le reste. En quatre étapes courtes.
+- [D’Al-Kunuz à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/al-kunuz/): Trouvez sur Tilawah un enseignant du Coran arabophone après Al-Kunuz, convenez de leçons plus longues et apportez votre place dans le mushaf. En quelques étapes.
+- [De Riwaq Al Quran à Tilawah](https://tilawah-docs.aoneahsan.com/fr/moving/riwaq-al-quran/): Vous préparez une ijazah à Riwaq Al Quran ? Finissez d’abord. Pour les autres, comment clore heures, bilans et enregistrements, et commencer ici.
+
+## D’autres produits Zaions
+
+- [D’autres produits Zaions](https://tilawah-docs.aoneahsan.com/fr/ecosystem/): Les autres applis, paquets et outils qu’Ahsan Mahmood et Zaions font à côté de Tilawah, à quoi sert chacun et où il fonctionne. Chacun a sa page ici.
+- [Rent Party](https://tilawah-docs.aoneahsan.com/fr/ecosystem/rentparty/): Un jeu de société qui vous attend. Dans Rent Party, vous achetez des rues et touchez des loyers, arrêtez quand quelqu’un doit aller au lit et finissez des jours plus tard.
+- [LifeWell](https://tilawah-docs.aoneahsan.com/fr/ecosystem/lifewell/): Sur une page à elle. LifeWell donne une page à chaque personne qui compte pour vous, et range notes et photos sous la bonne personne et le bon jour.
+- [Native Update](https://tilawah-docs.aoneahsan.com/fr/ecosystem/native-update/): Envoyez la partie modifiée en mise à jour signée. Native Update la livre aux copies déjà installées. Quelques personnes la reçoivent d’abord, par prudence.
+- [Ahsan Mahmood](https://tilawah-docs.aoneahsan.com/fr/ecosystem/aoneahsan-portfolio/): Oui. Ahsan Mahmood est développeur full-stack à Lahore et travaille pour des clients de partout. Applis web, applis Android et extensions, de la base de données à l’écran.
+- [LabFlow](https://tilawah-docs.aoneahsan.com/fr/ecosystem/labflow/): Une trace de qui a approuvé quoi. LabFlow suit l’échantillon d’un patient de la demande au résultat, et une seconde personne approuve chaque résultat avant son envoi.
+- [Video Controls Plus](https://tilawah-docs.aoneahsan.com/fr/ecosystem/video-controls-plus/): Ralentissez-le et écrivez pendant qu’il joue. Avec Video Controls Plus, chaque note retient le moment de la vidéo auquel elle appartient. C’est une extension de navigateur.
+- [ZTools](https://tilawah-docs.aoneahsan.com/fr/ecosystem/ztools/): Convertissez-la. ZTools réunit plus de 500 petits outils, dont des convertisseurs et des formateurs. Pour un enseignant dont le fichier est au mauvais format.
+- [windowsweep](https://tilawah-docs.aoneahsan.com/fr/ecosystem/windowsweep/): Surtout des caches et des restes de mises à jour. windowsweep les trouve et nomme chaque chemin avant d’y toucher. Un essai à blanc montre tout et n’enlève rien.
+- [AchatAI](https://tilawah-docs.aoneahsan.com/fr/ecosystem/achat/): Oui, dans AchatAI. On vous trouve par un nom d’utilisateur, un lien ou un code QR, et personne ne voit de numéro de téléphone. Pour la famille et les amis, hors des leçons.
+- [ClearHire](https://tilawah-docs.aoneahsan.com/fr/ecosystem/clearhire/): En confirmant les dates. ClearHire demande à un ancien employeur si vous y avez travaillé, à quel poste et quand, et montre la réponse à côté de cette ligne.
+- [NetCage](https://tilawah-docs.aoneahsan.com/fr/ecosystem/netcage/): Coupez-lui Internet pour une heure. NetCage le fait pour une seule appli Android et laisse tranquilles les appels et les cartes. Pour une heure de lecture sans interruption.
+- [HabitForge](https://tilawah-docs.aoneahsan.com/fr/ecosystem/habitforge/): Dans une corde. Chaque pointage dans HabitForge l’épaissit, et là où vous vous êtes arrêté elle s’effiloche mais tient. Pour qui veut revenir à une page chaque soir.
+- [Empora](https://tilawah-docs.aoneahsan.com/fr/ecosystem/empora/): Avec Empora, une. C’est une seule extension WordPress pour les boutiques WooCommerce, avec beaucoup de petits modules. Activez ceux qui servent à la boutique et laissez les autres éteints.
+- [Trizlink](https://tilawah-docs.aoneahsan.com/fr/ecosystem/trizlink/): Raccourcissez-le et imprimez le code QR. Trizlink vous laisse choisir les mots de la fin, pour qu’on puisse aussi le taper. Vous pourrez changer plus tard où il mène.
+- [CallVault](https://tilawah-docs.aoneahsan.com/fr/ecosystem/callvault/): Si vous participez à l’appel, oui, et en bien des endroits vous devez d’abord prévenir l’autre personne. CallVault enregistre vos propres appels sur un téléphone Android.
+- [PregnancyPal](https://tilawah-docs.aoneahsan.com/fr/ecosystem/pregnancypal/): PregnancyPal garde tout dans un seul carnet : visites, médicaments, coups de pied et, plus tard, repas du bébé. D’avant le début à bien après. Vous choisissez ce que voit votre partenaire.
+- [macleanup](https://tilawah-docs.aoneahsan.com/fr/ecosystem/macleanup/): Avec macleanup, vous pouvez le lire avant. Le travail est divisé en 28 sections numérotées, et chacune dit ce qu’elle enlève. Un essai à blanc ne supprime rien.
+- [linux-cleanup](https://tilawah-docs.aoneahsan.com/fr/ecosystem/linux-cleanup/): Regardez avant de nettoyer. linux-cleanup liste les caches qu’il pourrait enlever, et l’analyse ne supprime jamais rien. Pour un vieil ordinateur d’étude au disque toujours plein.
+- [Waylock](https://tilawah-docs.aoneahsan.com/fr/ecosystem/waylock/): Waylock met dans l’ordre les arrêts de la journée et ouvre le trajet dans Google Maps. Pour six maisons un matin d’Aïd, ou tout autre jour avec trop d’adresses.
+- [Capacitor Auth Manager](https://tilawah-docs.aoneahsan.com/fr/ecosystem/capacitor-auth-manager/): Avec un seul paquet pour le web, Android et iOS. Capacitor Auth Manager donne à votre code les mêmes appels sur les trois. Il est gratuit dans votre propre appli.
+- [Eat This](https://tilawah-docs.aoneahsan.com/fr/ecosystem/eatthis/): Demandez à Eat This. Il répond avec des aliments pour le moment où vous êtes : tard, fatigué ou en manque de fer. Utile quand les enfants rentrent affamés avant une leçon.
+- [LearnQuest](https://tilawah-docs.aoneahsan.com/fr/ecosystem/learnquest/): Les nombres, les mots, les sciences, l'art et le code, avec LearnQuest. Ses quêtes sont des parcours de courtes étapes pour les enfants de 1 à 15 ans, et chaque question s'écoute aussi bien qu'elle se lit.
+- [SlackVault](https://tilawah-docs.aoneahsan.com/fr/ecosystem/slackvault/): Oui, sous forme d’une copie à vous. SlackVault enregistre les canaux avec leurs fils et leurs réactions dans un projet Firebase qui appartient à l’école. Il ne fait que lire.
+- [SMS App](https://tilawah-docs.aoneahsan.com/fr/ecosystem/smsapp/): Par SMS. SMS App envoie un message depuis votre téléphone Android à tous les numéros mobiles pakistanais de votre liste. Rien ne part avant votre accord.
+- [Strata Storage](https://tilawah-docs.aoneahsan.com/fr/ecosystem/strata-storage/): Avec Strata Storage, un paquet que tout développeur peut utiliser. Il garde les réglages sur l’appareil avec une seule API. Tilawah retient ainsi la taille de votre texte et votre thème.
+
+## Nouveautés
+
+- [Tilawah parle dix langues](https://tilawah-docs.aoneahsan.com/fr/whats-new/ten-languages/): L’application, ses e-mails et ces guides se lisent désormais en dix langues, de l’ourdou et l’arabe au japonais. Où changer la vôtre, et ce qui reste pareil.
+- [Trois articles pour commencer l’année](https://tilawah-docs.aoneahsan.com/fr/whats-new/first-articles/): Le blog de Tilawah a ses trois premiers articles : les parties du hifz, un calendrier de révision qui dure et comment un enfant apprend en ligne avec un enseignant.
+- [Vous venez d’un autre service ?](https://tilawah-docs.aoneahsan.com/fr/whats-new/moving-to-tilawah/): Il y a maintenant une page pour chacun de 24 autres services : quoi copier avant de partir, où cela va dans Tilawah, et quand il vaut mieux y rester.
+- [De nouveaux guides, pour un nouveau Tilawah](https://tilawah-docs.aoneahsan.com/fr/whats-new/new-guides/): Tilawah a été réécrit depuis le début, et ces guides avec lui. Ce que vous pouvez lire ici, et par où commencer. Une première page pour chaque lecteur.
+
+## Pour les programmes
+
+- [openapi.json](https://tilawah-docs.aoneahsan.com/openapi.json): l’API, décrite pour les machines
+- [llms-full.txt](https://tilawah-docs.aoneahsan.com/fr/llms-full.txt): toutes les pages ci-dessus en un seul fichier

@@ -1,0 +1,134 @@
+# أدلة Tilawah
+
+> كيف تتعلّم القرآن مع معلّم على Tilawah، وكيف تعلّم فيه، وكيف تربط أدواتك.
+
+Tilawah: https://tilawah.aoneahsan.com/ar · https://tilawah.aoneahsan.com/llms.txt
+
+## ابدأ هنا
+
+- [Tilawah من الدرس الأول](https://tilawah-docs.aoneahsan.com/ar/): ما هو Tilawah، ولمن هو، ومن أين تبدأ: تعلّم القرآن مع معلّم، أو متابعة دروس طفل، أو التعليم، أو ربط أدواتك.
+- [أسئلة يطرحها الناس](https://tilawah-docs.aoneahsan.com/ar/faq/): إجابات قصيرة عن التكلفة والأطفال والمعلّمين والمناطق الزمنية والشهادات والهواتف والبيانات في Tilawah، ومع كل إجابة رابط إلى الدليل الكامل.
+- [المساعدة](https://tilawah-docs.aoneahsan.com/ar/help/): ما الذي يمكن تجربته حين يتعطّل رابط الجلسة أو الميكروفون أو التسجيل أو الدخول، وكيف تكتب إلى فريق Tilawah. نرد خلال سبعة أيام.
+- [الحصول على Tilawah](https://tilawah-docs.aoneahsan.com/ar/apps/): أين يعمل Tilawah اليوم، وكيف تضعه على هاتف أو حاسوب، وأين تجد واجهة API والأدلة. مع الخطوات لأجهزة Android وiPhone والحاسوب.
+- [من يصنع Tilawah](https://tilawah-docs.aoneahsan.com/ar/about-developer/): يصنع Ahsan Mahmood وشركة Zaions منصة Tilawah. لماذا بدأها، وما الذي يريده منها لمن يتعلّمون القرآن، وفي أي الأيام صُنعت أجزاؤها.
+
+## التعلّم
+
+- [التعلّم مع معلّم](https://tilawah-docs.aoneahsan.com/ar/learn/): أسبوع على Tilawah من جهة المتعلّم، من الحجز والدرس إلى الملاحظات والواجب والمراجعة بعده. ابدأ من هنا إن كنت جديدًا.
+- [العثور على معلّم](https://tilawah-docs.aoneahsan.com/ar/learn/find-a-teacher/): صفِّ المعلّمين حسب المادة واللغة وما إذا كان معلّمًا أو معلّمة، ثم احجز درسًا تجريبيًا مجانيًا لتسمع كيف يعلّم. ومعها ما يُسأل عنه.
+- [الانضمام إلى جلسة أو نقلها أو إلغاؤها](https://tilawah-docs.aoneahsan.com/ar/learn/sessions/): أين يظهر رابط الاجتماع، وكيف تطلب موعدًا آخر، وكيف تلغي درسًا أو موعدًا أسبوعيًا، وأين الملاحظات. للمتعلّمين وأولياء الأمور.
+- [الحفظ الجديد والمراجعة القريبة والبعيدة: كيف تعمل المراجعة](https://tilawah-docs.aoneahsan.com/ar/learn/revision/): كيف يعيد Tilawah ما حفظته بعد 1 و3 و7 و14 و30 و90 يومًا، وماذا يحدث حين يتفلّت مقطع، وكيف تُنجز قائمة اليوم. مع مثال.
+- [القراءة والاستماع واختبار النفس في صفحة القرآن](https://tilawah-docs.aoneahsan.com/ar/learn/quran-reader/): اقرأ النص العثماني بألوان التجويد، وكرّر بضع آيات، وغطِّ الكلمات لتسمّع من حفظك، واحفظ موضعك. وتعمل على الهاتف.
+- [إرسال تسجيل إلى معلّمك](https://tilawah-docs.aoneahsan.com/ar/learn/recordings/): سجّل مقطعًا بين الدروس أو ارفعه من هاتفك، واقرأ رد معلّمك عند الثانية التي يخصّها. ولا يُغني ذلك عن الدرس.
+- [الواجب](https://tilawah-docs.aoneahsan.com/ar/learn/homework/): أين يظهر الواجب، ومتى موعد تسليمه بمنطقتك الزمنية، وكيف يُعلَّم منجزًا. ومعه ما يراه معلّمك وكيف يبدو الواجب المتأخر.
+- [الدورات المسجّلة والاختبارات والشهادات](https://tilawah-docs.aoneahsan.com/ar/learn/courses/): انضم إلى دورة مسجّلة، واكتب ملاحظاتك بجانب كل درس، وأعد الاختبار ما شئت، وتحقق من صحة أي شهادة. الانضمام مجاني.
+- [متابعة دروس أطفالك](https://tilawah-docs.aoneahsan.com/ar/learn/family/): أضف طفلًا، وقرّر ما يراه المعلّم، وتابع الجلسات والواجبات والحفظ في صفحة واحدة، واستلم تقريرًا قصيرًا كل أحد. لا يسجّل الطفل الدخول وحده أبدًا.
+- [التذكيرات والإشعارات](https://tilawah-docs.aoneahsan.com/ar/learn/reminders/): ما الذي يخبرك به Tilawah ومتى، بالبريد وفي صندوق الوارد على الموقع، وكيف توقف كلًا منها. ورسالة الأحد متوقفة حتى تطلبها.
+
+## التعليم
+
+- [التعليم على Tilawah](https://tilawah-docs.aoneahsan.com/ar/teach/): ما الذي في مساحة المعلّم، من الحجوزات والملاحظات إلى تقييم الحفظ والتسجيلات والدورات والحصص والإعلانات. مع رابط إلى كل دليل أطول.
+- [فتح مدرستك](https://tilawah-docs.aoneahsan.com/ar/teach/open-your-school/): جهّز ملف المعلّم وساعات الأسبوع ورابط الاجتماع في أمسية واحدة، لتجدك العائلات وتحجز تجربة مجانية. ولا يلزم أن يوافق عليك أحد.
+- [الحجوزات والحصص الجماعية](https://tilawah-docs.aoneahsan.com/ar/teach/bookings/): اقبل طلبًا، أو اقترح موعدًا آخر، أو أوقف متعلّمًا أسبوعيًا مؤقتًا، أو افتح حصة بموعد واحد ورابط واحد للجميع. ومعه ما تراه كل عائلة.
+- [كتابة الملاحظات أو قولها](https://tilawah-docs.aoneahsan.com/ar/teach/session-notes/): علّم كل آية ثابتة أو تُعاد بعد الدرس، وأعطِ واجبًا، أو تحدّث دقيقة ودع Tilawah يكتب ذلك لتراجعه. وتقرؤها العائلات.
+- [متعلّموك وواجباتهم وتسجيلاتهم](https://tilawah-docs.aoneahsan.com/ar/teach/learners/): اعرف من حان وقت مراجعته، وأعطِ واجبًا بين الدروس، وردّ على تسجيل عند الثانية نفسها، وأرسل ملاحظة واحدة إلى الجميع. كله من مساحتك.
+- [تسجيل دورة وإضافة اختبار](https://tilawah-docs.aoneahsan.com/ar/teach/courses/): حوّل ما تكرره كل أسبوع إلى دورة من فيديوهات وتسجيلات وأوراق، مع اختبار قصير في آخرها وشهادة لمن يتمّها. في خطوات.
+- [خطط للمعلّمين](https://tilawah-docs.aoneahsan.com/ar/teach/plans/): لكم تتسع Free وPro وTeam، وكيف تدفع بتحويل Wise، وكيف تعمل مدرسة فيها عدة معلّمين، وماذا يحدث حين تنتهي المدة.
+
+## حسابك
+
+- [حسابك](https://tilawah-docs.aoneahsan.com/ar/account/): سجّل الدخول بحساب Google، وضع Tilawah على الشاشة الرئيسية، وحدّد المنطقة الزمنية وحجم النص، وقرّر ما الذي يصلك.
+- [الدخول بخطوتين](https://tilawah-docs.aoneahsan.com/ar/account/security/): أضف رمزًا من ستة أرقام من هاتفك إلى الدخول بحساب Google، واحتفظ برموز الاسترداد، واستعد الدخول إذا ضاع الهاتف. اختياري ويستحق.
+- [تقويمك](https://tilawah-docs.aoneahsan.com/ar/account/calendar/): اعرض جلسات Tilawah في تقويم Google أو تقويم Apple أو Outlook برابط خاص واحد يحدّث نفسه. ويمكن إنشاء رابط جديد في أي وقت.
+- [حذف حسابك أو ملف طفل](https://tilawah-docs.aoneahsan.com/ar/account/delete/): كيف تحذف كل شيء أو ملف طفل واحد، وما الذي يذهب فورًا، وما الذي يذهب خلال 30 يومًا، وما الذي يُلزمنا القانون بحفظه. بتسجيل دخول أو بدونه.
+
+## المطوّرون
+
+- [ربط أدواتك](https://tilawah-docs.aoneahsan.com/ar/developers/): ما الذي تتيحه واجهة API وwebhooks وربط المساعدين في Tilawah، وما الذي لا تعرضه أبدًا، وأول طلب تجرّبه بنفسك في دقيقتين.
+- [إنشاء مفتاح والعناية به](https://tilawah-docs.aoneahsan.com/ar/developers/keys/): أنشئ مفتاح Tilawah API بالصلاحيات اللازمة فقط، واعرضه من جديد خلال عشر دقائق من تسجيل الدخول، وجدّده دون انقطاع، أو أبطله.
+- [كيف تعمل واجهة API](https://tilawah-docs.aoneahsan.com/ar/developers/api/): العنوان والصلاحيات والصفحات وإعادة المحاولة الآمنة والحدود ورموز الأخطاء المشتركة بين كل موارد Tilawah API. تُقرأ مرة قبل البدء.
+- [الجلسات](https://tilawah-docs.aoneahsan.com/ar/developers/api/sessions/): قراءة جلسات Tilawah وطلبها ونقلها وإلغاؤها عبر الواجهة، مع كل حقل وعامل تصفية ومثال لكل طلب. الأوقات بتوقيت UTC.
+- [الأوقات المتاحة](https://tilawah-docs.aoneahsan.com/ar/developers/api/open-times/): العثور على أوقات متاحة في الأسبوعين القادمين لدى المعلّمين الذين يتعلّم معهم الحساب. مع كل حقل وعامل تصفية ومثال للطلب.
+- [الواجب](https://tilawah-docs.aoneahsan.com/ar/developers/api/homework/): قراءة واجبات الحساب وأطفاله وتعليمها منجزة عبر Tilawah API. مع كل حقل وعامل تصفية ومثال لكل طلب.
+- [ملاحظات المعلّم](https://tilawah-docs.aoneahsan.com/ar/developers/api/teacher-notes/): قراءة الملاحظات التي أرسلها المعلّم بعد كل جلسة عبر Tilawah API. مع كل حقل وعامل تصفية، وما لا يُدرج أبدًا، ومثال للطلب.
+- [المراجعة](https://tilawah-docs.aoneahsan.com/ar/developers/api/revision/): قراءة المقاطع المحفوظة التي حان وقت مراجعتها وفي أي يوم عبر Tilawah API. مع كل حقل وعامل تصفية ومثال للطلب.
+- [القراءات](https://tilawah-docs.aoneahsan.com/ar/developers/api/recitations/): قراءة المقاطع التي استمع إليها المعلّم وما يُعاد وما حُدّد بعدها عبر Tilawah API. مع كل حقل وعامل تصفية ومثال للطلب.
+- [Webhooks](https://tilawah-docs.aoneahsan.com/ar/developers/webhooks/): اجعل Tilawah يخبر نظامك حين تُحجز جلسة أو يُعطى واجب أو يُجتاز مقطع، وتأكد أن كل رسالة منا حقًا.
+- [ربط Claude أو ChatGPT أو Claude Code أو Cursor](https://tilawah-docs.aoneahsan.com/ar/developers/assistants/): دع مساعد ذكاء اصطناعي يطّلع على دروسك وواجباتك ومراجعتك، وقرّر ما المسموح له، وأوقفه متى شئت. عنوان واحد يصلح للأربعة.
+
+## العلامة البيضاء
+
+- [Tilawah باسم مدرستك](https://tilawah-docs.aoneahsan.com/ar/white-label/): ما الذي يمنحه ترخيص العلامة الخاصة من Tilawah لمسجد أو مدرسة، وما الذي نجهّزه نحن، وما الذي تحضره أنت، وبم يختلف عن شراء المنتج.
+- [تجهيز Tilawah الخاص بك](https://tilawah-docs.aoneahsan.com/ar/white-label/setting-up/): ما الذي ترسله إلينا من أجل Tilawah بعلامة خاصة، وكيف يُربط نطاقك، وما الذي تراجعه قبل الافتتاح، ومن يقوم بكل جزء. في أربع خطوات قصيرة.
+- [التحديثات والتجديد](https://tilawah-docs.aoneahsan.com/ar/white-label/updates/): ما الذي يتضمنه تحديث Tilawah بعلامة خاصة، وكم تدوم التحديثات، وكيف تُجدَّد، وماذا يحدث إن لم تُجدَّد. الموقع نفسه يبقى عاملًا.
+- [التحقق من ترخيص](https://tilawah-docs.aoneahsan.com/ar/white-label/verify/): كيف يتحقق أي شخص من أن Tilawah لدى مدرسة ما مرخّص، وما معنى كل إجابة، وماذا تقول عبارة «هذا الترخيص غير نشط» للعائلات.
+- [أسئلة عن العلامة الخاصة](https://tilawah-docs.aoneahsan.com/ar/white-label/questions/): إجابات للمدارس عن البيانات، والمرخّص لهم الآخرين، ونقل المتعلّمين، وتحصيل الرسوم، وترك Tilawah بعلامة خاصة. اكتب إلينا إن غاب سؤالك.
+
+## الانتقال إلى Tilawah
+
+- [الانتقال إلى Tilawah من خدمة أخرى](https://tilawah-docs.aoneahsan.com/ar/moving/): ما الذي تنسخه من الخدمة التي تستخدمها، وكيف يصل الحفظ والحجوزات والمتعلّمون إلى Tilawah، وصفحة لكل واحدة من 24 خدمة.
+- [من TutorBird إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/tutorbird/): أبقِ فواتيرك في TutorBird أو في جدول بيانات، وانقل دروس القرآن والمواعيد الأسبوعية وسجلات الحفظ إلى Tilawah. مع الترتيب المناسب لذلك.
+- [من Teachworks إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/teachworks/): انقل دروس القرآن الفردية من Teachworks إلى Tilawah: المواعيد الأسبوعية أولًا، ثم العائلات، ثم سجل الحفظ. وما الذي يبقى في Teachworks.
+- [من TutorCruncher إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/tutorcruncher/): ما الذي يتركه معلّم القرآن خلفه حين ينتقل من TutorCruncher إلى Tilawah، وكيف يجهّز المكالمة والساعات والسجل. خطوة خطوة.
+- [من Wise إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/wise/): اترك منصة الدروس Wise إلى Tilawah: استبدل غرفة Zoom المضمّنة، وانسخ التسجيلات التي تحتاجها، وانقل المتعلّمين في أسبوع. في خطوات.
+- [من Classcard إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/classcard/): لمعلّم قرآن يستخدم Classcard: ما الذي يحل Tilawah محله، وما الذي لا يحل محله، وكيف تُنقل الحصص والمتعلّمون. في خطوات صغيرة.
+- [من Teach 'n Go إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/teach-n-go/): انقل حصة قرآن صغيرة عبر الإنترنت من Teach 'n Go إلى Tilawah: ما الذي تحفظه، وكيف تدخل العائلات، وما الذي يحل محل بوابة أولياء الأمور.
+- [من DreamClass إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/dreamclass/): يدير DreamClass مكتب المدرسة ويتابع Tilawah القراءة. كيف تستخدم مدرسة قرآنية Tilawah للحفظ وتُبقي مكتبها في مكانه. خطوة خطوة.
+- [من Oases Online إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/oases-online/): لمعلّمي القرآن الذين يغادرون نظام مركز تعليمي: ما الذي يُصدَّر من Oases، وما الذي يحل Tilawah محله، وما الذي يبقى في المكتب. خطوة خطوة.
+- [من Sabaq إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/sabaq/): انقل سبق وسبقي ومنزل من تطبيق Sabaq إلى Tilawah مقطعًا مقطعًا، وقرّر هل تحتاج إلى الدروس والحجوزات. خطوة خطوة.
+- [من QuranRecord إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/quranrecord/): QuranRecord مجاني ويعلّم كل آية. متى ينبغي لمدرسة أن تُبقيه، وكيف ينقل معلّم عبر الإنترنت السجل إلى Tilawah. في خمس خطوات قصيرة.
+- [من Muntazim إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/muntazim/): يحتاج مكتب مدرسة إسلامية ومعلّم قرآن إلى أدوات مختلفة. ما الذي يستمر Muntazim في فعله، وكيف يتسع الحفظ عبر الإنترنت بجانبه. في أربع خطوات.
+- [من SchoolCues إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/schoolcues/): يُدفع لخدمة SchoolCues بالسنة. كيف تختار وقت الانتقال إلى Tilawah، وما الذي تحفظه منها، وأي المدارس الصغيرة ينبغي أن تبقى. والخطوات بالترتيب.
+- [من Qutor إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/qutor/): استخدم أرصدتك في Qutor، واعثر على معلّم على Tilawah أو أحضر معلّمك، وابدأ سجل الحفظ من الجلسة الأولى. ومعه ما سيبدو مختلفًا.
+- [استخدام Tarteel وTilawah معًا](https://tilawah-docs.aoneahsan.com/ar/moving/tarteel/): يسمعك Tarteel حين تقرأ وحدك، ويحفظ Tilawah ما سمعه معلّمك. كيف تستخدم الاثنين دون قائمتين تتابعهما. مع أسبوع فيه كلاهما.
+- [استخدام Quranly وTilawah معًا](https://tilawah-docs.aoneahsan.com/ar/moving/quranly/): أبقِ قراءتك اليومية في Quranly وأضف معلّمًا ومراجعة مع Tilawah، أو انقل خطة قراءتك في دقيقتين. ومعه ما سيختلف.
+- [استخدام Bayyinah TV وTilawah معًا](https://tilawah-docs.aoneahsan.com/ar/moving/bayyinah-tv/): ادرس المعنى مع Bayyinah TV واقرأ على معلّم في Tilawah. كيف يتسع أسبوع واحد للاثنين دون أن يضيع أحدهما. مع أمسية مخطّطة.
+- [من eQuranSchool إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/equranschool/): من مدرسة برسوم شهرية إلى معلّم تختاره: كيف تخطط للانتقال من eQuranSchool وما الذي تسأل عنه في التجربة. في خمس خطوات قصيرة.
+- [من Quran for Kids إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/quran-for-kids/): ساعد طفلًا صغيرًا على الانتقال من Quran for Kids إلى معلّم على Tilawah: ماذا تقول له، وماذا تسأل، وكيف تضيف الإخوة والأخوات.
+- [من Super Muslim إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/super-muslim/): ما الذي يتغيّر لوليّ أمر ينتقل من Super Muslim: ملاحظات بعد كل درس، والدراسات الإسلامية في مكان آخر، ومعلّم تختاره بنفسك. في خطوات.
+- [من Quran Sheikh إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/quran-sheikh/): من يأخذ درسًا يوميًا مع Quran Sheikh يستطيع الحفاظ على وتيرته في Tilawah إن ناسبت الساعات. كيف تتحقق وتنتقل وتحفظ سجل الحفظ.
+- [من Tarteele Quran إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/tarteele-quran/): كيف تغادر أكاديمية Tarteele Quran إلى معلّم تختاره على Tilawah، وما الذي تسأل عنه في برنامج الحفظ لديها قبل الذهاب. في خطوات قصيرة.
+- [من Noor Academy إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/noor-academy/): تعلّم Noor Academy الدراسات الإسلامية والعربية إلى جانب القرآن. كيف تنقل القراءة وحدها إلى Tilawah وتُبقي الباقي. في أربع خطوات قصيرة.
+- [من Al-Kunuz إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/al-kunuz/): اعثر على معلّم قرآن يتحدث العربية على Tilawah بعد Al-Kunuz، واتفق على دروس أطول، وانقل موضعك في المصحف. في خطوات قليلة.
+- [من Riwaq Al Quran إلى Tilawah](https://tilawah-docs.aoneahsan.com/ar/moving/riwaq-al-quran/): تسعى إلى إجازة في Riwaq Al Quran؟ أتممها أولًا. ولغيرك: كيف تُنهي الساعات والتقارير والتسجيلات وتبدأ هنا.
+
+## المزيد من Zaions
+
+- [المزيد من Zaions](https://tilawah-docs.aoneahsan.com/ar/ecosystem/): التطبيقات والحزم والأدوات الأخرى التي يصنعها Ahsan Mahmood وZaions إلى جانب Tilawah، وما الغرض من كل منها وأين يعمل. ولكل منها صفحة هنا.
+- [Rent Party](https://tilawah-docs.aoneahsan.com/ar/ecosystem/rentparty/): لعبة لوحية تنتظركم. في Rent Party تشترون الشوارع وتجمعون الإيجار، وتتوقفون حين يحين نوم أحدكم، وتكملونها بعد أيام.
+- [LifeWell](https://tilawah-docs.aoneahsan.com/ar/ecosystem/lifewell/): في صفحة خاصة بذلك الشخص. يعطي LifeWell كل من يهمّك صفحة، ويحفظ الملاحظات والصور عند الشخص الصحيح واليوم الصحيح.
+- [Native Update](https://tilawah-docs.aoneahsan.com/ar/ecosystem/native-update/): أرسل الجزء المتغيّر تحديثًا موقّعًا. يوصله Native Update إلى النسخ المثبّتة لدى الناس. ويصل إلى قليل منهم أولًا من باب الأمان.
+- [Ahsan Mahmood](https://tilawah-docs.aoneahsan.com/ar/ecosystem/aoneahsan-portfolio/): نعم. Ahsan Mahmood مطوّر متكامل في لاهور يقبل أعمال العملاء من أي مكان. تطبيقات ويب وAndroid وإضافات، من قاعدة البيانات إلى الشاشة.
+- [LabFlow](https://tilawah-docs.aoneahsan.com/ar/ecosystem/labflow/): سجل بمن اعتمد ماذا. يتابع LabFlow عينة المريض من الطلب إلى النتيجة، ويعتمد شخص ثانٍ كل نتيجة قبل خروجها.
+- [Video Controls Plus](https://tilawah-docs.aoneahsan.com/ar/ecosystem/video-controls-plus/): أبطئها واكتب وهي تعمل. مع Video Controls Plus تتذكر كل ملاحظة لحظة الفيديو التي تخصّها. وهي إضافة للمتصفح.
+- [ZTools](https://tilawah-docs.aoneahsan.com/ar/ecosystem/ztools/): حوّلها. في ZTools أكثر من 500 أداة صغيرة في مكان واحد، بينها محوّلات ومنسّقات. لمعلّم لديه ملف بصيغة خاطئة.
+- [windowsweep](https://tilawah-docs.aoneahsan.com/ar/ecosystem/windowsweep/): أغلبه ملفات مؤقتة وبقايا تحديثات. يجدها windowsweep ويسمّي كل مسار قبل أن يلمسه. والتشغيل التجريبي يعرض كل شيء ولا يزيل شيئًا.
+- [AchatAI](https://tilawah-docs.aoneahsan.com/ar/ecosystem/achat/): في AchatAI يمكنهم ذلك. يجدك الناس باسم مستخدم أو رابط أو رمز QR، ولا يرى أحد رقم هاتف. للعائلة والأصدقاء خارج الدروس.
+- [ClearHire](https://tilawah-docs.aoneahsan.com/ar/ecosystem/clearhire/): بتأكيد التواريخ. يسأل ClearHire جهة عمل سابقة هل عملت لديها وبأي مسمّى ومتى، ويعرض الجواب بجانب ذلك السطر.
+- [NetCage](https://tilawah-docs.aoneahsan.com/ar/ecosystem/netcage/): اقطع عنه الإنترنت ساعة. يفعل NetCage ذلك لتطبيق Android واحد ويترك المكالمات والخرائط. لساعة قراءة بلا إزعاج.
+- [HabitForge](https://tilawah-docs.aoneahsan.com/ar/ecosystem/habitforge/): في حبل. كل تسجيل في HabitForge يزيده سُمكًا، وحيث توقفت يتنسّل لكنه يصمد. لمن يريد العودة إلى صفحة كل مساء.
+- [Empora](https://tilawah-docs.aoneahsan.com/ar/ecosystem/empora/): مع Empora إضافة واحدة. هي إضافة WordPress واحدة لمتاجر WooCommerce وفيها وحدات صغيرة كثيرة. يُفعَّل ما يستخدمه المتجر ويُترك الباقي متوقفًا.
+- [Trizlink](https://tilawah-docs.aoneahsan.com/ar/ecosystem/trizlink/): اختصره واطبع رمز QR. يتيح لك Trizlink اختيار الكلمات في آخره ليتمكن الناس من كتابته أيضًا. ويمكنك تغيير وجهته لاحقًا.
+- [CallVault](https://tilawah-docs.aoneahsan.com/ar/ecosystem/callvault/): إن كنت طرفًا في المكالمة فنعم، وفي أماكن كثيرة يجب إخبار الطرف الآخر أولًا. يسجّل CallVault مكالماتك أنت على هاتف Android.
+- [PregnancyPal](https://tilawah-docs.aoneahsan.com/ar/ecosystem/pregnancypal/): يحفظ PregnancyPal كل شيء في سجل واحد: الزيارات والأدوية والركلات، ثم الرضعات لاحقًا. من قبل أن يبدأ إلى ما بعده بوقت. وأنت تختار ما يراه شريكك.
+- [macleanup](https://tilawah-docs.aoneahsan.com/ar/ecosystem/macleanup/): مع macleanup يمكنك قراءة ذلك أولًا. العمل مقسّم إلى 28 قسمًا مرقّمًا، ويقول كل منها ما الذي يزيله. والتشغيل التجريبي لا يحذف شيئًا.
+- [linux-cleanup](https://tilawah-docs.aoneahsan.com/ar/ecosystem/linux-cleanup/): انظر قبل أن تنظّف. يسرد linux-cleanup الملفات المؤقتة التي يمكنه إزالتها، والفحص لا يحذف شيئًا أبدًا. لحاسوب دراسة قديم يمتلئ قرصه دائمًا.
+- [Waylock](https://tilawah-docs.aoneahsan.com/ar/ecosystem/waylock/): يرتّب Waylock محطات اليوم ويفتح الطريق في خرائط Google. لستة بيوت صباح العيد، أو لأي يوم كثرت أماكنه.
+- [Capacitor Auth Manager](https://tilawah-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager/): بحزمة واحدة للويب وAndroid وiOS. يعطي Capacitor Auth Manager شيفرتك الاستدعاءات نفسها على الثلاثة. واستخدامه في تطبيقك مجاني.
+- [Eat This](https://tilawah-docs.aoneahsan.com/ar/ecosystem/eatthis/): اسأل Eat This. يجيب بأطعمة تناسب لحظتك: تأخّر الوقت، أو التعب، أو نقص الحديد. ينفع حين يعود الأطفال جائعين قبل الدرس بساعة.
+- [LearnQuest](https://tilawah-docs.aoneahsan.com/ar/ecosystem/learnquest/): الأرقام والكلمات والعلوم والفن والبرمجة، مع LearnQuest. رحلاته محطات قصيرة للأطفال من سنة إلى 15 سنة، وكل سؤال يمكن سماعه كما يمكن قراءته.
+- [SlackVault](https://tilawah-docs.aoneahsan.com/ar/ecosystem/slackvault/): نعم، في نسخة تملكونها. يحفظ SlackVault القنوات مع سلاسل الردود والتفاعلات في مشروع Firebase تملكه المدرسة. وهو يقرأ فقط.
+- [SMS App](https://tilawah-docs.aoneahsan.com/ar/ecosystem/smsapp/): برسالة نصية. يرسل SMS App رسالة واحدة من هاتفك Android إلى كل رقم جوال باكستاني في قائمتك. ولا يخرج شيء حتى تطلقه.
+- [Strata Storage](https://tilawah-docs.aoneahsan.com/ar/ecosystem/strata-storage/): بحزمة Strata Storage التي يستطيع أي مطوّر استخدامها. تحفظ الإعدادات على الجهاز بواجهة واحدة. وبها يتذكر Tilawah حجم نصك ومظهرك.
+
+## ما الجديد
+
+- [Tilawah بعشر لغات](https://tilawah-docs.aoneahsan.com/ar/whats-new/ten-languages/): يمكن الآن قراءة التطبيق ورسائله وهذه الأدلة بعشر لغات، من الأردية والعربية إلى اليابانية. أين تغيّر لغتك، وما الذي بقي كما هو.
+- [ثلاثة مقالات لبداية السنة](https://tilawah-docs.aoneahsan.com/ar/whats-new/first-articles/): في مدونة Tilawah أول ثلاثة مقالات: أجزاء الحفظ، وجدول مراجعة يدوم، وكيف يتعلّم الطفل عبر الإنترنت مع معلّم.
+- [قادم من خدمة أخرى؟](https://tilawah-docs.aoneahsan.com/ar/whats-new/moving-to-tilawah/): صارت هناك صفحة لكل واحدة من 24 خدمة أخرى: ما الذي تنسخه قبل المغادرة، وأين يذهب في Tilawah، ومتى يكون البقاء هناك أفضل.
+- [أدلة جديدة لمنصة Tilawah جديدة](https://tilawah-docs.aoneahsan.com/ar/whats-new/new-guides/): كُتب Tilawah من جديد من البداية، وكُتبت معه هذه الأدلة. ما الذي تقرؤه هنا ومن أين تبدأ. صفحة أولى لكل قارئ.
+
+## للبرامج
+
+- [openapi.json](https://tilawah-docs.aoneahsan.com/openapi.json): واجهة API موصوفة للآلات
+- [llms-full.txt](https://tilawah-docs.aoneahsan.com/ar/llms-full.txt): كل الصفحات أعلاه في ملف واحد

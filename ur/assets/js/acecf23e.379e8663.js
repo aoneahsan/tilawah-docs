@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunktilawah_docs=self.webpackChunktilawah_docs||[]).push([["3220"],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/ur/whats-new","blogTitle":"\u0646\u06CC\u0627 \u06A9\u06CC\u0627 \u06C1\u06D2","authorsListPath":"/ur/whats-new/authors"}')}}]);
