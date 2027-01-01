@@ -1,0 +1,1361 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "На странице произошёл сбой."
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Прокрутка к началу"
+  },
+  "theme.blog.archive.title": {
+    "message": "Архив"
+  },
+  "theme.blog.archive.description": {
+    "message": "Архив"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Навигация по странице списка блогов"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Следующие записи"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Предыдущие записи"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Навигация по странице поста блога"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Следующий пост"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Предыдущий пост"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Посмотреть все теги"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "как на устройстве"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "Светлый режим"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "Тёмный режим"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Переключение между темным и светлым режимом (сейчас используется {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Навигационная цепочка текущей страницы"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Страница документа"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Предыдущая страница"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Следующая страница"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Одна страница|{count} страницы|{count} страниц"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} с тегом \"{tagName}\""
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Версия: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Это документация для будущей версии {siteTitle} {versionLabel}."
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Это документация {siteTitle} для версии {versionLabel}, которая уже не поддерживается."
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Актуальная документация находится на странице {latestVersionLink} ({versionLabel})."
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "последней версии"
+  },
+  "theme.common.editThisPage": {
+    "message": "Отредактировать эту страницу"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Прямая ссылка на {heading}"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " от {user}"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Последнее обновление{atDate}{byUser}"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Версии"
+  },
+  "theme.NotFound.title": {
+    "message": "Страница не найдена"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Теги:"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Закрыть"
+  },
+  "theme.admonition.caution": {
+    "message": "предупреждение"
+  },
+  "theme.admonition.danger": {
+    "message": "осторожно"
+  },
+  "theme.admonition.info": {
+    "message": "к сведению"
+  },
+  "theme.admonition.note": {
+    "message": "примечание"
+  },
+  "theme.admonition.tip": {
+    "message": "подсказка"
+  },
+  "theme.admonition.warning": {
+    "message": "внимание"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Навигация по последним постам в блоге"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Развернуть раздел «{label}»"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Свернуть раздел «{label}»"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(откроется в новой вкладке)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Главное меню"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Языки"
+  },
+  "theme.NotFound.p1": {
+    "message": "К сожалению, мы не смогли найти запрашиваемую вами страницу."
+  },
+  "theme.NotFound.p2": {
+    "message": "Пожалуйста, обратитесь к владельцу сайта, с которого вы перешли на эту ссылку, чтобы сообщить ему, что ссылка не работает."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Содержание этой страницы"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Читать дальше"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Подробнее о {title}"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "{readingTime} мин. чтения|{readingTime} мин. чтения|{readingTime} мин. чтения"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Главная страница"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Скопировать"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Скопировано"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Скопировать в буфер обмена"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Переключить перенос по строкам"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Свернуть сайдбар"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Свернуть сайдбар"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Список руководств"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Закрыть панель навигации"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Перейти к главному меню"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Переключить навигационную панель"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Открыть меню"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Закрыть меню"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Развернуть сайдбар"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Развернуть сайдбар"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Ничего не найдено"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Все результаты вне «{context}»"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Все результаты в «{context}»"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Все результаты"
+  },
+  "theme.SearchBar.label": {
+    "message": "Поиск"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Результаты по запросу «{query}»"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Поиск по справке"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "По всему сайту"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} страница найдена|{count} страницы найдены|{count} страниц найдено|{count} страницы найдено"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Страниц не найдено"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} запись|{count} записи|{count} записей"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} с тегом \"{tagName}\""
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Authors"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "View All Authors"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "This author has not written any posts yet."
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Unlisted page"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it."
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Draft page"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build."
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} элемент|{count} элемента|{count} элементов"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Попробуйте ещё раз"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Перейти к основному содержимому"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Теги"
+  },
+  "docs.api.list_of": {
+    "message": "список: {kind}"
+  },
+  "docs.api.or_null": {
+    "message": "{kind} или null"
+  },
+  "docs.api.up_to": {
+    "message": "До {count} символов."
+  },
+  "docs.api.order": {
+    "message": "Порядок: {orders}. Минус меняет его на обратный."
+  },
+  "docs.ecosystem.visit": {
+    "message": "Перейти: {name}"
+  },
+  "docs.ecosystem.place": {
+    "message": "{at} из {count}"
+  },
+  "docs.feed.item.published": {
+    "message": "Опубликовано {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "Новости по RSS"
+  },
+  "docs.feed.tab": {
+    "message": "Лента новых записей"
+  },
+  "docs.feed.meta.description": {
+    "message": "Новые записи о Tilawah и этих руководствах, сначала свежие. Читайте их здесь или скопируйте адрес в программу для чтения лент, и каждая новая запись придёт к вам сама."
+  },
+  "docs.feed.intro": {
+    "message": "Что изменилось, сначала свежее."
+  },
+  "docs.feed.rss.heading": {
+    "message": "Следить по RSS"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS — это простой список новых записей, который программы для чтения лент проверяют за вас. Скопируйте ссылку ниже в свою программу, и новые записи будут появляться там сами."
+  },
+  "docs.feed.rss.link_label": {
+    "message": "Ссылка RSS"
+  },
+  "docs.feed.copy": {
+    "message": "Скопировать ссылку"
+  },
+  "docs.feed.copied": {
+    "message": "Скопировано"
+  },
+  "docs.feed.copy_failed": {
+    "message": "Скопировать не удалось. Выделите ссылку и скопируйте её вручную."
+  },
+  "docs.feed.atom.label": {
+    "message": "Лента Atom"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Лента Atom"
+  },
+  "docs.feed.atom.hint": {
+    "message": "Те же записи в формате Atom."
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "Те же записи в формате Atom."
+  },
+  "docs.feed.item.read": {
+    "message": "Читать запись"
+  },
+  "docs.feed.empty.title": {
+    "message": "Записей пока нет"
+  },
+  "docs.feed.empty.body": {
+    "message": "Первая появится здесь и в вашей программе для чтения лент, как только выйдет."
+  },
+  "docs.compare.read": {
+    "message": "Прочитано на {pages}, {day}. Если сегодня там сказано другое, верьте им. Полное сравнение есть на {site}."
+  },
+  "docs.compare.pages": {
+    "message": "собственных страницах {name}"
+  },
+  "docs.compare.costs": {
+    "message": "Сколько стоит {name}"
+  },
+  "docs.sitemap.title": {
+    "message": "Карта сайта"
+  },
+  "docs.sitemap.tab": {
+    "message": "Все руководства на одной странице"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Все руководства по Tilawah на одной странице с поиском: учёба, преподавание, аккаунт, API, white-label, переход с других сервисов и что нового."
+  },
+  "docs.sitemap.intro": {
+    "message": "Все руководства в том порядке, в котором они вам понадобятся."
+  },
+  "docs.sitemap.files.label": {
+    "message": "Файлы"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "Тот же список в формате, который читают поисковые системы."
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "Новые записи блога для программы чтения лент."
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "Лента RSS"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "Те же записи, что в feed.xml, по адресу блога."
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "Краткое содержание справки простым текстом, со ссылкой на каждую страницу."
+  },
+  "docs.sitemap.search.label": {
+    "message": "Поиск страниц"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "Попробуйте «хифз» или «календарь»"
+  },
+  "docs.sitemap.search.count": {
+    "message": "{count} страница|{count} страницы|{count} страниц|{count} страницы"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "По запросу «{query}»: {count} страница|По запросу «{query}»: {count} страницы|По запросу «{query}»: {count} страниц|По запросу «{query}»: {count} страницы"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "Начните здесь"
+  },
+  "Start here": {
+    "message": "Начните здесь"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "Что нового"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "По запросу «{query}» ничего нет"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "Попробуйте слово покороче или очистите поиск, чтобы увидеть все страницы."
+  },
+  "docs.sitemap.empty.action": {
+    "message": "Очистить поиск"
+  },
+  "docs.news.tab": {
+    "message": "Что нового в Tilawah"
+  },
+  "Call": {
+    "message": "Запрос"
+  },
+  "What it does": {
+    "message": "Что он делает"
+  },
+  "Needs": {
+    "message": "Нужно"
+  },
+  "Add to the address": {
+    "message": "Добавить к адресу"
+  },
+  "Meaning": {
+    "message": "Значение"
+  },
+  "Field": {
+    "message": "Поле"
+  },
+  "Kind": {
+    "message": "Вид"
+  },
+  "required": {
+    "message": "обязательно"
+  },
+  "(opens in a new tab)": {
+    "message": "(откроется в новой вкладке)"
+  },
+  "View": {
+    "message": "Вид"
+  },
+  "Product": {
+    "message": "Продукт"
+  },
+  "What it’s for": {
+    "message": "Для чего он"
+  },
+  "On": {
+    "message": "Где работает"
+  },
+  "More from Zaions": {
+    "message": "Ещё от Zaions"
+  },
+  "Tilawah is one of the things Ahsan Mahmood and Zaions make. These are the others.": {
+    "message": "Tilawah — одна из работ Ahsan Mahmood и Zaions. Вот остальные."
+  },
+  "Earlier products": {
+    "message": "Предыдущие продукты"
+  },
+  "Later products": {
+    "message": "Следующие продукты"
+  },
+  "See all products from Zaions": {
+    "message": "Все продукты Zaions"
+  },
+  "Language": {
+    "message": "Язык"
+  },
+  "Free": {
+    "message": "Бесплатно"
+  },
+  "What its pages say it has": {
+    "message": "Что есть, по словам их страниц"
+  },
+  "What": {
+    "message": "Что"
+  },
+  "For programs": {
+    "message": "Для программ"
+  },
+  "the API, described for machines": {
+    "message": "API, описанный для машин"
+  },
+  "every page above in one file": {
+    "message": "все страницы выше в одном файле"
+  },
+  "Cards": {
+    "message": "Карточки"
+  },
+  "List": {
+    "message": "Список"
+  },
+  "Table": {
+    "message": "Таблица"
+  },
+  "Play": {
+    "message": "Слушать"
+  },
+  "Pause": {
+    "message": "Пауза"
+  },
+  "A page of them": {
+    "message": "Страница списка"
+  },
+  "One of them": {
+    "message": "Одна запись"
+  },
+  "Make one": {
+    "message": "Создать"
+  },
+  "Change one": {
+    "message": "Изменить"
+  },
+  "Cancel one": {
+    "message": "Отменить"
+  },
+  "{field} on or after this value": {
+    "message": "{field}: это значение или позже"
+  },
+  "{field} after this value": {
+    "message": "{field}: позже этого значения"
+  },
+  "{field} before this value": {
+    "message": "{field}: раньше этого значения"
+  },
+  "{field} on or before this value": {
+    "message": "{field}: это значение или раньше"
+  },
+  "{field} exactly this value": {
+    "message": "{field}: ровно это значение"
+  },
+  "{price} a month": {
+    "message": "{price} в месяц"
+  },
+  "{price} a session": {
+    "message": "{price} за занятие"
+  },
+  "{price} an hour": {
+    "message": "{price} за час"
+  },
+  "{price} a student each month": {
+    "message": "{price} за ученика в месяц"
+  },
+  "Yes": {
+    "message": "Да"
+  },
+  "No": {
+    "message": "Нет"
+  },
+  "Partly": {
+    "message": "Частично"
+  },
+  "One tutor": {
+    "message": "Один репетитор"
+  },
+  "30 days free, no card": {
+    "message": "30 дней бесплатно, без карты"
+  },
+  "Each extra tutor or staff member": {
+    "message": "Каждый следующий репетитор или сотрудник"
+  },
+  "A student portal that parents can read": {
+    "message": "Портал ученика, который могут читать родители"
+  },
+  "Works with Zoom and Lessonspace": {
+    "message": "Работает с Zoom и Lessonspace"
+  },
+  "Connects through Zapier": {
+    "message": "Подключается через Zapier"
+  },
+  "Starter": {
+    "message": "Starter"
+  },
+  "plus $0.35 for each student’s lesson": {
+    "message": "плюс 0,35 $ за урок каждого ученика"
+  },
+  "Growth": {
+    "message": "Growth"
+  },
+  "plus $0.21 for each student’s lesson": {
+    "message": "плюс 0,21 $ за урок каждого ученика"
+  },
+  "Premium": {
+    "message": "Premium"
+  },
+  "plus $0.08 for each student’s lesson; five branches included": {
+    "message": "плюс 0,08 $ за урок каждого ученика; пять филиалов включены"
+  },
+  "On Growth and Premium": {
+    "message": "На Growth и Premium"
+  },
+  "Pay as you go": {
+    "message": "Оплата по мере использования"
+  },
+  "from; 3.85% card fee": {
+    "message": "от; комиссия за карту 3,85 %"
+  },
+  "Startup": {
+    "message": "Startup"
+  },
+  "from; 3.5% card fee": {
+    "message": "от; комиссия за карту 3,5 %"
+  },
+  "Enterprise": {
+    "message": "Enterprise"
+  },
+  "from": {
+    "message": "от"
+  },
+  "Pay per session": {
+    "message": "Оплата за занятие"
+  },
+  "200 sessions come to $160 a month": {
+    "message": "200 занятий обойдутся в 160 $ в месяц"
+  },
+  "Families can book a first consultation": {
+    "message": "Семьи могут записаться на первую консультацию"
+  },
+  "Chat between tutors, students and parents": {
+    "message": "Чат между репетиторами, учениками и родителями"
+  },
+  "7 days free, no card": {
+    "message": "7 дней бесплатно, без карты"
+  },
+  "Business": {
+    "message": "Business"
+  },
+  "Standard, up to 100 students": {
+    "message": "Standard, до 100 учеников"
+  },
+  "14 days free, no card": {
+    "message": "14 дней бесплатно, без карты"
+  },
+  "Pro, up to 100 students": {
+    "message": "Pro, до 100 учеников"
+  },
+  "Standard, up to 2,000 students": {
+    "message": "Standard, до 2000 учеников"
+  },
+  "paid yearly": {
+    "message": "при оплате за год"
+  },
+  "Plus, up to 300 students": {
+    "message": "Plus, до 300 учеников"
+  },
+  "Enterprise, up to 500 students": {
+    "message": "Enterprise, до 500 учеников"
+  },
+  "Starter, 25 students": {
+    "message": "Starter, 25 учеников"
+  },
+  "Basic, 60 students": {
+    "message": "Basic, 60 учеников"
+  },
+  "Standard, 100 students": {
+    "message": "Standard, 100 учеников"
+  },
+  "Ultimate, 350 students": {
+    "message": "Ultimate, 350 учеников"
+  },
+  "The school, with its first student": {
+    "message": "Школа с первым учеником"
+  },
+  "a base of $19.99 and $2 for the student; 30 days free": {
+    "message": "база 19,99 $ и 2 $ за ученика; 30 дней бесплатно"
+  },
+  "Students 2 to 20": {
+    "message": "Ученики со 2 по 20"
+  },
+  "Students 21 to 50": {
+    "message": "Ученики с 21 по 50"
+  },
+  "Students 51 to 200": {
+    "message": "Ученики с 51 по 200"
+  },
+  "Students 201 and up": {
+    "message": "Ученики с 201 и далее"
+  },
+  "Tracks each lesson; the page doesn’t say by ayah": {
+    "message": "Отслеживает каждый урок; по аятам ли, на странице не сказано"
+  },
+  "Parents are kept informed; the page doesn’t say how": {
+    "message": "Родителей держат в курсе; как именно, на странице не сказано"
+  },
+  "Every feature": {
+    "message": "Все функции"
+  },
+  "no ads": {
+    "message": "без рекламы"
+  },
+  "Muntazim Lite, up to 75 students": {
+    "message": "Muntazim Lite, до 75 учеников"
+  },
+  "a flat rate; the page gives no period": {
+    "message": "фиксированная ставка; период на странице не указан"
+  },
+  "76 to 150 students": {
+    "message": "От 76 до 150 учеников"
+  },
+  "151 to 300 students": {
+    "message": "От 151 до 300 учеников"
+  },
+  "501 students and more": {
+    "message": "От 501 ученика"
+  },
+  "An app for parents; the page doesn’t name the stores": {
+    "message": "Приложение для родителей; магазины на странице не названы"
+  },
+  "Connect, up to 10 students": {
+    "message": "Connect, до 10 учеников"
+  },
+  "$468 paid yearly": {
+    "message": "468 $ при оплате за год"
+  },
+  "Manage, up to 10 students": {
+    "message": "Manage, до 10 учеников"
+  },
+  "$948 paid yearly": {
+    "message": "948 $ при оплате за год"
+  },
+  "Unify, up to 10 students": {
+    "message": "Unify, до 10 учеников"
+  },
+  "$1,788 paid yearly": {
+    "message": "1788 $ при оплате за год"
+  },
+  "10 credits": {
+    "message": "10 кредитов"
+  },
+  "renews each month; tutors set their own hourly rate": {
+    "message": "продлевается каждый месяц; цену часа назначает репетитор"
+  },
+  "Family, five accounts": {
+    "message": "Family, пять аккаунтов"
+  },
+  "Keeps a history of your mistakes": {
+    "message": "Хранит историю ваших ошибок"
+  },
+  "The app": {
+    "message": "Приложение"
+  },
+  "with in-app purchases": {
+    "message": "со встроенными покупками"
+  },
+  "7 days free; 15% less when paid yearly": {
+    "message": "7 дней бесплатно; при оплате за год на 15 % меньше"
+  },
+  "United Kingdom, 2 lessons a week": {
+    "message": "Великобритания, 2 урока в неделю"
+  },
+  "30 minutes each": {
+    "message": "по 30 минут"
+  },
+  "United Kingdom, 5 lessons a week": {
+    "message": "Великобритания, 5 уроков в неделю"
+  },
+  "United States, 20 lessons a month": {
+    "message": "США, 20 уроков в месяц"
+  },
+  "30 minutes each; $60 for a brother or sister": {
+    "message": "по 30 минут; 60 $ за брата или сестру"
+  },
+  "Saturday and Sunday": {
+    "message": "Суббота и воскресенье"
+  },
+  "8 lessons of 30 minutes": {
+    "message": "8 уроков по 30 минут"
+  },
+  "2 weekdays a week": {
+    "message": "2 будних дня в неделю"
+  },
+  "3 weekdays a week": {
+    "message": "3 будних дня в неделю"
+  },
+  "12 lessons of 30 minutes": {
+    "message": "12 уроков по 30 минут"
+  },
+  "5 weekdays a week": {
+    "message": "5 будних дней в неделю"
+  },
+  "20 lessons of 30 minutes": {
+    "message": "20 уроков по 30 минут"
+  },
+  "12 classes a month": {
+    "message": "12 уроков в месяц"
+  },
+  "30 minutes each; shown as 40% off $96": {
+    "message": "по 30 минут; указано как на 40 % меньше 96 $"
+  },
+  "A progress report every month": {
+    "message": "Отчёт об успехах каждый месяц"
+  },
+  "8 classes a month": {
+    "message": "8 уроков в месяц"
+  },
+  "16 classes a month": {
+    "message": "16 уроков в месяц"
+  },
+  "20 classes a month": {
+    "message": "20 уроков в месяц"
+  },
+  "2 days a week": {
+    "message": "2 дня в неделю"
+  },
+  "3 days a week": {
+    "message": "3 дня в неделю"
+  },
+  "5 days a week": {
+    "message": "5 дней в неделю"
+  },
+  "Hifz": {
+    "message": "Хифз"
+  },
+  "One class a week": {
+    "message": "Один урок в неделю"
+  },
+  "30 minutes; shown against a full price of $49": {
+    "message": "30 минут; указано рядом с полной ценой 49 $"
+  },
+  "Two classes a week": {
+    "message": "Два урока в неделю"
+  },
+  "30 minutes; full price $75": {
+    "message": "30 минут; полная цена 75 $"
+  },
+  "Three classes a week": {
+    "message": "Три урока в неделю"
+  },
+  "30 minutes; full price $112": {
+    "message": "30 минут; полная цена 112 $"
+  },
+  "Five classes a week": {
+    "message": "Пять уроков в неделю"
+  },
+  "30 minutes; full price $185": {
+    "message": "30 минут; полная цена 185 $"
+  },
+  "One lesson a week": {
+    "message": "Один урок в неделю"
+  },
+  "45 minutes; five lessons, paid every five weeks": {
+    "message": "45 минут; пять уроков, оплата раз в пять недель"
+  },
+  "Standard courses": {
+    "message": "Обычные курсы"
+  },
+  "Islamic Studies for children": {
+    "message": "Исламские науки для детей"
+  },
+  "Advanced courses": {
+    "message": "Продвинутые курсы"
+  },
+  "Reports after each class and every quarter": {
+    "message": "Отчёты после каждого урока и каждый квартал"
+  },
+  "A Google Meet link on every session": {
+    "message": "Ссылка Google Meet для каждого занятия"
+  },
+  "It installs from the website": {
+    "message": "Устанавливается с сайта"
+  },
+  "Your teacher answers your recording": {
+    "message": "Преподаватель отвечает на вашу запись"
+  },
+  "The Quran text inside": {
+    "message": "Текст Корана внутри"
+  },
+  "A hifz record by ayah": {
+    "message": "Запись хифза по аятам"
+  },
+  "New, recent and older portions kept apart": {
+    "message": "Новые, недавние и старые части отдельно"
+  },
+  "Families book open times": {
+    "message": "Семьи записываются на открытое время"
+  },
+  "Homework": {
+    "message": "Домашнее задание"
+  },
+  "A view for parents": {
+    "message": "Страница для родителей"
+  },
+  "Attendance": {
+    "message": "Посещение"
+  },
+  "Invoices to families": {
+    "message": "Счета семьям"
+  },
+  "Video lessons built in": {
+    "message": "Встроенные видеоуроки"
+  },
+  "An app in the stores": {
+    "message": "Приложение в магазинах"
+  },
+  "An API": {
+    "message": "API"
+  },
+  "One-to-one lessons with a teacher": {
+    "message": "Индивидуальные уроки с преподавателем"
+  },
+  "You choose the teacher": {
+    "message": "Преподавателя выбираете вы"
+  },
+  "Women teachers": {
+    "message": "Преподаватели-женщины"
+  },
+  "A free first lesson": {
+    "message": "Первый урок бесплатно"
+  },
+  "Recite alone and hear what slipped": {
+    "message": "Читать одному и слышать, что сбилось"
+  },
+  "Replay a lesson": {
+    "message": "Пересмотреть урок"
+  },
+  "For a Friday evening: a property-trading game the family can pause and finish another day.": {
+    "message": "Для пятничного вечера: игра в торговлю недвижимостью, которую семья может прервать и закончить в другой день."
+  },
+  "In your browser": {
+    "message": "В браузере"
+  },
+  "Android, on Google Play": {
+    "message": "Android, в Google Play"
+  },
+  "So the story your aunt told you is still there, with her name on it.": {
+    "message": "Чтобы история, рассказанная вашей тётей, сохранилась с её именем."
+  },
+  "For whoever builds your mosque’s app: put a mistake right without the store’s queue.": {
+    "message": "Для тех, кто делает приложение вашей мечети: исправление ошибки без очереди в магазине."
+  },
+  "From npm": {
+    "message": "Из npm"
+  },
+  "From pub.dev": {
+    "message": "Из pub.dev"
+  },
+  "The developer who made Tilawah. He builds for clients too.": {
+    "message": "Разработчик, который сделал Tilawah. Работает и для клиентов."
+  },
+  "Lahore, for clients anywhere": {
+    "message": "Лахор, для клиентов отовсюду"
+  },
+  "For a diagnostic lab: one record, from the sample to the released result.": {
+    "message": "Для диагностической лаборатории: одна запись от пробы до выданного результата."
+  },
+  "Slow a lecture down, loop one passage, and keep notes at the exact second.": {
+    "message": "Замедлите лекцию, повторяйте один отрывок и делайте заметки на точной секунде."
+  },
+  "Chrome, from the Web Store": {
+    "message": "Chrome, из Web Store"
+  },
+  "More than 500 small tools for the desk work around teaching.": {
+    "message": "Больше 500 небольших инструментов для бумажной работы вокруг преподавания."
+  },
+  "Makes room on the laptop everyone shares, and says which folder before it starts.": {
+    "message": "Освобождает место на общем ноутбуке и называет папку, прежде чем начать."
+  },
+  "Windows": {
+    "message": "Windows"
+  },
+  "Messages for people you choose, found by username, link or QR code.": {
+    "message": "Сообщения для тех, кого вы выбрали: по имени пользователя, ссылке или QR-коду."
+  },
+  "A résumé your last school can vouch for, date by date.": {
+    "message": "Резюме, которое ваша прошлая школа может подтвердить дата за датой."
+  },
+  "One hour, one noisy Android app, no internet for it.": {
+    "message": "Один час, одно шумное приложение Android, и для него нет интернета."
+  },
+  "Android": {
+    "message": "Android"
+  },
+  "A rope that thickens each day you check in. A daily page suits it.": {
+    "message": "Верёвка, которая становится толще с каждым отмеченным днём. Подходит для страницы в день."
+  },
+  "For the family shop on WordPress: many small plugins become one.": {
+    "message": "Для семейного магазина на WordPress: много мелких плагинов становятся одним."
+  },
+  "WordPress, with WooCommerce": {
+    "message": "WordPress, с WooCommerce"
+  },
+  "One short link for your class page, with a QR code for the noticeboard.": {
+    "message": "Одна короткая ссылка на страницу вашей группы и QR-код для доски объявлений."
+  },
+  "For a phone call you’ll need to hear again. It stays on your Android phone.": {
+    "message": "Для звонка, который придётся послушать снова. Он остаётся на вашем телефоне Android."
+  },
+  "One record for before, during and after a pregnancy.": {
+    "message": "Одна запись до, во время и после беременности."
+  },
+  "Tidies the Mac you teach from in 28 parts, each explained before it runs.": {
+    "message": "Приводит в порядок Mac, на котором вы преподаёте: 28 частей, каждая объяснена до запуска."
+  },
+  "Mac": {
+    "message": "Mac"
+  },
+  "Shows what it could remove from a Linux machine before anything goes.": {
+    "message": "Показывает, что можно убрать с компьютера Linux, прежде чем что-то исчезнет."
+  },
+  "Linux": {
+    "message": "Linux"
+  },
+  "Puts a day of visits in order and opens the route in Google Maps. Still in testing.": {
+    "message": "Выстраивает визиты за день по порядку и открывает маршрут в Google Maps. Пока тестируется."
+  },
+  "Android, in internal testing": {
+    "message": "Android, внутреннее тестирование"
+  },
+  "For people who build apps: Google sign-in, written once.": {
+    "message": "Для тех, кто создаёт приложения: вход через Google, написанный один раз."
+  },
+  "What to put on the plate after school, and what one serving brings.": {
+    "message": "Что положить на тарелку после школы и что даёт одна порция."
+  },
+  "The school office’s Slack, kept in a place the school owns.": {
+    "message": "Slack школьной канцелярии там, где всё принадлежит школе."
+  },
+  "As a browser extension": {
+    "message": "Расширение для браузера"
+  },
+  "The lesson moved to Friday. Tell every parent in one go, by text.": {
+    "message": "Урок перенесён на пятницу. Сообщите всем родителям сразу по SMS."
+  },
+  "For app builders: one way to store things on web, iOS and Android.": {
+    "message": "Для тех, кто создаёт приложения: один способ хранить данные в вебе, на iOS и Android."
+  },
+  "Whether this account learns or teaches in it.": {
+    "message": "Учится этот аккаунт на занятии или преподаёт."
+  },
+  "requested waits for the other side; booked is agreed.": {
+    "message": "requested ждёт другую сторону; booked уже согласовано."
+  },
+  "The teacher to ask.": {
+    "message": "Преподаватель, к которому обращена просьба."
+  },
+  "When it starts, one of open_times. A new time counts once the other side agrees to it.": {
+    "message": "Когда начинается: одно из open_times. Новое время действует, когда другая сторона согласится."
+  },
+  "single when left out. A group place cannot be asked for here.": {
+    "message": "single, если не указано. Место в группе здесь попросить нельзя."
+  },
+  "The child it is for. Leave it out for the account holder.": {
+    "message": "Ребёнок, для которого это. Не указывайте, если для владельца аккаунта."
+  },
+  "What the learner wrote to the teacher when asking.": {
+    "message": "Что ученик написал преподавателю, когда просил о занятии."
+  },
+  "The teacher.": {
+    "message": "Преподаватель."
+  },
+  "Who is learning.": {
+    "message": "Кто учится."
+  },
+  "The group class, when it is one.": {
+    "message": "Группа, если занятие групповое."
+  },
+  "The earlier time, once it has moved.": {
+    "message": "Прежнее время, если занятие перенесли."
+  },
+  "New times waiting for an answer.": {
+    "message": "Новые варианты времени, которые ждут ответа."
+  },
+  "What the teacher marked afterwards.": {
+    "message": "Что преподаватель отметил потом."
+  },
+  "The child it is for, or null when it is for the account holder.": {
+    "message": "Ребёнок, для которого это, или null, если для владельца аккаунта."
+  },
+  "What the teacher asked for, in their words.": {
+    "message": "Что задал преподаватель, его словами."
+  },
+  "The ayahs to work on. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "Аяты, над которыми работать. Каждый записан как сура:аят, например 2:255, 2:1-20 или 2:285-3:9."
+  },
+  "Whether sending a recording is what finishes it.": {
+    "message": "Завершается ли задание отправкой записи чтения."
+  },
+  "The day it is due.": {
+    "message": "День, к которому его нужно сделать."
+  },
+  "Whether it is finished.": {
+    "message": "Сделано ли оно."
+  },
+  "The session it is about.": {
+    "message": "Занятие, к которому это относится."
+  },
+  "What the teacher wrote, as simple HTML.": {
+    "message": "Что написал преподаватель, в виде простого HTML."
+  },
+  "The portion. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "Часть. Каждая записана как сура:аят, например 2:255, 2:1-20 или 2:285-3:9."
+  },
+  "sabqi is recent, manzil is long-term.": {
+    "message": "sabqi — недавнее, manzil — давнее."
+  },
+  "How many days lie between two readings of it now.": {
+    "message": "Сколько дней сейчас между двумя повторениями."
+  },
+  "The next day to revise it.": {
+    "message": "Следующий день повторения."
+  },
+  "Whether part of it slipped last time.": {
+    "message": "Ускользнуло ли что-то в прошлый раз."
+  },
+  "sabaq is new, sabqi recent, manzil long-term.": {
+    "message": "sabaq — новое, sabqi — недавнее, manzil — давнее."
+  },
+  "What was recited. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "Что прочитано. Каждое записано как сура:аят, например 2:255, 2:1-20 или 2:285-3:9."
+  },
+  "Ayahs the teacher marked to repeat; empty when it passed. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "Аяты, которые преподаватель отметил для повторения; пусто, если всё закреплено. Каждый записан как сура:аят, например 2:255, 2:1-20 или 2:285-3:9."
+  },
+  "What the teacher set next. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "Что преподаватель задал дальше. Каждое записано как сура:аят, например 2:255, 2:1-20 или 2:285-3:9."
+  },
+  "The day the teacher heard it.": {
+    "message": "День, когда преподаватель это слушал."
+  },
+  "about": {
+    "message": "о проекте"
+  },
+  "calendar": {
+    "message": "календарь"
+  },
+  "sessions": {
+    "message": "занятия"
+  },
+  "privacy": {
+    "message": "конфиденциальность"
+  },
+  "deletion": {
+    "message": "удаление"
+  },
+  "account": {
+    "message": "аккаунт"
+  },
+  "settings": {
+    "message": "настройки"
+  },
+  "timezone": {
+    "message": "часовой пояс"
+  },
+  "security": {
+    "message": "безопасность"
+  },
+  "two-step sign-in": {
+    "message": "двухэтапный вход"
+  },
+  "recovery codes": {
+    "message": "коды восстановления"
+  },
+  "install": {
+    "message": "установка"
+  },
+  "start": {
+    "message": "начало"
+  },
+  "api": {
+    "message": "api"
+  },
+  "homework": {
+    "message": "домашнее задание"
+  },
+  "errors": {
+    "message": "ошибки"
+  },
+  "limits": {
+    "message": "лимиты"
+  },
+  "booking": {
+    "message": "запись на занятие"
+  },
+  "hifz": {
+    "message": "хифз"
+  },
+  "recitation": {
+    "message": "чтение наизусть"
+  },
+  "revision": {
+    "message": "повторение"
+  },
+  "session notes": {
+    "message": "заметки о занятии"
+  },
+  "assistants": {
+    "message": "помощники"
+  },
+  "mcp": {
+    "message": "mcp"
+  },
+  "claude": {
+    "message": "claude"
+  },
+  "chatgpt": {
+    "message": "chatgpt"
+  },
+  "developers": {
+    "message": "разработчикам"
+  },
+  "keys": {
+    "message": "ключи"
+  },
+  "webhooks": {
+    "message": "вебхуки"
+  },
+  "events": {
+    "message": "события"
+  },
+  "zaions": {
+    "message": "zaions"
+  },
+  "questions": {
+    "message": "вопросы"
+  },
+  "help": {
+    "message": "помощь"
+  },
+  "contact": {
+    "message": "связь"
+  },
+  "courses": {
+    "message": "курсы"
+  },
+  "quizzes": {
+    "message": "тесты"
+  },
+  "certificates": {
+    "message": "сертификаты"
+  },
+  "parents": {
+    "message": "родителям"
+  },
+  "children": {
+    "message": "дети"
+  },
+  "family": {
+    "message": "семья"
+  },
+  "teachers": {
+    "message": "преподаватели"
+  },
+  "free trial": {
+    "message": "пробное занятие"
+  },
+  "learning": {
+    "message": "учёба"
+  },
+  "quran": {
+    "message": "коран"
+  },
+  "tajweed": {
+    "message": "таджвид"
+  },
+  "memorising": {
+    "message": "заучивание"
+  },
+  "practice": {
+    "message": "практика"
+  },
+  "recordings": {
+    "message": "записи чтения"
+  },
+  "notifications": {
+    "message": "уведомления"
+  },
+  "reminders": {
+    "message": "напоминания"
+  },
+  "email": {
+    "message": "почта"
+  },
+  "sabaq": {
+    "message": "сабак"
+  },
+  "manzil": {
+    "message": "манзиль"
+  },
+  "moving": {
+    "message": "переход"
+  },
+  "comparison": {
+    "message": "сравнение"
+  },
+  "bookings": {
+    "message": "записи"
+  },
+  "group classes": {
+    "message": "группы"
+  },
+  "teaching": {
+    "message": "преподавание"
+  },
+  "studio": {
+    "message": "кабинет преподавателя"
+  },
+  "learners": {
+    "message": "ученики"
+  },
+  "announcements": {
+    "message": "объявления"
+  },
+  "profile": {
+    "message": "профиль"
+  },
+  "availability": {
+    "message": "расписание"
+  },
+  "plans": {
+    "message": "тарифы"
+  },
+  "pricing": {
+    "message": "цены"
+  },
+  "team": {
+    "message": "команда"
+  },
+  "spoken notes": {
+    "message": "надиктованные заметки"
+  },
+  "white-label": {
+    "message": "white-label"
+  },
+  "licence": {
+    "message": "лицензия"
+  },
+  "domain": {
+    "message": "домен"
+  },
+  "branding": {
+    "message": "оформление"
+  },
+  "updates": {
+    "message": "обновления"
+  },
+  "verification": {
+    "message": "проверка"
+  },
+  "name": {
+    "message": "Команда Tilawah"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "link.item.label.Feed": {
+    "message": "Новости по RSS"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Карта сайта"
+  },
+  "link.item.label.What’s new": {
+    "message": "Что нового"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Ещё от Zaions"
+  },
+  "link.item.label.In your browser": {
+    "message": "В браузере"
+  },
+  "link.item.label.Learn": {
+    "message": "Учиться"
+  },
+  "link.item.label.Teach": {
+    "message": "Преподавать"
+  },
+  "link.item.label.Developers": {
+    "message": "Разработчикам"
+  },
+  "link.item.label.White-label": {
+    "message": "White-label"
+  },
+  "link.title.Get Tilawah": {
+    "message": "Получить Tilawah"
+  },
+  "link.title.Guides": {
+    "message": "Руководства"
+  },
+  "link.title.Build": {
+    "message": "Разработка"
+  },
+  "link.title.This site": {
+    "message": "Этот сайт"
+  },
+  "link.item.label.Your account": {
+    "message": "Ваш аккаунт"
+  },
+  "link.item.label.Questions": {
+    "message": "Вопросы"
+  },
+  "link.item.label.Get help": {
+    "message": "Помощь"
+  },
+  "link.item.label.Moving to Tilawah": {
+    "message": "Переход на Tilawah"
+  },
+  "link.item.label.On your home screen": {
+    "message": "На главном экране"
+  },
+  "link.item.label.Pricing": {
+    "message": "Цены"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "Политика конфиденциальности"
+  },
+  "link.item.label.Terms of Service": {
+    "message": "Условия использования"
+  },
+  "link.item.label.About the developer": {
+    "message": "О разработчике"
+  },
+  "link.item.label.llms.txt": {
+    "message": "llms.txt"
+  },
+  "copyright": {
+    "message": "<a href=\"https://aoneahsan.com\" target=\"_blank\" rel=\"noopener\">сделано с любовью командой Zaions</a>"
+  }
+}

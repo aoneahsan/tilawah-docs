@@ -1,0 +1,23 @@
+{
+  "title": {
+    "message": "Справка Tilawah"
+  },
+  "item.label.Learn": {
+    "message": "Учиться"
+  },
+  "item.label.Teach": {
+    "message": "Преподавать"
+  },
+  "item.label.Developers": {
+    "message": "Разработчикам"
+  },
+  "item.label.White-label": {
+    "message": "White-label"
+  },
+  "item.label.Get Tilawah": {
+    "message": "Получить Tilawah"
+  },
+  "item.label.Open Tilawah": {
+    "message": "Открыть Tilawah"
+  }
+}

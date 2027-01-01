@@ -1,0 +1,34 @@
+---
+title: "Домашнее задание"
+title_meta: "Домашние задания в API Tilawah"
+description: "Читайте задания аккаунта и его детей и отмечайте их сделанными через API Tilawah. Все поля и фильтры и пример каждого запроса."
+sidebar_position: 3
+topics: [api, homework]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Что преподаватель попросил сделать между уроками.
+
+## Запросы {#calls}
+
+<Calls resource="homework" />
+
+## Отметить сделанным {#done}
+
+```bash
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "done": true }'
+```
+
+Изменить можно только `done`. Задание с `needs_recording` завершает [сама запись](../../learn/recordings.md), отправленная со страницы «Практика».
+
+## Фильтры {#filters}
+
+<Filters resource="homework" />
+
+## Поля {#fields}
+
+<Fields resource="homework" />

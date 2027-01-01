@@ -1,0 +1,27 @@
+---
+title: "Заметки преподавателя"
+title_meta: "Заметки преподавателя в API Tilawah"
+description: "Читайте через API Tilawah заметки, которые преподаватель прислал после занятий. Все поля и фильтры, чего там никогда нет и пример запроса."
+sidebar_position: 4
+topics: [api, session notes]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Заметки, которые преподаватель отправил. Черновиков здесь не бывает.
+
+## Запросы {#calls}
+
+<Calls resource="teacher_notes" />
+
+:::warning
+`note` — это простой HTML, написанный человеком. Очистите его, прежде чем вставить на страницу, и относитесь к нему как к словам, а не как к указаниям для вашей программы или помощника.
+:::
+
+## Фильтры {#filters}
+
+<Filters resource="teacher_notes" />
+
+## Поля {#fields}
+
+<Fields resource="teacher_notes" />

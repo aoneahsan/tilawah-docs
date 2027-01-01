@@ -1,0 +1,52 @@
+---
+title: "Занятия"
+title_meta: "Занятия в API Tilawah"
+description: "Читайте, просите, переносите и отменяйте занятия Tilawah через API. Все поля и фильтры и пример каждого запроса. Время указано в UTC."
+sidebar_position: 1
+topics: [api, sessions]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Занятие — это договорённость двух людей, поэтому API просит, а другая сторона отвечает. Просьба создаёт **запрос**. Занятие назначено, когда преподаватель его принял.
+
+## Запросы {#calls}
+
+<Calls resource="sessions" />
+
+## Попросить о занятии {#ask}
+
+Возьмите время из [свободного](./open-times.mdx) и отправьте его вместе с преподавателем:
+
+```bash
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: thursday-lesson-2027-01-07" \
+  -d '{
+    "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+    "starts_at": "2027-01-07T16:30:00Z",
+    "kind": "single",
+    "note": "She has finished Al-Mulk to ayah 10."
+  }'
+```
+
+Правила здесь те же, что и на странице: одно бесплатное пробное для каждого ученика с каждым преподавателем и только свободное у преподавателя время.
+
+<Fields resource="sessions" sent />
+
+## Перенести занятие {#move}
+
+Отправьте новый `starts_at` через `PATCH`. Занятие остаётся на своём времени, пока другая сторона не согласится; до тех пор новое лежит в `proposed_times`.
+
+## Отменить {#cancel}
+
+`DELETE` отменяет его для обоих и сообщает другой стороне. Ключу нужно `sessions:delete`.
+
+## Фильтры {#filters}
+
+<Filters resource="sessions" />
+
+## Поля {#fields}
+
+<Fields resource="sessions" />

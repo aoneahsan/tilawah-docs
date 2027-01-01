@@ -1,0 +1,25 @@
+---
+title: "Прослушанное"
+title_meta: "Прослушанное в API Tilawah"
+description: "Читайте через API Tilawah, какие части слушал преподаватель, что повторить и что задано дальше. Все поля и фильтры и пример запроса."
+sidebar_position: 6
+topics: [api, hifz, recitation]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Каждый раз, когда преподаватель выслушал часть и отметил её.
+
+## Запросы {#calls}
+
+<Calls resource="recitations" />
+
+Часть сдана, когда `to_repeat` пуст. В этот момент вашим вебхукам уходит и [`portion.passed`](../webhooks.md#events).
+
+## Фильтры {#filters}
+
+<Filters resource="recitations" />
+
+## Поля {#fields}
+
+<Fields resource="recitations" />

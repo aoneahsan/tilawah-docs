@@ -1,0 +1,29 @@
+{
+  "sidebar.guides.category.More from Zaions": {
+    "message": "Ещё от Zaions"
+  },
+  "sidebar.guides.category.Learn": {
+    "message": "Учиться"
+  },
+  "sidebar.guides.category.Teach": {
+    "message": "Преподавать"
+  },
+  "sidebar.guides.category.Developers": {
+    "message": "Разработчикам"
+  },
+  "sidebar.guides.category.White-label": {
+    "message": "White-label"
+  },
+  "sidebar.guides.category.Your account": {
+    "message": "Ваш аккаунт"
+  },
+  "sidebar.guides.category.Moving to Tilawah": {
+    "message": "Переход на Tilawah"
+  },
+  "version.label": {
+    "message": "Следующий"
+  },
+  "sidebar.guides.category.API basics": {
+    "message": "Основы API"
+  }
+}
