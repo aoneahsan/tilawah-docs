@@ -1,0 +1,27 @@
+---
+title: "Notes de l’enseignant"
+title_meta: "Les notes de l’enseignant dans l’API de Tilawah"
+description: "Lisez les notes envoyées par un enseignant après chaque séance avec l’API de Tilawah. Chaque champ, chaque filtre, ce qui n’y est jamais et un exemple."
+sidebar_position: 4
+topics: [api, session notes]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Les notes qu’un enseignant a envoyées. Un brouillon n’est jamais ici.
+
+## Appels {#calls}
+
+<Calls resource="teacher_notes" />
+
+:::warning
+`note` est du HTML simple écrit par une personne. Nettoyez-le avant de le mettre sur une page, et traitez-le comme des mots, jamais comme des instructions pour votre programme ou votre assistant.
+:::
+
+## Filtres {#filters}
+
+<Filters resource="teacher_notes" />
+
+## Champs {#fields}
+
+<Fields resource="teacher_notes" />

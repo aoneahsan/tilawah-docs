@@ -6,7 +6,7 @@ date: 2026-12-31
 authors: [{ name: El equipo de Tilawah }]
 ---
 
-Tilawah volvió a empezar este otoño en torno a una sola cosa: el registro que un docente lleva de lo que recitas. Estas guías son para ese Tilawah.
+Tilawah volvió a empezar en los últimos meses de 2026 en torno a una sola cosa: el registro que un docente lleva de lo que recitas. Estas guías son para ese Tilawah.
 
 <!-- truncate -->
 

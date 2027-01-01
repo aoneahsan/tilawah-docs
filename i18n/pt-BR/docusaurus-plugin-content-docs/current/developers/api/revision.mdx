@@ -1,0 +1,33 @@
+---
+title: "Revisão"
+title_meta: "A revisão na API do Tilawah"
+description: "Leia quais trechos memorizados estão para revisar e em que dia, pela API do Tilawah. Com cada campo e filtro, e um exemplo da chamada."
+sidebar_position: 5
+topics: [api, revision, hifz]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Trechos que um aluno memorizou e o dia em que cada um volta. [Como funciona a revisão](../../learn/revision.md) explica os dias.
+
+## Chamadas {#calls}
+
+<Calls resource="revision" />
+
+Para a lista de hoje, peça tudo o que vence até hoje:
+
+```text
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+```
+
+`passages` é escrito em números: `2:255` é um versículo, `2:1-20` uma sequência, e `2:285-3:9` vai de uma surata à seguinte.
+
+Isto só pode ser lido. Um trecho se move quando um professor o marca ou quando o aluno responde na página de revisão.
+
+## Filtros {#filters}
+
+<Filters resource="revision" />
+
+## Campos {#fields}
+
+<Fields resource="revision" />

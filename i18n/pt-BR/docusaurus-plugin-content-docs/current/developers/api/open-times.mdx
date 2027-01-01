@@ -1,0 +1,27 @@
+---
+title: "Horários livres"
+title_meta: "Os horários livres na API do Tilawah"
+description: "Encontre horários livres nas próximas duas semanas com os professores com quem uma conta já aprende. Com cada campo e filtro, e um exemplo da chamada."
+sidebar_position: 2
+topics: [api, booking]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Horários livres nos próximos 14 dias com professores com quem esta conta já aprende. Com a chave de um professor, são os horários livres dele.
+
+A primeira aula com um professor novo é reservada no [diretório](https://tilawah.aoneahsan.com/pt-BR/teachers), onde você pode ler sobre ele antes.
+
+## Chamadas {#calls}
+
+<Calls resource="open_times" />
+
+Um horário pode ser ocupado entre você o ler e o pedir. Você recebe então `409`; leia a lista de novo e pegue outro.
+
+## Filtros {#filters}
+
+<Filters resource="open_times" />
+
+## Campos {#fields}
+
+<Fields resource="open_times" />

@@ -1,0 +1,33 @@
+---
+title: "Révision"
+title_meta: "La révision dans l’API de Tilawah"
+description: "Lisez quelles portions mémorisées sont à réviser, et quel jour, avec l’API de Tilawah. Avec chaque champ et chaque filtre, et un exemple de l’appel."
+sidebar_position: 5
+topics: [api, revision, hifz]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Les portions qu’un apprenant a mémorisées, et le jour où chacune revient. [Comment marche la révision](../../learn/revision.md) explique les jours.
+
+## Appels {#calls}
+
+<Calls resource="revision" />
+
+Pour la liste du jour, demandez tout ce qui est dû jusqu’à aujourd’hui :
+
+```text
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+```
+
+`passages` s’écrit en chiffres : `2:255` est un verset, `2:1-20` une suite, et `2:285-3:9` va d’une sourate à la suivante.
+
+Ceci se lit seulement. Une portion bouge quand un enseignant la note, ou quand l’apprenant répond sur la page de révision.
+
+## Filtres {#filters}
+
+<Filters resource="revision" />
+
+## Champs {#fields}
+
+<Fields resource="revision" />

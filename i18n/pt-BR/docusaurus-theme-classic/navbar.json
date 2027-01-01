@@ -1,0 +1,23 @@
+{
+  "title": {
+    "message": "Guias do Tilawah"
+  },
+  "item.label.Learn": {
+    "message": "Aprender"
+  },
+  "item.label.Teach": {
+    "message": "Ensinar"
+  },
+  "item.label.Developers": {
+    "message": "Desenvolvedores"
+  },
+  "item.label.White-label": {
+    "message": "White-label"
+  },
+  "item.label.Get Tilawah": {
+    "message": "Obter o Tilawah"
+  },
+  "item.label.Open Tilawah": {
+    "message": "Abrir o Tilawah"
+  }
+}

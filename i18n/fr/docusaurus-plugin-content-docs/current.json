@@ -1,0 +1,29 @@
+{
+  "sidebar.guides.category.More from Zaions": {
+    "message": "D’autres produits Zaions"
+  },
+  "sidebar.guides.category.Learn": {
+    "message": "Apprendre"
+  },
+  "sidebar.guides.category.Teach": {
+    "message": "Enseigner"
+  },
+  "sidebar.guides.category.Developers": {
+    "message": "Développeurs"
+  },
+  "sidebar.guides.category.White-label": {
+    "message": "Marque blanche"
+  },
+  "sidebar.guides.category.Your account": {
+    "message": "Votre compte"
+  },
+  "sidebar.guides.category.Moving to Tilawah": {
+    "message": "Venir sur Tilawah"
+  },
+  "version.label": {
+    "message": "Suivante"
+  },
+  "sidebar.guides.category.API basics": {
+    "message": "Les bases de l’API"
+  }
+}

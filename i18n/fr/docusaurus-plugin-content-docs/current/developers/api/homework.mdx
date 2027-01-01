@@ -1,0 +1,34 @@
+---
+title: "Devoirs"
+title_meta: "Les devoirs dans l’API de Tilawah"
+description: "Lisez les devoirs d’un compte et de ses enfants, et marquez-les faits, avec l’API de Tilawah. Avec chaque champ et chaque filtre, et un exemple de chaque appel."
+sidebar_position: 3
+topics: [api, homework]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Ce qu’un enseignant a demandé entre les leçons.
+
+## Appels {#calls}
+
+<Calls resource="homework" />
+
+## Le marquer fait {#done}
+
+```bash
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "done": true }'
+```
+
+`done` est le seul champ que vous pouvez changer. Un devoir avec `needs_recording` se termine par [l’enregistrement lui-même](../../learn/recordings.md), envoyé depuis la page Entraînement.
+
+## Filtres {#filters}
+
+<Filters resource="homework" />
+
+## Champs {#fields}
+
+<Fields resource="homework" />

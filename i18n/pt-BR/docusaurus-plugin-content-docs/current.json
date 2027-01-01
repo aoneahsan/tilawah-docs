@@ -1,0 +1,29 @@
+{
+  "sidebar.guides.category.More from Zaions": {
+    "message": "Mais da Zaions"
+  },
+  "sidebar.guides.category.Learn": {
+    "message": "Aprender"
+  },
+  "sidebar.guides.category.Teach": {
+    "message": "Ensinar"
+  },
+  "sidebar.guides.category.Developers": {
+    "message": "Desenvolvedores"
+  },
+  "sidebar.guides.category.White-label": {
+    "message": "White-label"
+  },
+  "sidebar.guides.category.Your account": {
+    "message": "Sua conta"
+  },
+  "sidebar.guides.category.Moving to Tilawah": {
+    "message": "Vir para o Tilawah"
+  },
+  "version.label": {
+    "message": "Próxima"
+  },
+  "sidebar.guides.category.API basics": {
+    "message": "Noções da API"
+  }
+}

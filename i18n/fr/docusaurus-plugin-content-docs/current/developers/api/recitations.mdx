@@ -1,0 +1,25 @@
+---
+title: "Récitations"
+title_meta: "Les récitations dans l’API de Tilawah"
+description: "Lisez les portions qu’un enseignant a entendues, ce qui est à reprendre et ce qui vient ensuite, avec l’API de Tilawah. Chaque champ, chaque filtre et un exemple."
+sidebar_position: 6
+topics: [api, hifz, recitation]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Chaque fois qu’un enseignant a entendu une portion et l’a notée.
+
+## Appels {#calls}
+
+<Calls resource="recitations" />
+
+Une portion est acquise quand `to_repeat` est vide. Ce moment envoie aussi [`portion.passed`](../webhooks.md#events) à vos webhooks.
+
+## Filtres {#filters}
+
+<Filters resource="recitations" />
+
+## Champs {#fields}
+
+<Fields resource="recitations" />

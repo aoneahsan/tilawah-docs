@@ -1,0 +1,34 @@
+---
+title: "Tarefas"
+title_meta: "As tarefas na API do Tilawah"
+description: "Leia as tarefas de uma conta e dos filhos dela, e marque-as como feitas, pela API do Tilawah. Com cada campo e filtro, e um exemplo de cada chamada."
+sidebar_position: 3
+topics: [api, homework]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+O que um professor pediu entre as aulas.
+
+## Chamadas {#calls}
+
+<Calls resource="homework" />
+
+## Marque como feita {#done}
+
+```bash
+curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "done": true }'
+```
+
+`done` é o único campo que você pode alterar. Uma tarefa com `needs_recording` é concluída pela [própria gravação](../../learn/recordings.md), enviada na página Prática.
+
+## Filtros {#filters}
+
+<Filters resource="homework" />
+
+## Campos {#fields}
+
+<Fields resource="homework" />

@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "Nouveautés"
+  },
+  "description": {
+    "message": "Ce qui a changé dans Tilawah et dans ces guides, du plus récent au plus ancien : nouvelles parties, nouvelles pages et nouveaux articles, avec un lien vers le guide."
+  },
+  "sidebar.title": {
+    "message": "Ces derniers temps"
+  }
+}

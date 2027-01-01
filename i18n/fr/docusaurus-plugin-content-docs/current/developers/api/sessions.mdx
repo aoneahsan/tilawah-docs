@@ -1,0 +1,52 @@
+---
+title: "Séances"
+title_meta: "Les séances dans l’API de Tilawah"
+description: "Lisez, demandez, déplacez et annulez des séances Tilawah avec l’API, avec chaque champ, chaque filtre et un exemple de chaque appel. Les heures sont en UTC."
+sidebar_position: 1
+topics: [api, sessions]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Une séance est un accord entre deux personnes : l’API demande donc et l’autre partie répond. En demander une crée une **demande**. Elle est réservée dès que l’enseignant accepte.
+
+## Appels {#calls}
+
+<Calls resource="sessions" />
+
+## Demander une séance {#ask}
+
+Prenez une heure dans les [heures libres](./open-times.mdx) et envoyez-la avec l’enseignant :
+
+```bash
+curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
+  -H "Authorization: Bearer $TILAWAH_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: thursday-lesson-2027-01-07" \
+  -d '{
+    "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
+    "starts_at": "2027-01-07T16:30:00Z",
+    "kind": "single",
+    "note": "She has finished Al-Mulk to ayah 10."
+  }'
+```
+
+Une réservation suit ici les mêmes règles que sur la page : un essai gratuit pour chaque apprenant avec chaque enseignant, et seulement des heures que l’enseignant a libres.
+
+<Fields resource="sessions" sent />
+
+## En déplacer une {#move}
+
+Envoyez un nouveau `starts_at` avec `PATCH`. La séance garde son heure jusqu’à l’accord de l’autre partie ; en attendant, la nouvelle est dans `proposed_times`.
+
+## En annuler une {#cancel}
+
+`DELETE` l’annule pour les deux et prévient l’autre partie. La clé a besoin de `sessions:delete`.
+
+## Filtres {#filters}
+
+<Filters resource="sessions" />
+
+## Champs {#fields}
+
+<Fields resource="sessions" />

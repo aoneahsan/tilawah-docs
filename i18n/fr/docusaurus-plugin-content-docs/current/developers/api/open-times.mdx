@@ -1,0 +1,27 @@
+---
+title: "Heures libres"
+title_meta: "Les heures libres dans l’API de Tilawah"
+description: "Trouvez des heures libres dans les deux semaines à venir avec les enseignants d’un compte. Avec chaque champ et chaque filtre, et un exemple de l’appel."
+sidebar_position: 2
+topics: [api, booking]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Les heures libres des 14 prochains jours avec les enseignants de ce compte. Avec la clé d’un enseignant, ce sont ses propres heures libres.
+
+Une première leçon avec un nouvel enseignant se réserve dans [l’annuaire](https://tilawah.aoneahsan.com/fr/teachers), où vous pouvez d’abord lire son profil.
+
+## Appels {#calls}
+
+<Calls resource="open_times" />
+
+Une heure peut partir entre votre lecture et votre demande. Vous recevez alors `409` ; relisez la liste et prenez-en une autre.
+
+## Filtres {#filters}
+
+<Filters resource="open_times" />
+
+## Champs {#fields}
+
+<Fields resource="open_times" />

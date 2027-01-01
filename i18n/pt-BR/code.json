@@ -1,0 +1,1361 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "Esta página deu erro."
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Voltar para o topo"
+  },
+  "theme.blog.archive.title": {
+    "message": "Arquivo"
+  },
+  "theme.blog.archive.description": {
+    "message": "Arquivo"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Navegação da página de listagem do blog"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Publicações mais recentes"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Publicações mais antigas"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Navegação da página de publicação do blog"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Publicação mais recente"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Publicação mais antiga"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Ver todas as etiquetas"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "modo do sistema"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "modo claro"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "modo escuro"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Mudar entre modo claro e escuro ({mode} está ativo)"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Trilha"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Páginas de documento"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Anterior"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Próxima"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Um documento marcado|{count} documentos marcados"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} com \"{tagName}\""
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Versão: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Esta é uma documentação não lançada da versão {versionLabel} para {siteTitle}."
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Esta é a documentação para {siteTitle} {versionLabel}, que não é mais mantida ativamente."
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Para a documentação atualizada, consulte a {latestVersionLink} ({versionLabel})."
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "versão mais recente"
+  },
+  "theme.common.editThisPage": {
+    "message": "Editar esta página"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Link direto para {heading}"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " em {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " por {user}"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Última atualização{atDate}{byUser}"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versões"
+  },
+  "theme.NotFound.title": {
+    "message": "Página não encontrada"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Etiquetas:"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Fechar"
+  },
+  "theme.admonition.caution": {
+    "message": "cuidado"
+  },
+  "theme.admonition.danger": {
+    "message": "perigo"
+  },
+  "theme.admonition.info": {
+    "message": "informação"
+  },
+  "theme.admonition.note": {
+    "message": "observação"
+  },
+  "theme.admonition.tip": {
+    "message": "dica"
+  },
+  "theme.admonition.warning": {
+    "message": "aviso"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navegação das publicações recentes do blog"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Expandir a categoria '{label}'"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Recolher a categoria '{label}'"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(abre em uma nova aba)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Navegação principal"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Línguas"
+  },
+  "theme.NotFound.p1": {
+    "message": "Não foi possível encontrar o que você está procurando."
+  },
+  "theme.NotFound.p2": {
+    "message": "Por favor, entre em contato com o dono do site que ligou você à URL original e informe que o link está quebrado."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Nesta página"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Ler mais"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Ler mais sobre {title}"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Um minuto para ler|{readingTime} min para ler"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Página Inicial"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copiar"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copiado"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copiar código para a área de transferência"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Alternar quebra de linha"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Recolher painel lateral"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Recolher painel lateral"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Painel lateral de documentos"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Fechar painel de navegação"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Voltar para o menu principal"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Alternar painel de navegação"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expandir a seleção"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Recolher a seleção"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Expandir painel lateral"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Expandir painel lateral"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Nenhum resultado"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Ver todos os resultados fora de “{context}”"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Ver todos os resultados em “{context}”"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos os resultados"
+  },
+  "theme.SearchBar.label": {
+    "message": "Buscar"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultados da busca por “{query}”"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Buscar na documentação"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Em todo o site"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 página encontrada|{count} páginas encontradas"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Nenhuma página encontrada"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Uma publicação|{count} publicações"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} com a etiqueta \"{tagName}\""
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Autores"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Ver todos os autores"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Este autor ainda não escreveu nenhuma publicação."
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Página não listada"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Esta página não está listada. Mecanismos de busca não irão indexá-la, e somente usuários que possuam o link direto poderão acessá-la"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Página de rascunho"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Esta página é um rascunho. Ela estará visível apenas no desenvolvimento e será excluída da compilação de produção."
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 item|{count} itens"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Tentar novamente"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Pular para o conteúdo principal"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Etiquetas"
+  },
+  "docs.api.list_of": {
+    "message": "lista de {kind}"
+  },
+  "docs.api.or_null": {
+    "message": "{kind}, ou null"
+  },
+  "docs.api.up_to": {
+    "message": "Até {count} caracteres."
+  },
+  "docs.api.order": {
+    "message": "A ordem: {orders}. Um sinal de menos inverte."
+  },
+  "docs.ecosystem.visit": {
+    "message": "Visitar {name}"
+  },
+  "docs.ecosystem.place": {
+    "message": "{at} de {count}"
+  },
+  "docs.feed.item.published": {
+    "message": "Publicado em {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "Feed RSS"
+  },
+  "docs.feed.tab": {
+    "message": "Novidades por RSS"
+  },
+  "docs.feed.meta.description": {
+    "message": "Novas publicações sobre o Tilawah e estes guias, da mais recente à mais antiga. Leia aqui ou copie o endereço para o seu leitor de RSS e receba cada uma."
+  },
+  "docs.feed.intro": {
+    "message": "O que mudou, começando pelo mais recente."
+  },
+  "docs.feed.rss.heading": {
+    "message": "Seguir por RSS"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS é uma lista simples de publicações que os apps de leitura conferem por você. Copie o link abaixo para o seu e as novas publicações aparecem lá sozinhas."
+  },
+  "docs.feed.rss.link_label": {
+    "message": "Link RSS"
+  },
+  "docs.feed.copy": {
+    "message": "Copiar link"
+  },
+  "docs.feed.copied": {
+    "message": "Copiado"
+  },
+  "docs.feed.copy_failed": {
+    "message": "Não foi possível copiar. Selecione o link e copie você mesmo."
+  },
+  "docs.feed.atom.label": {
+    "message": "Feed Atom"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Feed Atom"
+  },
+  "docs.feed.atom.hint": {
+    "message": "As mesmas publicações em Atom."
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "As mesmas publicações em Atom."
+  },
+  "docs.feed.item.read": {
+    "message": "Ler a publicação"
+  },
+  "docs.feed.empty.title": {
+    "message": "Ainda não há publicações"
+  },
+  "docs.feed.empty.body": {
+    "message": "A primeira aparece aqui, e no seu leitor de RSS, quando for publicada."
+  },
+  "docs.compare.read": {
+    "message": "Lido em {pages} em {day}. Se hoje disserem outra coisa, vale o que está lá. A comparação completa está em {site}."
+  },
+  "docs.compare.pages": {
+    "message": "as páginas de {name}"
+  },
+  "docs.compare.costs": {
+    "message": "Quanto custa {name}"
+  },
+  "docs.sitemap.title": {
+    "message": "Mapa do site"
+  },
+  "docs.sitemap.tab": {
+    "message": "Todos os guias em uma página"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Todos os guias do Tilawah em uma página, com busca: aprender, ensinar, sua conta, a API, o white-label, vir de outros serviços e as novidades."
+  },
+  "docs.sitemap.intro": {
+    "message": "Todos os guias, na ordem em que você vai precisar deles."
+  },
+  "docs.sitemap.files.label": {
+    "message": "Arquivos"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "A mesma lista, no formato que os buscadores leem."
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "Novas publicações do blog, para o seu leitor de RSS."
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "Feed RSS"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "As mesmas publicações do feed.xml, no endereço do blog."
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "Um resumo dos guias em texto simples, com um link para cada página."
+  },
+  "docs.sitemap.search.label": {
+    "message": "Buscar páginas"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "Tente “hifz” ou “agenda”"
+  },
+  "docs.sitemap.search.count": {
+    "message": "1 página|{count} páginas"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "1 página corresponde a “{query}”|{count} páginas correspondem a “{query}”"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "Comece aqui"
+  },
+  "Start here": {
+    "message": "Comece aqui"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "Novidades"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "Nenhuma página corresponde a “{query}”"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "Tente uma palavra mais curta ou limpe a busca para ver todas as páginas."
+  },
+  "docs.sitemap.empty.action": {
+    "message": "Limpar busca"
+  },
+  "docs.news.tab": {
+    "message": "Novidades do Tilawah"
+  },
+  "Call": {
+    "message": "Chamada"
+  },
+  "What it does": {
+    "message": "O que faz"
+  },
+  "Needs": {
+    "message": "Precisa de"
+  },
+  "Add to the address": {
+    "message": "Acrescente ao endereço"
+  },
+  "Meaning": {
+    "message": "Significado"
+  },
+  "Field": {
+    "message": "Campo"
+  },
+  "Kind": {
+    "message": "Tipo"
+  },
+  "required": {
+    "message": "obrigatório"
+  },
+  "(opens in a new tab)": {
+    "message": "(abre em uma nova aba)"
+  },
+  "View": {
+    "message": "Visualização"
+  },
+  "Product": {
+    "message": "Produto"
+  },
+  "What it’s for": {
+    "message": "Para que serve"
+  },
+  "On": {
+    "message": "Disponível em"
+  },
+  "More from Zaions": {
+    "message": "Mais da Zaions"
+  },
+  "Tilawah is one of the things Ahsan Mahmood and Zaions make. These are the others.": {
+    "message": "O Tilawah é uma das coisas que Ahsan Mahmood e a Zaions fazem. Estas são as outras."
+  },
+  "Earlier products": {
+    "message": "Produtos anteriores"
+  },
+  "Later products": {
+    "message": "Próximos produtos"
+  },
+  "See all products from Zaions": {
+    "message": "Ver todos os produtos da Zaions"
+  },
+  "Language": {
+    "message": "Idioma"
+  },
+  "Free": {
+    "message": "Grátis"
+  },
+  "What its pages say it has": {
+    "message": "O que as páginas dele dizem que tem"
+  },
+  "What": {
+    "message": "O quê"
+  },
+  "For programs": {
+    "message": "Para programas"
+  },
+  "the API, described for machines": {
+    "message": "a API, descrita para máquinas"
+  },
+  "every page above in one file": {
+    "message": "todas as páginas acima em um arquivo"
+  },
+  "Cards": {
+    "message": "Cartões"
+  },
+  "List": {
+    "message": "Lista"
+  },
+  "Table": {
+    "message": "Tabela"
+  },
+  "Play": {
+    "message": "Tocar"
+  },
+  "Pause": {
+    "message": "Pausar"
+  },
+  "A page of them": {
+    "message": "Uma página da lista"
+  },
+  "One of them": {
+    "message": "Um item"
+  },
+  "Make one": {
+    "message": "Criar um"
+  },
+  "Change one": {
+    "message": "Alterar um"
+  },
+  "Cancel one": {
+    "message": "Cancelar uma"
+  },
+  "{field} on or after this value": {
+    "message": "{field} neste valor ou depois"
+  },
+  "{field} after this value": {
+    "message": "{field} depois deste valor"
+  },
+  "{field} before this value": {
+    "message": "{field} antes deste valor"
+  },
+  "{field} on or before this value": {
+    "message": "{field} neste valor ou antes"
+  },
+  "{field} exactly this value": {
+    "message": "{field} exatamente neste valor"
+  },
+  "{price} a month": {
+    "message": "{price} por mês"
+  },
+  "{price} a session": {
+    "message": "{price} por sessão"
+  },
+  "{price} an hour": {
+    "message": "{price} por hora"
+  },
+  "{price} a student each month": {
+    "message": "{price} por aluno por mês"
+  },
+  "Yes": {
+    "message": "Sim"
+  },
+  "No": {
+    "message": "Não"
+  },
+  "Partly": {
+    "message": "Em parte"
+  },
+  "One tutor": {
+    "message": "Um tutor"
+  },
+  "30 days free, no card": {
+    "message": "30 dias grátis, sem cartão"
+  },
+  "Each extra tutor or staff member": {
+    "message": "Cada tutor ou funcionário extra"
+  },
+  "A student portal that parents can read": {
+    "message": "Um portal do aluno que os responsáveis podem ler"
+  },
+  "Works with Zoom and Lessonspace": {
+    "message": "Funciona com Zoom e Lessonspace"
+  },
+  "Connects through Zapier": {
+    "message": "Conecta pelo Zapier"
+  },
+  "Starter": {
+    "message": "Starter"
+  },
+  "plus $0.35 for each student’s lesson": {
+    "message": "mais US$ 0,35 pela aula de cada aluno"
+  },
+  "Growth": {
+    "message": "Growth"
+  },
+  "plus $0.21 for each student’s lesson": {
+    "message": "mais US$ 0,21 pela aula de cada aluno"
+  },
+  "Premium": {
+    "message": "Premium"
+  },
+  "plus $0.08 for each student’s lesson; five branches included": {
+    "message": "mais US$ 0,08 pela aula de cada aluno; cinco filiais incluídas"
+  },
+  "On Growth and Premium": {
+    "message": "No Growth e no Premium"
+  },
+  "Pay as you go": {
+    "message": "Pague pelo uso"
+  },
+  "from; 3.85% card fee": {
+    "message": "a partir de; taxa de cartão de 3,85%"
+  },
+  "Startup": {
+    "message": "Startup"
+  },
+  "from; 3.5% card fee": {
+    "message": "a partir de; taxa de cartão de 3,5%"
+  },
+  "Enterprise": {
+    "message": "Enterprise"
+  },
+  "from": {
+    "message": "a partir de"
+  },
+  "Pay per session": {
+    "message": "Pagamento por sessão"
+  },
+  "200 sessions come to $160 a month": {
+    "message": "200 sessões dão US$ 160 por mês"
+  },
+  "Families can book a first consultation": {
+    "message": "Famílias podem reservar uma primeira consulta"
+  },
+  "Chat between tutors, students and parents": {
+    "message": "Chat entre tutores, alunos e responsáveis"
+  },
+  "7 days free, no card": {
+    "message": "7 dias grátis, sem cartão"
+  },
+  "Business": {
+    "message": "Business"
+  },
+  "Standard, up to 100 students": {
+    "message": "Standard, até 100 alunos"
+  },
+  "14 days free, no card": {
+    "message": "14 dias grátis, sem cartão"
+  },
+  "Pro, up to 100 students": {
+    "message": "Pro, até 100 alunos"
+  },
+  "Standard, up to 2,000 students": {
+    "message": "Standard, até 2.000 alunos"
+  },
+  "paid yearly": {
+    "message": "pagamento anual"
+  },
+  "Plus, up to 300 students": {
+    "message": "Plus, até 300 alunos"
+  },
+  "Enterprise, up to 500 students": {
+    "message": "Enterprise, até 500 alunos"
+  },
+  "Starter, 25 students": {
+    "message": "Starter, 25 alunos"
+  },
+  "Basic, 60 students": {
+    "message": "Basic, 60 alunos"
+  },
+  "Standard, 100 students": {
+    "message": "Standard, 100 alunos"
+  },
+  "Ultimate, 350 students": {
+    "message": "Ultimate, 350 alunos"
+  },
+  "The school, with its first student": {
+    "message": "A escola, com o primeiro aluno"
+  },
+  "a base of $19.99 and $2 for the student; 30 days free": {
+    "message": "uma base de US$ 19,99 e US$ 2 pelo aluno; 30 dias grátis"
+  },
+  "Students 2 to 20": {
+    "message": "Alunos 2 a 20"
+  },
+  "Students 21 to 50": {
+    "message": "Alunos 21 a 50"
+  },
+  "Students 51 to 200": {
+    "message": "Alunos 51 a 200"
+  },
+  "Students 201 and up": {
+    "message": "Do aluno 201 em diante"
+  },
+  "Tracks each lesson; the page doesn’t say by ayah": {
+    "message": "Acompanha cada aula; a página não diz se por versículo"
+  },
+  "Parents are kept informed; the page doesn’t say how": {
+    "message": "Os responsáveis são informados; a página não diz como"
+  },
+  "Every feature": {
+    "message": "Todos os recursos"
+  },
+  "no ads": {
+    "message": "sem anúncios"
+  },
+  "Muntazim Lite, up to 75 students": {
+    "message": "Muntazim Lite, até 75 alunos"
+  },
+  "a flat rate; the page gives no period": {
+    "message": "um valor fixo; a página não informa o período"
+  },
+  "76 to 150 students": {
+    "message": "76 a 150 alunos"
+  },
+  "151 to 300 students": {
+    "message": "151 a 300 alunos"
+  },
+  "501 students and more": {
+    "message": "501 alunos ou mais"
+  },
+  "An app for parents; the page doesn’t name the stores": {
+    "message": "Um app para responsáveis; a página não diz em quais lojas"
+  },
+  "Connect, up to 10 students": {
+    "message": "Connect, até 10 alunos"
+  },
+  "$468 paid yearly": {
+    "message": "US$ 468 pagos por ano"
+  },
+  "Manage, up to 10 students": {
+    "message": "Manage, até 10 alunos"
+  },
+  "$948 paid yearly": {
+    "message": "US$ 948 pagos por ano"
+  },
+  "Unify, up to 10 students": {
+    "message": "Unify, até 10 alunos"
+  },
+  "$1,788 paid yearly": {
+    "message": "US$ 1.788 pagos por ano"
+  },
+  "10 credits": {
+    "message": "10 créditos"
+  },
+  "renews each month; tutors set their own hourly rate": {
+    "message": "renova todo mês; cada tutor define o valor da hora"
+  },
+  "Family, five accounts": {
+    "message": "Family, cinco contas"
+  },
+  "Keeps a history of your mistakes": {
+    "message": "Guarda um histórico dos seus erros"
+  },
+  "The app": {
+    "message": "O app"
+  },
+  "with in-app purchases": {
+    "message": "com compras no app"
+  },
+  "7 days free; 15% less when paid yearly": {
+    "message": "7 dias grátis; 15% menos no pagamento anual"
+  },
+  "United Kingdom, 2 lessons a week": {
+    "message": "Reino Unido, 2 aulas por semana"
+  },
+  "30 minutes each": {
+    "message": "30 minutos cada"
+  },
+  "United Kingdom, 5 lessons a week": {
+    "message": "Reino Unido, 5 aulas por semana"
+  },
+  "United States, 20 lessons a month": {
+    "message": "Estados Unidos, 20 aulas por mês"
+  },
+  "30 minutes each; $60 for a brother or sister": {
+    "message": "30 minutos cada; US$ 60 por irmão ou irmã"
+  },
+  "Saturday and Sunday": {
+    "message": "Sábado e domingo"
+  },
+  "8 lessons of 30 minutes": {
+    "message": "8 aulas de 30 minutos"
+  },
+  "2 weekdays a week": {
+    "message": "2 dias úteis por semana"
+  },
+  "3 weekdays a week": {
+    "message": "3 dias úteis por semana"
+  },
+  "12 lessons of 30 minutes": {
+    "message": "12 aulas de 30 minutos"
+  },
+  "5 weekdays a week": {
+    "message": "5 dias úteis por semana"
+  },
+  "20 lessons of 30 minutes": {
+    "message": "20 aulas de 30 minutos"
+  },
+  "12 classes a month": {
+    "message": "12 aulas por mês"
+  },
+  "30 minutes each; shown as 40% off $96": {
+    "message": "30 minutos cada; mostrado como 40% a menos que US$ 96"
+  },
+  "A progress report every month": {
+    "message": "Um relatório de progresso por mês"
+  },
+  "8 classes a month": {
+    "message": "8 aulas por mês"
+  },
+  "16 classes a month": {
+    "message": "16 aulas por mês"
+  },
+  "20 classes a month": {
+    "message": "20 aulas por mês"
+  },
+  "2 days a week": {
+    "message": "2 dias por semana"
+  },
+  "3 days a week": {
+    "message": "3 dias por semana"
+  },
+  "5 days a week": {
+    "message": "5 dias por semana"
+  },
+  "Hifz": {
+    "message": "Hifz"
+  },
+  "One class a week": {
+    "message": "Uma aula por semana"
+  },
+  "30 minutes; shown against a full price of $49": {
+    "message": "30 minutos; mostrado frente ao preço cheio de US$ 49"
+  },
+  "Two classes a week": {
+    "message": "Duas aulas por semana"
+  },
+  "30 minutes; full price $75": {
+    "message": "30 minutos; preço cheio US$ 75"
+  },
+  "Three classes a week": {
+    "message": "Três aulas por semana"
+  },
+  "30 minutes; full price $112": {
+    "message": "30 minutos; preço cheio US$ 112"
+  },
+  "Five classes a week": {
+    "message": "Cinco aulas por semana"
+  },
+  "30 minutes; full price $185": {
+    "message": "30 minutos; preço cheio US$ 185"
+  },
+  "One lesson a week": {
+    "message": "Uma aula por semana"
+  },
+  "45 minutes; five lessons, paid every five weeks": {
+    "message": "45 minutos; cinco aulas, pagas a cada cinco semanas"
+  },
+  "Standard courses": {
+    "message": "Cursos padrão"
+  },
+  "Islamic Studies for children": {
+    "message": "Estudos islâmicos para crianças"
+  },
+  "Advanced courses": {
+    "message": "Cursos avançados"
+  },
+  "Reports after each class and every quarter": {
+    "message": "Relatórios depois de cada aula e a cada trimestre"
+  },
+  "A Google Meet link on every session": {
+    "message": "Um link do Google Meet em cada sessão"
+  },
+  "It installs from the website": {
+    "message": "Instala a partir do site"
+  },
+  "Your teacher answers your recording": {
+    "message": "Seu professor responde à sua gravação"
+  },
+  "The Quran text inside": {
+    "message": "O texto do Alcorão incluído"
+  },
+  "A hifz record by ayah": {
+    "message": "Um registro de hifz por versículo"
+  },
+  "New, recent and older portions kept apart": {
+    "message": "Trechos novos, recentes e antigos separados"
+  },
+  "Families book open times": {
+    "message": "Famílias reservam horários abertos"
+  },
+  "Homework": {
+    "message": "Tarefas"
+  },
+  "A view for parents": {
+    "message": "Uma visão para os responsáveis"
+  },
+  "Attendance": {
+    "message": "Presença"
+  },
+  "Invoices to families": {
+    "message": "Faturas para as famílias"
+  },
+  "Video lessons built in": {
+    "message": "Aulas por vídeo incluídas"
+  },
+  "An app in the stores": {
+    "message": "Um app nas lojas"
+  },
+  "An API": {
+    "message": "Uma API"
+  },
+  "One-to-one lessons with a teacher": {
+    "message": "Aulas individuais com um professor"
+  },
+  "You choose the teacher": {
+    "message": "Você escolhe o professor"
+  },
+  "Women teachers": {
+    "message": "Professoras mulheres"
+  },
+  "A free first lesson": {
+    "message": "Uma primeira aula grátis"
+  },
+  "Recite alone and hear what slipped": {
+    "message": "Recitar sozinho e ouvir o que escapou"
+  },
+  "Replay a lesson": {
+    "message": "Rever uma aula"
+  },
+  "For a Friday evening: a property-trading game the family can pause and finish another day.": {
+    "message": "Para uma sexta à noite: um jogo de negociar imóveis que a família pode pausar e terminar outro dia."
+  },
+  "In your browser": {
+    "message": "No seu navegador"
+  },
+  "Android, on Google Play": {
+    "message": "Android, no Google Play"
+  },
+  "So the story your aunt told you is still there, with her name on it.": {
+    "message": "Para que a história que a sua tia contou continue lá, com o nome dela."
+  },
+  "For whoever builds your mosque’s app: put a mistake right without the store’s queue.": {
+    "message": "Para quem desenvolve o app da sua mesquita: corrija um erro sem a fila da loja."
+  },
+  "From npm": {
+    "message": "Pelo npm"
+  },
+  "From pub.dev": {
+    "message": "Pelo pub.dev"
+  },
+  "The developer who made Tilawah. He builds for clients too.": {
+    "message": "O desenvolvedor que fez o Tilawah. Ele também trabalha para clientes."
+  },
+  "Lahore, for clients anywhere": {
+    "message": "Lahore, para clientes de qualquer lugar"
+  },
+  "For a diagnostic lab: one record, from the sample to the released result.": {
+    "message": "Para um laboratório de diagnóstico: um só registro, da amostra ao resultado liberado."
+  },
+  "Slow a lecture down, loop one passage, and keep notes at the exact second.": {
+    "message": "Deixe uma aula mais lenta, repita um trecho e anote no segundo exato."
+  },
+  "Chrome, from the Web Store": {
+    "message": "Chrome, pela Web Store"
+  },
+  "More than 500 small tools for the desk work around teaching.": {
+    "message": "Mais de 500 ferramentas pequenas para o trabalho de mesa em torno do ensino."
+  },
+  "Makes room on the laptop everyone shares, and says which folder before it starts.": {
+    "message": "Abre espaço no notebook que todos dividem, e diz qual pasta antes de começar."
+  },
+  "Windows": {
+    "message": "Windows"
+  },
+  "Messages for people you choose, found by username, link or QR code.": {
+    "message": "Mensagens para as pessoas que você escolhe, encontradas por nome de usuário, link ou QR code."
+  },
+  "A résumé your last school can vouch for, date by date.": {
+    "message": "Um currículo que a sua última escola pode confirmar, data por data."
+  },
+  "One hour, one noisy Android app, no internet for it.": {
+    "message": "Uma hora, um app Android barulhento, sem internet para ele."
+  },
+  "Android": {
+    "message": "Android"
+  },
+  "A rope that thickens each day you check in. A daily page suits it.": {
+    "message": "Uma corda que engrossa a cada dia que você marca. Combina com uma página por dia."
+  },
+  "For the family shop on WordPress: many small plugins become one.": {
+    "message": "Para a loja da família no WordPress: muitos plugins pequenos viram um só."
+  },
+  "WordPress, with WooCommerce": {
+    "message": "WordPress, com WooCommerce"
+  },
+  "One short link for your class page, with a QR code for the noticeboard.": {
+    "message": "Um link curto para a página da sua turma, com um QR code para o mural."
+  },
+  "For a phone call you’ll need to hear again. It stays on your Android phone.": {
+    "message": "Para uma ligação que você vai precisar ouvir de novo. Ela fica no seu celular Android."
+  },
+  "One record for before, during and after a pregnancy.": {
+    "message": "Um só registro para antes, durante e depois de uma gravidez."
+  },
+  "Tidies the Mac you teach from in 28 parts, each explained before it runs.": {
+    "message": "Arruma em 28 partes o Mac em que você ensina, explicando cada uma antes de rodar."
+  },
+  "Mac": {
+    "message": "Mac"
+  },
+  "Shows what it could remove from a Linux machine before anything goes.": {
+    "message": "Mostra o que poderia remover de uma máquina Linux antes de remover qualquer coisa."
+  },
+  "Linux": {
+    "message": "Linux"
+  },
+  "Puts a day of visits in order and opens the route in Google Maps. Still in testing.": {
+    "message": "Põe em ordem um dia de visitas e abre a rota no Google Maps. Ainda em teste."
+  },
+  "Android, in internal testing": {
+    "message": "Android, em teste interno"
+  },
+  "For people who build apps: Google sign-in, written once.": {
+    "message": "Para quem cria apps: o login do Google, escrito uma vez só."
+  },
+  "What to put on the plate after school, and what one serving brings.": {
+    "message": "O que pôr no prato depois da escola, e o que uma porção traz."
+  },
+  "The school office’s Slack, kept in a place the school owns.": {
+    "message": "O Slack da secretaria da escola, guardado em um lugar que é da escola."
+  },
+  "As a browser extension": {
+    "message": "Como extensão de navegador"
+  },
+  "The lesson moved to Friday. Tell every parent in one go, by text.": {
+    "message": "A aula passou para sexta. Avise todos os responsáveis de uma vez, por SMS."
+  },
+  "For app builders: one way to store things on web, iOS and Android.": {
+    "message": "Para quem cria apps: um só jeito de guardar coisas na web, no iOS e no Android."
+  },
+  "Whether this account learns or teaches in it.": {
+    "message": "Se esta conta aprende ou ensina nela."
+  },
+  "requested waits for the other side; booked is agreed.": {
+    "message": "requested espera o outro lado; booked está combinada."
+  },
+  "The teacher to ask.": {
+    "message": "O professor a quem pedir."
+  },
+  "When it starts, one of open_times. A new time counts once the other side agrees to it.": {
+    "message": "Quando começa: um dos open_times. Um novo horário vale quando o outro lado concorda."
+  },
+  "single when left out. A group place cannot be asked for here.": {
+    "message": "single quando não informado. Uma vaga em turma não pode ser pedida aqui."
+  },
+  "The child it is for. Leave it out for the account holder.": {
+    "message": "O filho para quem é. Não informe se for para o titular da conta."
+  },
+  "What the learner wrote to the teacher when asking.": {
+    "message": "O que o aluno escreveu ao professor ao pedir."
+  },
+  "The teacher.": {
+    "message": "O professor."
+  },
+  "Who is learning.": {
+    "message": "Quem aprende."
+  },
+  "The group class, when it is one.": {
+    "message": "A turma, quando for uma."
+  },
+  "The earlier time, once it has moved.": {
+    "message": "O horário anterior, se mudou."
+  },
+  "New times waiting for an answer.": {
+    "message": "Novos horários à espera de resposta."
+  },
+  "What the teacher marked afterwards.": {
+    "message": "O que o professor marcou depois."
+  },
+  "The child it is for, or null when it is for the account holder.": {
+    "message": "O filho para quem é, ou null quando é para o titular da conta."
+  },
+  "What the teacher asked for, in their words.": {
+    "message": "O que o professor pediu, nas palavras dele."
+  },
+  "The ayahs to work on. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "Os versículos a trabalhar. Cada um é surata:versículo, como 2:255, 2:1-20 ou 2:285-3:9."
+  },
+  "Whether sending a recording is what finishes it.": {
+    "message": "Se é o envio de uma gravação que a conclui."
+  },
+  "The day it is due.": {
+    "message": "O dia da entrega."
+  },
+  "Whether it is finished.": {
+    "message": "Se está concluída."
+  },
+  "The session it is about.": {
+    "message": "A sessão de que trata."
+  },
+  "What the teacher wrote, as simple HTML.": {
+    "message": "O que o professor escreveu, em HTML simples."
+  },
+  "The portion. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "O trecho. Cada um é surata:versículo, como 2:255, 2:1-20 ou 2:285-3:9."
+  },
+  "sabqi is recent, manzil is long-term.": {
+    "message": "sabqi é o recente, manzil é o de longo prazo."
+  },
+  "How many days lie between two readings of it now.": {
+    "message": "Quantos dias há agora entre duas revisões."
+  },
+  "The next day to revise it.": {
+    "message": "O próximo dia de revisão."
+  },
+  "Whether part of it slipped last time.": {
+    "message": "Se alguma parte escapou da última vez."
+  },
+  "sabaq is new, sabqi recent, manzil long-term.": {
+    "message": "sabaq é o novo, sabqi o recente, manzil o de longo prazo."
+  },
+  "What was recited. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "O que foi recitado. Cada um é surata:versículo, como 2:255, 2:1-20 ou 2:285-3:9."
+  },
+  "Ayahs the teacher marked to repeat; empty when it passed. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "Versículos que o professor marcou a repetir; vazio quando ficou firme. Cada um é surata:versículo, como 2:255, 2:1-20 ou 2:285-3:9."
+  },
+  "What the teacher set next. Each is surah:ayah, such as 2:255, 2:1-20 or 2:285-3:9.": {
+    "message": "O que o professor deixou para depois. Cada um é surata:versículo, como 2:255, 2:1-20 ou 2:285-3:9."
+  },
+  "The day the teacher heard it.": {
+    "message": "O dia em que o professor ouviu."
+  },
+  "about": {
+    "message": "sobre"
+  },
+  "calendar": {
+    "message": "agenda"
+  },
+  "sessions": {
+    "message": "sessões"
+  },
+  "privacy": {
+    "message": "privacidade"
+  },
+  "deletion": {
+    "message": "exclusão"
+  },
+  "account": {
+    "message": "conta"
+  },
+  "settings": {
+    "message": "configurações"
+  },
+  "timezone": {
+    "message": "fuso horário"
+  },
+  "security": {
+    "message": "segurança"
+  },
+  "two-step sign-in": {
+    "message": "verificação em duas etapas"
+  },
+  "recovery codes": {
+    "message": "códigos de recuperação"
+  },
+  "install": {
+    "message": "instalar"
+  },
+  "start": {
+    "message": "começar"
+  },
+  "api": {
+    "message": "api"
+  },
+  "homework": {
+    "message": "tarefas"
+  },
+  "errors": {
+    "message": "erros"
+  },
+  "limits": {
+    "message": "limites"
+  },
+  "booking": {
+    "message": "reservar"
+  },
+  "hifz": {
+    "message": "hifz"
+  },
+  "recitation": {
+    "message": "recitação"
+  },
+  "revision": {
+    "message": "revisão"
+  },
+  "session notes": {
+    "message": "notas da sessão"
+  },
+  "assistants": {
+    "message": "assistentes"
+  },
+  "mcp": {
+    "message": "mcp"
+  },
+  "claude": {
+    "message": "claude"
+  },
+  "chatgpt": {
+    "message": "chatgpt"
+  },
+  "developers": {
+    "message": "desenvolvedores"
+  },
+  "keys": {
+    "message": "chaves"
+  },
+  "webhooks": {
+    "message": "webhooks"
+  },
+  "events": {
+    "message": "eventos"
+  },
+  "zaions": {
+    "message": "zaions"
+  },
+  "questions": {
+    "message": "perguntas"
+  },
+  "help": {
+    "message": "ajuda"
+  },
+  "contact": {
+    "message": "contato"
+  },
+  "courses": {
+    "message": "cursos"
+  },
+  "quizzes": {
+    "message": "quizzes"
+  },
+  "certificates": {
+    "message": "certificados"
+  },
+  "parents": {
+    "message": "responsáveis"
+  },
+  "children": {
+    "message": "filhos"
+  },
+  "family": {
+    "message": "família"
+  },
+  "teachers": {
+    "message": "professores"
+  },
+  "free trial": {
+    "message": "teste gratuito"
+  },
+  "learning": {
+    "message": "aprender"
+  },
+  "quran": {
+    "message": "alcorão"
+  },
+  "tajweed": {
+    "message": "tajwid"
+  },
+  "memorising": {
+    "message": "memorizar"
+  },
+  "practice": {
+    "message": "prática"
+  },
+  "recordings": {
+    "message": "gravações"
+  },
+  "notifications": {
+    "message": "notificações"
+  },
+  "reminders": {
+    "message": "lembretes"
+  },
+  "email": {
+    "message": "e-mail"
+  },
+  "sabaq": {
+    "message": "sabaq"
+  },
+  "manzil": {
+    "message": "manzil"
+  },
+  "moving": {
+    "message": "mudança"
+  },
+  "comparison": {
+    "message": "comparação"
+  },
+  "bookings": {
+    "message": "reservas"
+  },
+  "group classes": {
+    "message": "turmas"
+  },
+  "teaching": {
+    "message": "ensinar"
+  },
+  "studio": {
+    "message": "estúdio"
+  },
+  "learners": {
+    "message": "alunos"
+  },
+  "announcements": {
+    "message": "avisos"
+  },
+  "profile": {
+    "message": "perfil"
+  },
+  "availability": {
+    "message": "disponibilidade"
+  },
+  "plans": {
+    "message": "planos"
+  },
+  "pricing": {
+    "message": "preços"
+  },
+  "team": {
+    "message": "equipe"
+  },
+  "spoken notes": {
+    "message": "notas ditadas"
+  },
+  "white-label": {
+    "message": "white-label"
+  },
+  "licence": {
+    "message": "licença"
+  },
+  "domain": {
+    "message": "domínio"
+  },
+  "branding": {
+    "message": "identidade visual"
+  },
+  "updates": {
+    "message": "atualizações"
+  },
+  "verification": {
+    "message": "verificação"
+  },
+  "name": {
+    "message": "A equipe do Tilawah"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  }
+}
