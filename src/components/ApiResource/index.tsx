@@ -1,4 +1,8 @@
 import type { ReactNode } from 'react';
+import { interpolate } from '@docusaurus/Interpolate';
+import Translate, { translate } from '@docusaurus/Translate';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import { say } from '@site/src/data/say';
 import api from '@site/static/openapi.json';
 
 /** The tables of one API resource, read from the live API's own description so they can't disagree with it. */
@@ -28,22 +32,31 @@ const DOES: Readonly<Record<string, string>> = {
   delete: 'Cancel one',
 };
 /** Names the API itself gives its filters: the field, a dot, and how it is compared. */
-const COMPARES: Readonly<Record<string, string>> = { gte: 'on or after', gt: 'after', lt: 'before', lte: 'on or before', eq: 'exactly' };
+const COMPARES: Readonly<Record<string, string>> = {
+  gte: '{field} on or after this value',
+  gt: '{field} after this value',
+  lt: '{field} before this value',
+  lte: '{field} on or before this value',
+  eq: '{field} exactly this value',
+};
 
 const schemaName = (resource: string) =>
   resource.split('_').map((part) => part[0]?.toUpperCase() + part.slice(1)).join('');
 
 function kindOf({ type, format, items }: Field): string {
   const types = Array.isArray(type) ? type : [type];
-  const base = types.filter((name) => name !== 'null').join(' or ');
-  const what = items ? `list of ${items.format ?? items.type}` : (format ?? base);
-  return types.includes('null') ? `${what}, or null` : what;
+  const base = types.filter((name) => name !== 'null').join(' / ');
+  const what = items
+    ? translate({ id: 'docs.api.list_of', message: 'list of {kind}' }, { kind: items.format ?? items.type ?? '' })
+    : (format ?? base);
+  return types.includes('null') ? translate({ id: 'docs.api.or_null', message: '{kind}, or null' }, { kind: what }) : what;
 }
 
 function Described({ field }: { readonly field: Field }): ReactNode {
+  const { i18n } = useDocusaurusContext();
   return (
     <>
-      {field.description}
+      {field.description && say(field.description)}
       {field.enum && (
         <>
           {' '}
@@ -56,7 +69,8 @@ function Described({ field }: { readonly field: Field }): ReactNode {
           .
         </>
       )}
-      {field.maxLength && ` Up to ${field.maxLength.toLocaleString('en-GB')} characters.`}
+      {field.maxLength &&
+        ` ${translate({ id: 'docs.api.up_to', message: 'Up to {count} characters.' }, { count: field.maxLength.toLocaleString(`${i18n.currentLocale}-u-nu-latn`) })}`}
     </>
   );
 }
@@ -70,9 +84,9 @@ export function Calls({ resource }: { readonly resource: string }): ReactNode {
     <table>
       <thead>
         <tr>
-          <th scope="col">Call</th>
-          <th scope="col">What it does</th>
-          <th scope="col">Needs</th>
+          <th scope="col">{say('Call')}</th>
+          <th scope="col">{say('What it does')}</th>
+          <th scope="col">{say('Needs')}</th>
         </tr>
       </thead>
       <tbody>
@@ -83,7 +97,7 @@ export function Calls({ resource }: { readonly resource: string }): ReactNode {
                 {method.toUpperCase()} {path}
               </code>
             </td>
-            <td>{DOES[method === 'get' ? (path.endsWith('{id}') ? 'get-one' : 'get-list') : method]}</td>
+            <td>{say(DOES[method === 'get' ? (path.endsWith('{id}') ? 'get-one' : 'get-list') : method] ?? '')}</td>
             <td>
               <code>{operation.security?.[0]?.bearer?.join(' ')}</code>
             </td>
@@ -100,8 +114,8 @@ export function Filters({ resource }: { readonly resource: string }): ReactNode 
     <table>
       <thead>
         <tr>
-          <th scope="col">Add to the address</th>
-          <th scope="col">Meaning</th>
+          <th scope="col">{say('Add to the address')}</th>
+          <th scope="col">{say('Meaning')}</th>
         </tr>
       </thead>
       <tbody>
@@ -114,20 +128,25 @@ export function Filters({ resource }: { readonly resource: string }): ReactNode 
               </td>
               <td>
                 {name === 'sort' ? (
-                  <>
-                    The order:
-                    {schema.enum?.map((value, at) => (
-                      <span key={value}>
-                        {at > 0 ? ' or ' : ' '}
-                        <code>{value}</code>
-                      </span>
-                    ))}
-                    . A minus turns it round.
-                  </>
+                  <Translate
+                    id="docs.api.order"
+                    values={{
+                      orders: (
+                        <>
+                          {schema.enum?.map((value, at) => (
+                            <span key={value}>
+                              {at > 0 && ' / '}
+                              <code>{value}</code>
+                            </span>
+                          ))}
+                        </>
+                      ),
+                    }}
+                  >
+                    {'The order: {orders}. A minus turns it round.'}
+                  </Translate>
                 ) : (
-                  <>
-                    <code>{field}</code> {COMPARES[compare]} this value
-                  </>
+                  interpolate(say(COMPARES[compare] ?? '{field}'), { field: <code>{field}</code> })
                 )}
               </td>
             </tr>
@@ -147,9 +166,9 @@ export function Fields({ resource, sent = false }: { readonly resource: string; 
     <table>
       <thead>
         <tr>
-          <th scope="col">Field</th>
-          <th scope="col">Kind</th>
-          <th scope="col">Meaning</th>
+          <th scope="col">{say('Field')}</th>
+          <th scope="col">{say('Kind')}</th>
+          <th scope="col">{say('Meaning')}</th>
         </tr>
       </thead>
       <tbody>
@@ -157,7 +176,7 @@ export function Fields({ resource, sent = false }: { readonly resource: string; 
           <tr key={name}>
             <td>
               <code>{name}</code>
-              {sent && must.has(name) && <small> required</small>}
+              {sent && must.has(name) && <small> {say('required')}</small>}
             </td>
             <td>{kindOf(field)}</td>
             <td>

@@ -73,7 +73,7 @@ function CopyFeedLink({ url, words }: { readonly url: string; readonly words: Wo
         {words.rssLinkLabel}
       </span>
       <div className={styles.copyLine}>
-        <Link ref={linkRef} to={`pathname://${FEED_FILE}`} target="_self" className={styles.url}>
+        <Link ref={linkRef} to={`pathname://${useBaseUrl(FEED_FILE)}`} target="_self" className={styles.url}>
           {url}
         </Link>
         <button type="button" className={styles.button} onClick={copy}>

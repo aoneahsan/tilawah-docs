@@ -1,0 +1,74 @@
+{
+  "link.item.label.Feed": {
+    "message": "Novedades por RSS"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Mapa del sitio"
+  },
+  "link.item.label.What’s new": {
+    "message": "Novedades"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Más de Zaions"
+  },
+  "link.item.label.In your browser": {
+    "message": "En tu navegador"
+  },
+  "link.item.label.Learn": {
+    "message": "Aprender"
+  },
+  "link.item.label.Teach": {
+    "message": "Enseñar"
+  },
+  "link.item.label.Developers": {
+    "message": "Desarrolladores"
+  },
+  "link.item.label.White-label": {
+    "message": "Marca blanca"
+  },
+  "link.title.Get Tilawah": {
+    "message": "Obtener Tilawah"
+  },
+  "link.title.Guides": {
+    "message": "Guías"
+  },
+  "link.title.Build": {
+    "message": "Crear"
+  },
+  "link.title.This site": {
+    "message": "Este sitio"
+  },
+  "link.item.label.Your account": {
+    "message": "Tu cuenta"
+  },
+  "link.item.label.Questions": {
+    "message": "Preguntas"
+  },
+  "link.item.label.Get help": {
+    "message": "Obtener ayuda"
+  },
+  "link.item.label.Moving to Tilawah": {
+    "message": "Venir a Tilawah"
+  },
+  "link.item.label.On your home screen": {
+    "message": "En tu pantalla de inicio"
+  },
+  "link.item.label.Pricing": {
+    "message": "Precios"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "Política de Privacidad"
+  },
+  "link.item.label.Terms of Service": {
+    "message": "Términos del Servicio"
+  },
+  "link.item.label.About the developer": {
+    "message": "Sobre el desarrollador"
+  },
+  "link.item.label.llms.txt": {
+    "message": "llms.txt"
+  },
+  "copyright": {
+    "message": "<a href=\"https://aoneahsan.com\" target=\"_blank\" rel=\"noopener\">hecho con cariño por el equipo de Zaions</a>"
+  }
+}

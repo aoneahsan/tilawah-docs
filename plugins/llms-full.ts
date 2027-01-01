@@ -62,7 +62,7 @@ export async function writeLlmsFull(
     return [`## ${page.title}`, '', `[${url.href}](${url.href})`, '', page.description, '', body, ''].join('\n');
   }));
   await writeFile(path.join(outDir, 'llms-full.txt'), [
-    '# Tilawah docs',
+    `# ${data.title}`,
     '',
     ...chunks,
   ].join('\n'), 'utf8');

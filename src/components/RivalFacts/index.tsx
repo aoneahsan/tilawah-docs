@@ -1,4 +1,8 @@
 import type { ReactNode } from 'react';
+import Translate, { translate } from '@docusaurus/Translate';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import { appPage } from '@site/src/data/languages';
+import { say } from '@site/src/data/say';
 import facts from '@site/src/data/compare-facts.json';
 import { relOf } from '@site/src/data/links';
 
@@ -31,25 +35,25 @@ const labels = facts.labels as Readonly<Record<string, string>>;
 const rows = facts.features as Readonly<Record<string, readonly string[]>>;
 const SAYS: Readonly<Record<string, string>> = { yes: 'Yes', no: 'No', partial: 'Partly' };
 const EACH: Readonly<Record<string, string>> = {
-  month: ' a month',
-  session: ' a session',
-  hour: ' an hour',
-  student: ' a student each month',
-  flat: '',
+  month: '{price} a month',
+  session: '{price} a session',
+  hour: '{price} an hour',
+  student: '{price} a student each month',
 };
 
-const day = (date: string) =>
-  new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${date}T00:00:00Z`));
+const day = (date: string, locale: string) =>
+  new Intl.DateTimeFormat(locale === 'en' ? 'en-GB' : `${locale}-u-ca-gregory-nu-latn`, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${date}T00:00:00Z`));
 
-const money = ({ amount, currency, period }: Price) =>
-  period === 'free'
-    ? 'Free'
-    : new Intl.NumberFormat('en-GB', {
-        style: 'currency',
-        currency,
-        currencyDisplay: 'narrowSymbol',
-        minimumFractionDigits: Number.isInteger(amount) ? 0 : 2,
-      }).format(amount) + (EACH[period] ?? '');
+function money({ amount, currency, period }: Price, locale: string): string {
+  if (period === 'free') return say('Free');
+  const price = new Intl.NumberFormat(locale === 'en' ? 'en-GB' : `${locale}-u-nu-latn`, {
+    style: 'currency',
+    currency,
+    currencyDisplay: 'narrowSymbol',
+    minimumFractionDigits: Number.isInteger(amount) ? 0 : 2,
+  }).format(amount);
+  return EACH[period] ? say(EACH[period]).replace('{price}', () => price) : price;
+}
 
 function Out({ href, children }: { readonly href: string; readonly children: ReactNode }): ReactNode {
   return (
@@ -61,29 +65,41 @@ function Out({ href, children }: { readonly href: string; readonly children: Rea
 
 export default function RivalFacts({ slug }: { readonly slug: string }): ReactNode {
   const rival = rivals.find((one) => one.slug === slug);
+  const { currentLocale } = useDocusaurusContext().i18n;
   if (rival === undefined) throw new Error(`RivalFacts: ${slug} isn’t in compare-facts.json.`);
   // What their pages don't say is left out of this table and never called a no.
   const stated = (rows[rival.line] ?? []).filter((key) => rival.features[key] && rival.features[key].status !== 'not-stated');
   return (
     <>
       <p>
-        Read on <Out href={rival.officialUrl}>{rival.name}’s own pages</Out> on{' '}
-        <time dateTime={rival.lastChecked}>{day(rival.lastChecked)}</time>. If theirs says something else today, go by
-        theirs. The full comparison is on{' '}
-        <a href={`https://tilawah.aoneahsan.com/compare/${slug}`} target="_blank" rel="noopener">
-          tilawah.aoneahsan.com
-        </a>
-        .
+        <Translate
+          id="docs.compare.read"
+          values={{
+            pages: (
+              <Out href={rival.officialUrl}>
+                {translate({ id: 'docs.compare.pages', message: '{name}’s own pages' }, { name: rival.name })}
+              </Out>
+            ),
+            day: <time dateTime={rival.lastChecked}>{day(rival.lastChecked, currentLocale)}</time>,
+            site: (
+              <a href={appPage(`/compare/${slug}`, currentLocale)} target="_blank" rel="noopener">
+                tilawah.aoneahsan.com
+              </a>
+            ),
+          }}
+        >
+          {'Read on {pages} on {day}. If theirs says something else today, go by theirs. The full comparison is on {site}.'}
+        </Translate>
       </p>
       <table>
-        <caption>What {rival.name} costs</caption>
+        <caption>{translate({ id: 'docs.compare.costs', message: 'What {name} costs' }, { name: rival.name })}</caption>
         <tbody>
           {rival.prices.map((price) => (
             <tr key={price.plan}>
-              <th scope="row">{price.plan}</th>
+              <th scope="row">{say(price.plan)}</th>
               <td>
-                <Out href={price.source}>{money(price)}</Out>
-                {price.note && <small> {price.note}</small>}
+                <Out href={price.source}>{money(price, currentLocale)}</Out>
+                {price.note && <small> {say(price.note)}</small>}
               </td>
             </tr>
           ))}
@@ -91,10 +107,10 @@ export default function RivalFacts({ slug }: { readonly slug: string }): ReactNo
       </table>
       {stated.length > 0 && (
         <table>
-          <caption>What its pages say it has</caption>
+          <caption>{say('What its pages say it has')}</caption>
           <thead>
             <tr>
-              <th scope="col">What</th>
+              <th scope="col">{say('What')}</th>
               <th scope="col">{rival.name}</th>
               <th scope="col">Tilawah</th>
             </tr>
@@ -105,14 +121,14 @@ export default function RivalFacts({ slug }: { readonly slug: string }): ReactNo
               const own = ours[rival.line]?.[key];
               return (
                 <tr key={key}>
-                  <th scope="row">{labels[key]}</th>
+                  <th scope="row">{say(labels[key] ?? key)}</th>
                   <td>
-                    <Out href={theirs.source}>{SAYS[theirs.status]}</Out>
-                    {theirs.note && <small> {theirs.note}</small>}
+                    <Out href={theirs.source}>{say(SAYS[theirs.status] ?? '')}</Out>
+                    {theirs.note && <small> {say(theirs.note)}</small>}
                   </td>
                   <td>
-                    {SAYS[own?.status ?? 'no']}
-                    {own?.note && <small> {own.note}</small>}
+                    {say(SAYS[own?.status ?? 'no'] ?? '')}
+                    {own?.note && <small> {say(own.note)}</small>}
                   </td>
                 </tr>
               );

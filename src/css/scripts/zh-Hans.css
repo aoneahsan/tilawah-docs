@@ -1,0 +1,23 @@
+/* The site's faces stay for Latin words; Noto has the rest, sent in small pieces as a page needs them. */
+@import '@fontsource-variable/noto-sans-sc/wght.css';
+
+@font-face {
+  font-family: 'Readex Latin';
+  src: url('@fontsource-variable/readex-pro/files/readex-pro-latin-wght-normal.woff2') format('woff2');
+  font-weight: 160 700;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF;
+}
+:root {
+  --ifm-font-family-base: 'Readex Latin', 'Noto Sans SC Variable', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --ifm-heading-font-family: 'Readex Latin', 'Noto Sans SC Variable', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --ifm-font-weight-base: 400;
+  --ifm-line-height-base: 1.8;
+  --ifm-heading-line-height: 1.4;
+}
+body {
+  line-break: strict;
+}
+:is(h1, h2, h3, h4) {
+  word-spacing: normal;
+}

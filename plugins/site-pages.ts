@@ -39,8 +39,12 @@ export type SiteGroup =
       readonly pages: readonly SitePage[];
     };
 
-/** What `/sitemap` and `/feed` draw, written once per build. */
+/** What `/sitemap` and `/feed` draw, written once per language. */
 export interface SitePagesData {
+  /** The site's name. */
+  readonly title: string;
+  /** What stands before every address: nothing, or `/fr`. */
+  readonly home: string;
   readonly groups: readonly SiteGroup[];
   /** The blog's list page. */
   readonly blog: SitePage;
@@ -155,7 +159,7 @@ function docsGroups(version: DocsVersion): SiteGroup[] {
  * @returns the groups, the blog's list page and the posts, newest first
  * @throws when the docs or blog plugin is off: both pages list their pages
  */
-function collect(allContent: AllContent, blogPermalink: string): SitePagesData {
+function collect(allContent: AllContent, blogPermalink: string, home: string, title: string): SitePagesData {
   const docs = allContent[DOCS_PLUGIN]?.['default'] as DocsContent | undefined;
   const blog = allContent[BLOG_PLUGIN]?.['default'] as BlogContent | undefined;
   if (docs === undefined || blog === undefined) {
@@ -173,6 +177,8 @@ function collect(allContent: AllContent, blogPermalink: string): SitePagesData {
     }))
     .sort((a, b) => b.date.localeCompare(a.date));
   return {
+    title,
+    home,
     groups: version === undefined ? [] : docsGroups(version),
     blog: { permalink: blogPermalink, title: blog.blogTitle, description: blog.blogDescription, tags: [] },
     posts,
@@ -186,17 +192,17 @@ function topicsOf(frontMatter: object): string[] {
 }
 
 /** `/llms.txt`: every page once, in the sidebar's order, with its own description. */
-function llmsIndex(data: SitePagesData, siteUrl: string, tagline: string): string {
+function llmsIndex(data: SitePagesData, siteUrl: string, tagline: string, say: (message: string) => string): string {
   const line = (page: SitePage) => `- [${page.title}](${pageUrl(page.permalink, siteUrl).href}): ${page.description}`;
   return [
-    '# Tilawah docs',
+    `# ${data.title}`,
     '',
     `> ${tagline}`,
     '',
-    'Tilawah itself: https://tilawah.aoneahsan.com · its own summary: https://tilawah.aoneahsan.com/llms.txt',
+    `Tilawah: https://tilawah.aoneahsan.com${data.home} · https://tilawah.aoneahsan.com/llms.txt`,
     '',
     ...data.groups.flatMap((group) => [
-      `## ${group.kind === 'docs' ? 'Start here' : group.label}`,
+      `## ${group.kind === 'docs' ? say('Start here') : group.label}`,
       '',
       ...group.pages.map(line),
       '',
@@ -205,10 +211,10 @@ function llmsIndex(data: SitePagesData, siteUrl: string, tagline: string): strin
     '',
     ...data.posts.map(line),
     '',
-    '## For programs',
+    `## ${say('For programs')}`,
     '',
-    `- [openapi.json](${siteUrl}/openapi.json): the API, described for machines`,
-    `- [llms-full.txt](${siteUrl}/llms-full.txt): every page above in one file`,
+    `- [openapi.json](${siteUrl}/openapi.json): ${say('the API, described for machines')}`,
+    `- [llms-full.txt](${siteUrl}${data.home}/llms-full.txt): ${say('every page above in one file')}`,
     '',
   ].join('\n');
 }
@@ -217,11 +223,12 @@ function llmsIndex(data: SitePagesData, siteUrl: string, tagline: string): strin
 export default function sitePages({ blogPath }: SitePagesOptions): PluginModule {
   return function sitePagesPlugin(context: LoadContext): Plugin {
     let data: SitePagesData | null = null;
+    const home = context.baseUrl.replace(/\/$/, '');
     return {
       name: 'site-pages',
 
       async allContentLoaded({ allContent, actions }) {
-        data = collect(allContent, blogPath);
+        data = collect(allContent, home + blogPath, home, context.siteConfig.title);
         const file = await actions.createData('site-pages.json', JSON.stringify(data));
         // An absolute path here would publish this computer's folders in the client bundle.
         const site = `@generated/${path.relative(context.generatedFilesDir, file).split(path.sep).join('/')}`;
@@ -230,28 +237,28 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
           ['/feed', 'FeedPage'],
         ])
           actions.addRoute({
-            path: route,
+            path: home + route,
             component: `@site/src/components/${component}`,
             exact: true,
             modules: { site },
           });
       },
 
-      async postBuild({ outDir, siteConfig }) {
+      async postBuild({ outDir, siteConfig, codeTranslations }) {
         if (data === null) throw new Error('site-pages: nothing was loaded.');
         const { groups, posts } = data;
         const plans = groups
           .flatMap((group) => group.pages)
-          .find((page) => routeKey(page.permalink) === '/teach/plans');
+          .find((page) => routeKey(page.permalink) === `${home}/teach/plans`);
         if (plans === undefined) throw new Error('site-pages: the page about plans is missing.');
-        await writeLlmsFull(outDir, '', siteConfig.url, data);
-        await writeFile(path.join(outDir, 'llms.txt'), llmsIndex(data, siteConfig.url, siteConfig.tagline), 'utf8');
+        await writeLlmsFull(outDir, home, siteConfig.url, data);
+        await writeFile(path.join(outDir, 'llms.txt'), llmsIndex(data, siteConfig.url, siteConfig.tagline, (message) => codeTranslations[message] ?? message), 'utf8');
         await writeFile(
           path.join(outDir, 'pricing.md'),
-          `# ${plans.title}\n\n> ${plans.description}\n\n- [${plans.title}](${new URL(plans.permalink, siteConfig.url).href})\n- [Tilawah pricing](https://tilawah.aoneahsan.com/pricing)\n`,
+          `# ${plans.title}\n\n> ${plans.description}\n\n- [${plans.title}](${new URL(plans.permalink, siteConfig.url).href})\n- [Tilawah](https://tilawah.aoneahsan.com${home}/pricing)\n`,
           'utf8'
         );
-        if (posts.length > 0) await writeRootFeed(outDir, siteConfig.url, blogPath);
+        if (posts.length > 0) await writeRootFeed(outDir, siteConfig.url, blogPath, home);
         await assertNoLocalPaths(outDir, context.siteDir);
       },
     };

@@ -1,0 +1,48 @@
+/* Urdu is read in Nastaliq. Its slope needs tall lines, so tables and the menus use the flatter Naskh. */
+@font-face {
+  font-family: 'Tilawah Nastaliq';
+  src: url('@fontsource-variable/noto-nastaliq-urdu/files/noto-nastaliq-urdu-arabic-wght-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFF;
+}
+@font-face {
+  font-family: 'Tilawah Naskh';
+  src: url('@fontsource-variable/noto-naskh-arabic/files/noto-naskh-arabic-arabic-wght-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFF;
+}
+:root {
+  --ifm-font-family-base: 'Tilawah Nastaliq', 'Readex Pro Variable', 'Segoe UI', system-ui, serif;
+  --ifm-heading-font-family: 'Tilawah Nastaliq', 'Reem Kufi Variable', 'Readex Pro Variable', system-ui, serif;
+  --ifm-font-size-base: 106%;
+  --ifm-font-weight-base: 400;
+  --ifm-line-height-base: 2.2;
+  --ifm-heading-line-height: 2;
+}
+:is(h1, h2, h3, h4),
+.navbar__title,
+.footer__title {
+  word-spacing: normal;
+}
+table,
+.navbar,
+.menu,
+.breadcrumbs,
+.table-of-contents,
+.footer__links,
+.pagination-nav {
+  font-family: 'Tilawah Naskh', 'Readex Pro Variable', system-ui, sans-serif;
+  line-height: 1.7;
+}
+.navbar__title,
+.footer__title {
+  font-family: inherit;
+}
+code,
+pre {
+  direction: ltr;
+  unicode-bidi: isolate;
+  line-height: 1.6;
+}

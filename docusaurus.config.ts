@@ -1,8 +1,10 @@
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { themes } from 'prism-react-renderer';
+import { existsSync, readFileSync } from 'node:fs';
 import { withLastmod } from './plugins/site-dates';
 import sitePages from './plugins/site-pages';
+import { appPage, LANGUAGES } from './src/data/languages';
 import { APP } from './src/data/platforms';
 
 const SITE_URL = 'https://tilawah-docs.aoneahsan.com';
@@ -10,13 +12,31 @@ const BLOG_PATH = '/whats-new';
 const PERSON = 'https://aoneahsan.com/#person';
 const COMPANY = 'https://zaions.com/#organization';
 
+/** Docusaurus reads this file once for each language it builds. */
+const locale = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en';
+/** The few words that live in this file; every other one goes through Docusaurus's own translation files. */
+interface SiteWords { readonly title: string; readonly tagline: string; readonly feedTitle: string; readonly feedDescription: string }
+const words: SiteWords = locale === 'en'
+  ? {
+      title: 'Tilawah docs',
+      tagline: 'How to learn the Quran with a teacher on Tilawah, how to teach there, and how to connect your own tools.',
+      feedTitle: 'What’s new in Tilawah',
+      feedDescription: 'What has changed in Tilawah and in these guides, newest first.',
+    }
+  : (JSON.parse(readFileSync(`./i18n/${locale}/site.json`, 'utf8')) as SiteWords);
+const htmlLang = LANGUAGES[locale as keyof typeof LANGUAGES].htmlLang;
+const home = locale === 'en' ? '' : `/${locale}`;
+const scriptSheet = `./src/css/scripts/${locale}.css`;
+/** What the search splits words with. Urdu is written in letters Persian shares. */
+const SEARCH: Readonly<Record<string, string>> = { 'zh-Hans': 'zh', 'pt-BR': 'pt', ur: 'fa' };
+
 /** Analytics stay off unless the build is given an id of the right shape. */
 const gaId = process.env.GA_TRACKING_ID?.trim() ?? '';
 const gtag = /^G-[A-Z0-9]+$/.test(gaId) ? { gtag: { trackingID: gaId, anonymizeIP: true } } : {};
 
 const config: Config = {
-  title: 'Tilawah docs',
-  tagline: 'How to learn the Quran with a teacher on Tilawah, how to teach there, and how to connect your own tools.',
+  title: words.title,
+  tagline: words.tagline,
   favicon: 'img/favicon.svg',
   url: SITE_URL,
   baseUrl: '/',
@@ -29,7 +49,7 @@ const config: Config = {
   onBrokenAnchors: 'throw',
   onDuplicateRoutes: 'throw',
   markdown: { format: 'detect', mdx1Compat: { comments: false, admonitions: false, headingIds: true }, hooks: { onBrokenMarkdownLinks: 'throw', onBrokenMarkdownImages: 'throw' } },
-  i18n: { defaultLocale: 'en', locales: ['en'], localeConfigs: { en: { label: 'English', htmlLang: 'en-GB' } } },
+  i18n: { defaultLocale: 'en', locales: Object.keys(LANGUAGES), localeConfigs: LANGUAGES },
 
   headTags: [
     { tagName: 'link', attributes: { rel: 'icon', href: '/favicon.ico', sizes: '32x32' } },
@@ -59,9 +79,9 @@ const config: Config = {
           {
             '@type': 'WebSite',
             '@id': `${SITE_URL}/#website`,
-            name: 'Tilawah docs',
-            url: `${SITE_URL}/`,
-            inLanguage: 'en-GB',
+            name: words.title,
+            url: `${SITE_URL}${home}/`,
+            inLanguage: htmlLang,
             publisher: { '@id': COMPANY },
             author: { '@id': PERSON },
             about: { '@type': 'SoftwareApplication', name: 'Tilawah', url: APP },
@@ -95,20 +115,20 @@ const config: Config = {
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
-            title: 'What’s new in Tilawah',
-            description: 'What has changed in Tilawah and in these guides, newest first.',
-            language: 'en-GB',
+            title: words.feedTitle,
+            description: words.feedDescription,
+            language: htmlLang,
           },
         },
         pages: false,
-        theme: { customCss: './src/css/custom.css' },
+        theme: { customCss: ['./src/css/custom.css', ...(existsSync(scriptSheet) ? [scriptSheet] : [])] },
         sitemap: {
           lastmod: 'date',
           changefreq: null,
           priority: null,
-          ignorePatterns: ['/tags/**', `${BLOG_PATH}/tags/**`, `${BLOG_PATH}/archive/`, `${BLOG_PATH}/authors/**`, '/search/'],
+          ignorePatterns: ['/tags/**', `${BLOG_PATH}/tags/**`, `${BLOG_PATH}/archive/`, `${BLOG_PATH}/authors/**`, '/search/'].map((path) => home + path),
           createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) =>
-            withLastmod(await defaultCreateSitemapItems(params), BLOG_PATH),
+            withLastmod(await defaultCreateSitemapItems(params), BLOG_PATH, home),
         },
         ...gtag,
       } satisfies Preset.Options,
@@ -122,7 +142,7 @@ const config: Config = {
       '@easyops-cn/docusaurus-search-local',
       {
         hashed: true,
-        language: ['en'],
+        language: [SEARCH[locale] ?? locale],
         indexPages: false,
         docsRouteBasePath: '/',
         blogRouteBasePath: BLOG_PATH,
@@ -149,8 +169,9 @@ const config: Config = {
         { to: '/teach', label: 'Teach', position: 'left' },
         { to: '/developers', label: 'Developers', position: 'left' },
         { to: '/white-label', label: 'White-label', position: 'left' },
-        { href: `${APP}/apps`, label: 'Get Tilawah', position: 'right' },
-        { href: APP, label: 'Open Tilawah', position: 'right', className: 'navbar-open' },
+        { type: 'custom-language', position: 'right' },
+        { href: appPage('/apps', locale), label: 'Get Tilawah', position: 'right' },
+        { href: appPage('', locale), label: 'Open Tilawah', position: 'right', className: 'navbar-open' },
       ],
     },
     docs: { sidebar: { hideable: true, autoCollapseCategories: true } },
@@ -179,11 +200,11 @@ const config: Config = {
         {
           title: 'Get Tilawah',
           items: [
-            { label: 'In your browser', href: APP },
-            { label: 'On your home screen', href: `${APP}/apps` },
-            { label: 'Pricing', href: `${APP}/pricing` },
-            { label: 'Privacy Policy', href: `${APP}/privacy` },
-            { label: 'Terms of Service', href: `${APP}/terms` },
+            { label: 'In your browser', href: appPage('', locale) },
+            { label: 'On your home screen', href: appPage('/apps', locale) },
+            { label: 'Pricing', href: appPage('/pricing', locale) },
+            { label: 'Privacy Policy', href: appPage('/privacy', locale) },
+            { label: 'Terms of Service', href: appPage('/terms', locale) },
           ],
         },
         {
@@ -193,7 +214,7 @@ const config: Config = {
             { label: 'More from Zaions', to: '/ecosystem' },
             { label: 'Sitemap', to: '/sitemap' },
             { label: 'Feed', to: '/feed' },
-            { label: 'llms.txt', href: 'pathname:///llms.txt' },
+            { label: 'llms.txt', href: `pathname://${home}/llms.txt` },
           ],
         },
       ],

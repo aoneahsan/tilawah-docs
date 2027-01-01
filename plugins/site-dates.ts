@@ -18,10 +18,13 @@ export function pageUrl(permalink: string, siteUrl: string): URL {
  */
 export function withLastmod<Item extends { readonly url: string; readonly lastmod?: string | null }>(
   items: readonly Item[],
-  blogPath: string
+  blogPath: string,
+  home = ''
 ): Item[] {
+  // An address of another language is read without its prefix.
+  const placeOf = (url: string) => routeKey(new URL(url).pathname.slice(home.length) || '/');
   const dated = items.flatMap((item) =>
-    item.lastmod ? [{ path: routeKey(new URL(item.url).pathname), lastmod: item.lastmod }] : []
+    item.lastmod ? [{ path: placeOf(item.url), lastmod: item.lastmod }] : []
   );
   const newest = (inside: (pathname: string) => boolean): string | undefined =>
     dated
@@ -33,7 +36,7 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
 
   return items.map((item) => {
     if (item.lastmod) return item;
-    const pathname = routeKey(new URL(item.url).pathname);
+    const pathname = placeOf(item.url);
     const lastmod =
       pathname === '/sitemap'
         ? newest(() => true)

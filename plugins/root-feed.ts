@@ -44,9 +44,9 @@ export function rootFeed(rss: string, selfUrl: string, blogPath: string): string
 }
 
 /** Writes `/feed.xml`, and the stylesheet's own css beside it so it looks the same as the blog's. */
-export async function writeRootFeed(outDir: string, siteUrl: string, blogPath: string): Promise<void> {
+export async function writeRootFeed(outDir: string, siteUrl: string, blogPath: string, home = ''): Promise<void> {
   const rss = await readWhole(path.join(outDir, blogPath, 'rss.xml'));
-  await writeFile(path.join(outDir, 'feed.xml'), rootFeed(rss, `${siteUrl}/feed.xml`, blogPath), 'utf8');
+  await writeFile(path.join(outDir, 'feed.xml'), rootFeed(rss, `${siteUrl}${home}/feed.xml`, home + blogPath), 'utf8');
   const css = path.join(outDir, blogPath, 'rss.css');
   if (await access(css).then(() => true, () => false)) await copyFile(css, path.join(outDir, 'rss.css'));
 }

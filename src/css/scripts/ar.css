@@ -1,0 +1,25 @@
+/* Reading text in Noto Sans Arabic; the headings keep Reem Kufi, which was drawn for Arabic first. */
+@font-face {
+  font-family: 'Tilawah Arabic';
+  src: url('@fontsource-variable/noto-sans-arabic/files/noto-sans-arabic-arabic-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFF;
+}
+:root {
+  --ifm-font-family-base: 'Tilawah Arabic', 'Readex Pro Variable', 'Segoe UI', system-ui, sans-serif;
+  --ifm-font-size-base: 104%;
+  --ifm-font-weight-base: 400;
+  --ifm-line-height-base: 1.85;
+  --ifm-heading-line-height: 1.45;
+}
+:is(h1, h2, h3, h4),
+.navbar__title,
+.footer__title {
+  word-spacing: normal;
+}
+code,
+pre {
+  direction: ltr;
+  unicode-bidi: isolate;
+}

@@ -11,7 +11,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node seo/finish.mjs build docs && node plugins/seo-contract.mts",
+    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node plugins/join-sitemaps.mts && node seo/finish.mjs build docs && node plugins/seo-contract.mts",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
     "typecheck": "tsc"
@@ -22,6 +22,13 @@
     "@docusaurus/preset-classic": "3.10.2",
     "@docusaurus/theme-common": "3.10.2",
     "@easyops-cn/docusaurus-search-local": "^0.55.3",
+    "@fontsource-variable/noto-naskh-arabic": "^6.0.1",
+    "@fontsource-variable/noto-nastaliq-urdu": "^6.0.1",
+    "@fontsource-variable/noto-sans-arabic": "^6.0.1",
+    "@fontsource-variable/noto-sans-devanagari": "^6.0.1",
+    "@fontsource-variable/noto-sans-jp": "^6.0.2",
+    "@fontsource-variable/noto-sans-sc": "^6.0.2",
+    "@fontsource-variable/onest": "^6.0.2",
     "@fontsource-variable/readex-pro": "^6.0.2",
     "@fontsource-variable/reem-kufi": "^6.0.2",
     "@mdx-js/react": "^3.2.0",

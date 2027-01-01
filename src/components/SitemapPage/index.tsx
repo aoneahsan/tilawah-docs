@@ -7,6 +7,7 @@ import type { SitePage, SitePagesData } from '@site/plugins/site-pages';
 import { feedWords } from '@site/src/components/FeedPage/words';
 import { GroupIcon, type GroupIconName } from './icons';
 import { matches, queryTerms } from './match';
+import { say } from '@site/src/data/say';
 import { sitemapWords } from './words';
 import styles from './styles.module.css';
 
@@ -45,12 +46,12 @@ interface SitemapPageProps {
  * @returns the card
  */
 function cardOf(page: SitePage): Card {
-  return { ...page, haystack: [page.title, page.description, ...page.tags].join(' ') };
+  return { ...page, haystack: [page.title, page.description, ...page.tags.map(say)].join(' ') };
 }
 
 /** The icon beside a group's name: a book for learning and teaching, a page for the rest. */
 function categoryIcon(key: string): GroupIconName {
-  return /^\/(learn|teach)/.test(key) ? 'book' : 'docs';
+  return /\/(learn|teach)$/.test(key.replace(/\/$/, '')) ? 'book' : 'docs';
 }
 
 /**
@@ -80,7 +81,7 @@ function SitemapCard({ card }: { readonly card: Card }): ReactNode {
         <ul className={styles.tags}>
           {card.tags.map((tag) => (
             <li key={tag} className={styles.tag}>
-              {tag}
+              {say(tag)}
             </li>
           ))}
         </ul>
@@ -110,12 +111,12 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
 
   const files: readonly MachineFile[] = [
     { path: '/sitemap.xml', ...words.sitemapXml },
-    { path: '/feed.xml', ...words.feedXml },
+    { path: `${site.home}/feed.xml`, ...words.feedXml },
     { path: `${site.blog.permalink}/rss.xml`, ...words.rss },
     { path: `${site.blog.permalink}/atom.xml`, ...words.atom },
-    { path: '/llms.txt', ...words.llms },
+    { path: `${site.home}/llms.txt`, ...words.llms },
   ];
-  const feedPage: SitePage = { permalink: '/feed', title: feed.title, description: feed.metaDescription, tags: [] };
+  const feedPage: SitePage = { permalink: `${site.home}/feed`, title: feed.title, description: feed.metaDescription, tags: [] };
   const groups: readonly Group[] = [
     ...site.groups.map(
       (group): Group => ({

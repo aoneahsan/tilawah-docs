@@ -1,0 +1,33 @@
+---
+title: "Repaso"
+title_meta: "El repaso en la API de Tilawah"
+description: "Lee qué porciones memorizadas toca repasar y qué día, con la API de Tilawah. Con cada campo y filtro, y un ejemplo de la llamada."
+sidebar_position: 5
+topics: [api, revision, hifz]
+---
+
+import { Calls, Fields, Filters } from '@site/src/components/ApiResource';
+
+Porciones que un estudiante ha memorizado y el día en que vuelve cada una. [Cómo funciona el repaso](../../learn/revision.md) explica los días.
+
+## Llamadas {#calls}
+
+<Calls resource="revision" />
+
+Para la lista de hoy, pide todo lo que toca hasta hoy:
+
+```text
+GET /v1/revision?due_on.lte=2027-01-07&sort=due_on
+```
+
+`passages` se escribe con números: `2:255` es una aleya, `2:1-20` un tramo, y `2:285-3:9` pasa de una sura a la siguiente.
+
+Esto solo se puede leer. Una porción se mueve cuando un docente la marca o cuando el estudiante responde en la página de repaso.
+
+## Filtros {#filters}
+
+<Filters resource="revision" />
+
+## Campos {#fields}
+
+<Fields resource="revision" />
