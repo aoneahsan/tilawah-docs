@@ -461,7 +461,7 @@ Tilawah a besoin d’une connexion. Si elle se coupe, la page attend, puis revie
 
 Le texte vient de Tanzil, les marques de tajwid du projet quran-tajweed et la récitation d’EveryAyah. Chacun est nommé dans le lecteur.
 
-Dernière mise à jour le 1 janv. 2027
+Dernière mise à jour le 2 janv. 2027
 
 ## Envoyez un enregistrement à votre enseignant
 
@@ -558,7 +558,7 @@ Dernière mise à jour le 1 janv. 2027
 
 [https://tilawah-docs.aoneahsan.com/fr/learn/family/](https://tilawah-docs.aoneahsan.com/fr/learn/family/)
 
-Ajoutez un enfant, choisissez ce que voit un enseignant, suivez séances, devoirs et hifz sur une page et recevez un court bilan le dimanche. Un enfant ne se connecte jamais seul.
+Ajoutez un enfant, choisissez ce que voit un enseignant, suivez séances, devoirs et hifz sur une page et choisissez un récapitulatif par e-mail. Un enfant ne se connecte jamais seul.
 
 Sur cette page
 Suivez les leçons de vos enfants
@@ -584,9 +584,11 @@ Deux choses dépendent de vous, enseignant par enseignant. Sur votre page Famill
 
 Chaque enfant a une colonne : les séances de la semaine, le Sabaq, ce qui est à réviser, les devoirs et les cours. Choisissez le hifz d’un enfant pour voir les trente juz et les mots qui échappent encore.
 
-### Le bilan du dimanche​
+### Un récapitulatif par e-mail​
 
-Activez Bilan familial de la semaine dans Paramètres et un court e-mail arrive le dimanche matin. Il dit ce qui a été récité, ce qui est acquis et ce qui vient ensuite.
+Rien n’arrive tant que vous ne le demandez pas. Dans Paramètres, sous Notifications, activez M’envoyer un récapitulatif. Il compte les jours de récitation, les séances et les devoirs faits, pour vous et chaque enfant, à côté du même nombre de jours précédents.
+
+Vous choisissez sa fréquence, de tous les 7 jours à tous les 12 mois, et le jour du prochain. Quand il n’y a rien à compter, aucun e-mail n’arrive. Chaque récapitulatif contient un lien pour l’arrêter, sans se connecter.
 
 ### Quand quelque chose ne va pas​
 
@@ -602,12 +604,12 @@ Dernière mise à jour le 1 janv. 2027
 
 [https://tilawah-docs.aoneahsan.com/fr/learn/reminders/](https://tilawah-docs.aoneahsan.com/fr/learn/reminders/)
 
-Ce que Tilawah vous dit et quand, par e-mail et dans votre boîte sur le site, et comment couper chaque message. L’e-mail du dimanche reste coupé tant que vous ne l’activez pas.
+Ce que Tilawah vous dit et quand, par e-mail et dans votre boîte sur le site, et comment couper chaque message. Le récapitulatif par e-mail reste coupé tant que vous ne l’activez pas.
 
 Rappels et notifications
 Tout ce que Tilawah vous dit est dans Notifications, même si un e-mail se perd.
 
-Vous êtes prévenu deCommentUne séance qui commence dans l’heureE-mailDe nouvelles notes ou de nouveaux devoirsE-mailUne annonce d’un enseignantVotre boîte et e-mailUne réservation confirmée, déplacée ou annuléeVotre boîteUn nouveau messageVotre boîteLa semaine de la familleE-mail le dimanche matin, si vous l’activez
+Vous êtes prévenu deCommentUne séance qui commence dans l’heureE-mailDe nouvelles notes ou de nouveaux devoirsE-mailUne annonce d’un enseignantVotre boîte et e-mailUne réservation confirmée, déplacée ou annuléeVotre boîteUn nouveau messageVotre boîteUn récapitulatif pour vous et vos enfantsE-mail, à la fréquence choisie, une fois activé
 
 Activez ou coupez chaque e-mail dans Paramètres, sous Notifications. Votre boîte sur le site garde tout de toute façon.
 
@@ -2615,7 +2617,7 @@ Tilawah enseigne le Coran et rien d’autre. Si vos enfants ont les études isla
 
 - Mettez les deux des jours différents. Deux demi-heures d’écran le même soir, c’est beaucoup pour un enfant de sept ans.
 
-- Regardez ensemble le bilan du dimanche et choisissez une sourate à réciter au dîner.
+- Regardez ensemble le récapitulatif par e-mail et choisissez une sourate à réciter au dîner.
 
 ### Des enfants qui apprenaient ensemble​
 

@@ -461,7 +461,7 @@ O Tilawah precisa de conexão. Se ela cair, a página espera e volta para onde v
 
 O texto é do Tanzil, as marcas de tajwid do projeto quran-tajweed e a recitação do EveryAyah. Cada um é citado no leitor.
 
-Última atualização em 1 de jan. de 2027
+Última atualização em 2 de jan. de 2027
 
 ## Envie uma gravação ao seu professor
 
@@ -558,7 +558,7 @@ Cada certificado tem um código e um endereço, tilawah.aoneahsan.com/v/…. Abr
 
 [https://tilawah-docs.aoneahsan.com/pt-BR/learn/family/](https://tilawah-docs.aoneahsan.com/pt-BR/learn/family/)
 
-Adicione um filho, escolha o que um professor pode ver, acompanhe sessões, tarefas e hifz em uma página e receba um breve relatório aos domingos.
+Adicione um filho, escolha o que um professor pode ver, acompanhe sessões, tarefas e hifz em uma página e escolha um resumo por e-mail.
 
 Nesta página
 Acompanhe as aulas dos seus filhos
@@ -584,9 +584,11 @@ Duas coisas dependem de você, professor por professor. Na sua página Família,
 
 Cada filho tem uma coluna: as sessões desta semana, o Sabaq, o que há para revisar, as tarefas e os cursos. Escolha o hifz de um filho para ver os trinta juz e as palavras que continuam escapando.
 
-### O relatório de domingo​
+### Um resumo por e-mail​
 
-Ligue Relatório semanal da família em Configurações e um e-mail curto chega no domingo de manhã. Ele diz o que foi recitado, o que ficou firme e o que vem a seguir.
+Nada chega até você pedir. Em Configurações, em Notificações, ligue Enviar um resumo para mim. Ele conta os dias de recitação, as sessões e as tarefas feitas, suas e de cada filho, ao lado da mesma quantidade de dias anteriores.
+
+Você escolhe a frequência, de a cada 7 dias até a cada 12 meses, e o dia do próximo. Quando não há nada para contar, nenhum e-mail chega. Todo resumo traz um link para parar de recebê-lo, sem precisar entrar na conta.
 
 ### Quando algo não está certo​
 
@@ -602,12 +604,12 @@ Na página da família, abra o filho e escolha Excluir este perfil. As sessões,
 
 [https://tilawah-docs.aoneahsan.com/pt-BR/learn/reminders/](https://tilawah-docs.aoneahsan.com/pt-BR/learn/reminders/)
 
-O que o Tilawah avisa e quando, por e-mail e na sua caixa de entrada no site, e como desligar cada aviso. O e-mail de domingo fica desligado até você pedir.
+O que o Tilawah avisa e quando, por e-mail e na sua caixa de entrada no site, e como desligar cada aviso. O resumo por e-mail fica desligado até você ativar.
 
 Lembretes e notificações
 Tudo o que o Tilawah avisa fica em Notificações, mesmo que um e-mail se perca.
 
-Você fica sabendo deComoUma sessão que começa em menos de uma horaE-mailNovas notas ou tarefasE-mailUm aviso de um professorSua caixa de entrada e e-mailUma reserva confirmada, movida ou canceladaSua caixa de entradaUma nova mensagemSua caixa de entradaA semana da famíliaE-mail no domingo de manhã, se você ligar
+Você fica sabendo deComoUma sessão que começa em menos de uma horaE-mailNovas notas ou tarefasE-mailUm aviso de um professorSua caixa de entrada e e-mailUma reserva confirmada, movida ou canceladaSua caixa de entradaUma nova mensagemSua caixa de entradaUm resumo seu e dos seus filhosE-mail, na frequência que você escolher, depois de ligar
 
 Ligue ou desligue cada e-mail em Configurações, em Notificações. Sua caixa de entrada no site guarda tudo de qualquer forma.
 
@@ -2615,7 +2617,7 @@ O Tilawah ensina o Alcorão e nada além dele. Se seus filhos têm estudos islâ
 
 - Ponha os dois em dias diferentes. Duas meias horas de tela em uma noite são muito para uma criança de sete anos.
 
-- Vejam juntos o relatório de domingo e escolham uma surata para recitar no jantar.
+- Vejam juntos o resumo por e-mail e escolham uma surata para recitar no jantar.
 
 ### Irmãos que aprendiam juntos​
 

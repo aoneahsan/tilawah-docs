@@ -22,8 +22,8 @@ Tilawah: https://tilawah.aoneahsan.com/ja · https://tilawah.aoneahsan.com/llms.
 - [先生に録音を送る](https://tilawah-docs.aoneahsan.com/ja/learn/recordings/): レッスンの合間に範囲を録音するか、スマートフォンからアップロードし、先生の答えをその秒の上で読みます。レッスンの代わりになるものではありません。
 - [宿題](https://tilawah-docs.aoneahsan.com/ja/learn/homework/): 宿題がどこに表示されるか、あなたのタイムゾーンでいつまでか、どう完了になるか。先生に見えるものと、遅れた宿題の見え方も説明します。
 - [録画講座、小テスト、修了証](https://tilawah-docs.aoneahsan.com/ja/learn/courses/): 録画講座に参加し、レッスンの横にノートを残し、小テストを好きなだけ受け、修了証が本物かどうかを確認する方法。参加は無料です。
-- [お子さんのレッスンを見守る](https://tilawah-docs.aoneahsan.com/ja/learn/family/): お子さんを追加し、先生に見せる範囲を決め、セッション、宿題、ヒフズを1ページで見守り、日曜日に短いレポートを受け取ります。お子さんが一人でログインすることはありません。
-- [リマインダーと通知](https://tilawah-docs.aoneahsan.com/ja/learn/reminders/): Tilawahがメールとサイトの受信箱で何をいつ知らせるか、それぞれを止める方法。日曜日のメールは、自分でオンにするまで届きません。
+- [お子さんのレッスンを見守る](https://tilawah-docs.aoneahsan.com/ja/learn/family/): お子さんを追加し、先生に見せる範囲を決め、セッション、宿題、ヒフズを1ページで見守り、メールのまとめも選べます。お子さんが一人でログインすることはありません。
+- [リマインダーと通知](https://tilawah-docs.aoneahsan.com/ja/learn/reminders/): Tilawahがメールとサイトの受信箱で何をいつ知らせるか、それぞれを止める方法。メールのまとめは、自分でオンにするまで届きません。
 
 ## 教える
 

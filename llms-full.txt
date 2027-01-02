@@ -461,7 +461,7 @@ Tilawah needs a connection. When it drops, the page waits and comes back where y
 
 The text is from Tanzil, the tajweed marks from the quran-tajweed project and the recitation from EveryAyah. Each is named in the reader.
 
-Last updated on Dec 31, 2026
+Last updated on Jan 2, 2027
 
 ## Send your teacher a recording
 
@@ -558,7 +558,7 @@ Last updated on Dec 31, 2026
 
 [https://tilawah-docs.aoneahsan.com/learn/family/](https://tilawah-docs.aoneahsan.com/learn/family/)
 
-Add a child, choose what a teacher can see, follow sessions, homework and hifz on one page, and get a short report on Sundays. A child never signs in alone.
+Add a child, choose what a teacher can see, follow sessions, homework and hifz on one page, and choose a summary by email. A child never signs in alone.
 
 On this page
 Follow your children's lessons
@@ -584,9 +584,11 @@ Two things are up to you, teacher by teacher. On your Family page, open What eac
 
 Every child has a column: sessions this week, the Sabaq, what's due for revision, homework and courses. Choose a child's hifz to see the thirty Juz and the words that keep slipping.
 
-### The Sunday report​
+### A summary by email​
 
-Turn on Weekly family report in Settings and a short email arrives on Sunday morning. It says what was recited, what held and what's coming.
+Nothing comes by email until you ask for it. In Settings, under Notifications, switch on Send me a summary. It counts the days recited, the sessions and the finished homework, for you and each child, next to the same number of days before.
+
+You choose how often it comes, from every 7 days to every 12 months, and the day of the next one. When there’s nothing to count, no email comes. Every summary has a link that stops it, and you don’t need to sign in for that.
 
 ### When something isn't right​
 
@@ -602,12 +604,12 @@ Last updated on Jan 1, 2027
 
 [https://tilawah-docs.aoneahsan.com/learn/reminders/](https://tilawah-docs.aoneahsan.com/learn/reminders/)
 
-What Tilawah tells you and when, by email and in your inbox on the site, and how to turn each one off. The Sunday email is off until you ask for it.
+What Tilawah tells you and when, by email and in your inbox on the site, and how to turn each one off. A summary by email is off until you switch it on.
 
 Reminders and notifications
 Whatever Tilawah tells you is in Notifications, even if an email got lost.
 
-You hear aboutHowA session that starts within the hourEmailNew notes or homeworkEmailAn announcement from a teacherYour inbox, and emailA booking confirmed, moved or cancelledYour inboxA new messageYour inboxThe family's weekEmail on Sunday morning, if you turn it on
+You hear aboutHowA session that starts within the hourEmailNew notes or homeworkEmailAn announcement from a teacherYour inbox, and emailA booking confirmed, moved or cancelledYour inboxA new messageYour inboxA summary for you and your childrenEmail, as often as you choose, once you switch it on
 
 Turn each email on or off in Settings, under Notifications. Your inbox on the site still keeps everything.
 
@@ -2615,7 +2617,7 @@ Tilawah teaches the Quran and nothing beside it. If your children have Islamic S
 
 - Put the two on different days. Two half-hours of screen on one evening is a lot for a seven-year-old.
 
-- Look at the Sunday report together and choose one Surah to recite at dinner.
+- Look at the summary email together and choose one Surah to recite at dinner.
 
 ### Children who learned together​
 
@@ -5262,9 +5264,11 @@ Two things are up to you, teacher by teacher. On your Family page, open What eac
 
 Every child has a column: sessions this week, the Sabaq, what's due for revision, homework and courses. Choose a child's hifz to see the thirty Juz and the words that keep slipping.
 
-## The Sunday report
+## A summary by email
 
-Turn on Weekly family report in Settings and a short email arrives on Sunday morning. It says what was recited, what held and what's coming.
+Nothing comes by email until you ask for it. In Settings , under Notifications, switch on Send me a summary . It counts the days recited, the sessions and the finished homework, for you and each child, next to the same number of days before.
+
+You choose how often it comes, from every 7 days to every 12 months, and the day of the next one. When there’s nothing to count, no email comes. Every summary has a link that stops it, and you don’t need to sign in for that.
 
 ## When something isn't right
 
@@ -5381,7 +5385,7 @@ Tilawah needs a connection. When it drops, the page waits and comes back where y
 
 The text is from Tanzil, the tajweed marks from the quran-tajweed project and the recitation from EveryAyah. Each is named in the reader.
 
-Last updated on Dec 31, 2026
+Last updated on Jan 2, 2027
 
 ---
 
@@ -5427,7 +5431,7 @@ Source: https://tilawah-docs.aoneahsan.com/learn/reminders/
 
 Whatever Tilawah tells you is in Notifications , even if an email got lost.
 
-You hear about How A session that starts within the hour Email New notes or homework Email An announcement from a teacher Your inbox, and email A booking confirmed, moved or cancelled Your inbox A new message Your inbox The family's week Email on Sunday morning, if you turn it on
+You hear about How A session that starts within the hour Email New notes or homework Email An announcement from a teacher Your inbox, and email A booking confirmed, moved or cancelled Your inbox A new message Your inbox A summary for you and your children Email, as often as you choose, once you switch it on
 
 Turn each email on or off in Settings , under Notifications. Your inbox on the site still keeps everything.
 
@@ -5779,7 +5783,7 @@ Tilawah teaches the Quran and nothing beside it. If your children have Islamic S
 
 - Put the two on different days. Two half-hours of screen on one evening is a lot for a seven-year-old.
 
-- Look at the Sunday report together and choose one Surah to recite at dinner.
+- Look at the summary email together and choose one Surah to recite at dinner.
 
 ## Children who learned together
 

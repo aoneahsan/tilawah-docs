@@ -22,8 +22,8 @@ Tilawah: https://tilawah.aoneahsan.com/zh-Hans · https://tilawah.aoneahsan.com/
 - [给老师发录音](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/recordings/): 在两次课之间录一段诵读，或从手机上传，然后在对应的那一秒读到老师的回复。它从不代替上课。
 - [作业](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/homework/): 作业出现在哪里，按你的时区什么时候交，怎样标为完成。还有老师能看到什么，以及逾期的作业是什么样子。
 - [录播课程、小测和证书](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/courses/): 加入录播课程，在每节单课旁边写笔记，小测想做几次就做几次，还能核验证书真假。加入是免费的。
-- [关注孩子的学习](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/family/): 添加孩子，决定老师能看到什么，在一个页面上查看课时、作业和背诵，每周日收到一份简短报告。孩子从不单独登录。
-- [提醒与通知](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/reminders/): Tilawah 会通过邮件和站内收件箱告诉你什么、在什么时候，以及怎样逐项关闭。周日的邮件默认关闭，需要你自己打开。
+- [关注孩子的学习](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/family/): 添加孩子，决定老师能看到什么，在一个页面上查看课时、作业和背诵，并可选择通过邮件收小结。孩子从不单独登录。
+- [提醒与通知](https://tilawah-docs.aoneahsan.com/zh-Hans/learn/reminders/): Tilawah 会通过邮件和站内收件箱告诉你什么、在什么时候，以及怎样逐项关闭。邮件小结默认关闭，需要你自己打开。
 
 ## 教学
 

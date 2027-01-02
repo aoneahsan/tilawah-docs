@@ -22,8 +22,8 @@ Tilawah: https://tilawah.aoneahsan.com/pt-BR · https://tilawah.aoneahsan.com/ll
 - [Envie uma gravação ao seu professor](https://tilawah-docs.aoneahsan.com/pt-BR/learn/recordings/): Grave um trecho entre as aulas ou envie um do celular, e leia a resposta do professor no segundo a que ela se refere. Nunca no lugar da aula.
 - [Tarefas](https://tilawah-docs.aoneahsan.com/pt-BR/learn/homework/): Onde as tarefas aparecem, quando são para entregar no seu fuso horário e como são marcadas como feitas. Com o que seu professor vê e como aparece uma tarefa atrasada.
 - [Cursos gravados, quizzes e certificados](https://tilawah-docs.aoneahsan.com/pt-BR/learn/courses/): Entre em um curso gravado, guarde suas notas ao lado de cada aula, faça o quiz quantas vezes quiser e confira se um certificado é verdadeiro. Entrar é grátis.
-- [Acompanhe as aulas dos seus filhos](https://tilawah-docs.aoneahsan.com/pt-BR/learn/family/): Adicione um filho, escolha o que um professor pode ver, acompanhe sessões, tarefas e hifz em uma página e receba um breve relatório aos domingos.
-- [Lembretes e notificações](https://tilawah-docs.aoneahsan.com/pt-BR/learn/reminders/): O que o Tilawah avisa e quando, por e-mail e na sua caixa de entrada no site, e como desligar cada aviso. O e-mail de domingo fica desligado até você pedir.
+- [Acompanhe as aulas dos seus filhos](https://tilawah-docs.aoneahsan.com/pt-BR/learn/family/): Adicione um filho, escolha o que um professor pode ver, acompanhe sessões, tarefas e hifz em uma página e escolha um resumo por e-mail.
+- [Lembretes e notificações](https://tilawah-docs.aoneahsan.com/pt-BR/learn/reminders/): O que o Tilawah avisa e quando, por e-mail e na sua caixa de entrada no site, e como desligar cada aviso. O resumo por e-mail fica desligado até você ativar.
 
 ## Ensinar
 

@@ -22,8 +22,8 @@ Tilawah: https://tilawah.aoneahsan.com/fr · https://tilawah.aoneahsan.com/llms.
 - [Envoyez un enregistrement à votre enseignant](https://tilawah-docs.aoneahsan.com/fr/learn/recordings/): Enregistrez une portion entre les leçons ou envoyez-en une depuis votre téléphone, et lisez la réponse de votre enseignant à la seconde concernée. Jamais à la place d’une leçon.
 - [Devoirs](https://tilawah-docs.aoneahsan.com/fr/learn/homework/): Où apparaissent les devoirs, quand ils sont à rendre dans votre fuseau horaire et comment ils sont marqués faits. Avec ce que voit votre enseignant et un devoir en retard.
 - [Cours enregistrés, quiz et certificats](https://tilawah-docs.aoneahsan.com/fr/learn/courses/): Suivez un cours enregistré, gardez vos notes à côté de chaque leçon, refaites le quiz autant que vous voulez et vérifiez si un certificat est vrai. C’est gratuit.
-- [Suivez les leçons de vos enfants](https://tilawah-docs.aoneahsan.com/fr/learn/family/): Ajoutez un enfant, choisissez ce que voit un enseignant, suivez séances, devoirs et hifz sur une page et recevez un court bilan le dimanche. Un enfant ne se connecte jamais seul.
-- [Rappels et notifications](https://tilawah-docs.aoneahsan.com/fr/learn/reminders/): Ce que Tilawah vous dit et quand, par e-mail et dans votre boîte sur le site, et comment couper chaque message. L’e-mail du dimanche reste coupé tant que vous ne l’activez pas.
+- [Suivez les leçons de vos enfants](https://tilawah-docs.aoneahsan.com/fr/learn/family/): Ajoutez un enfant, choisissez ce que voit un enseignant, suivez séances, devoirs et hifz sur une page et choisissez un récapitulatif par e-mail. Un enfant ne se connecte jamais seul.
+- [Rappels et notifications](https://tilawah-docs.aoneahsan.com/fr/learn/reminders/): Ce que Tilawah vous dit et quand, par e-mail et dans votre boîte sur le site, et comment couper chaque message. Le récapitulatif par e-mail reste coupé tant que vous ne l’activez pas.
 
 ## Enseigner
 

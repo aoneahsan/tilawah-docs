@@ -22,8 +22,8 @@ Tilawah: https://tilawah.aoneahsan.com · https://tilawah.aoneahsan.com/llms.txt
 - [Send your teacher a recording](https://tilawah-docs.aoneahsan.com/learn/recordings/): Record a portion between lessons or upload one from your phone, and read your teacher's answer at the second where it belongs. It never replaces the lesson.
 - [Homework](https://tilawah-docs.aoneahsan.com/learn/homework/): Where homework appears, when it's due in your own timezone, and how it gets marked as done. With what your teacher sees, and what late homework looks like.
 - [Recorded courses, quizzes and certificates](https://tilawah-docs.aoneahsan.com/learn/courses/): Join a recorded course, keep your notes beside each lesson, take the quiz as often as you like, and check whether a certificate is real. Joining is free.
-- [Follow your children's lessons](https://tilawah-docs.aoneahsan.com/learn/family/): Add a child, choose what a teacher can see, follow sessions, homework and hifz on one page, and get a short report on Sundays. A child never signs in alone.
-- [Reminders and notifications](https://tilawah-docs.aoneahsan.com/learn/reminders/): What Tilawah tells you and when, by email and in your inbox on the site, and how to turn each one off. The Sunday email is off until you ask for it.
+- [Follow your children's lessons](https://tilawah-docs.aoneahsan.com/learn/family/): Add a child, choose what a teacher can see, follow sessions, homework and hifz on one page, and choose a summary by email. A child never signs in alone.
+- [Reminders and notifications](https://tilawah-docs.aoneahsan.com/learn/reminders/): What Tilawah tells you and when, by email and in your inbox on the site, and how to turn each one off. A summary by email is off until you switch it on.
 
 ## Teach
 
