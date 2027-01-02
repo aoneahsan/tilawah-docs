@@ -35,6 +35,6 @@ L’étoile garde un verset dans vos signets. Votre dernière page est retenue d
 
 ## Hors connexion {#offline}
 
-Une page déjà ouverte peut encore se lire. La récitation a besoin d’une connexion. Si le texte ne peut pas être chargé depuis l’édition vérifiée, le lecteur ne montre rien, parce qu’une supposition serait pire.
+Tilawah a besoin d’une connexion. Si elle se coupe, la page attend, puis revient là où vous étiez. Si le texte ne peut pas être chargé depuis l’édition vérifiée, le lecteur ne montre rien, parce qu’une supposition serait pire.
 
 Le texte vient de Tanzil, les marques de tajwid du projet quran-tajweed et la récitation d’EveryAyah. Chacun est nommé dans le lecteur.

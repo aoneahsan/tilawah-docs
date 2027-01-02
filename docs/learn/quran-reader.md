@@ -35,6 +35,6 @@ The star saves an ayah to your bookmarks. Your last page is remembered on your a
 
 ## Without a connection {#offline}
 
-A page you've already opened can still be read. Recitation needs a connection. If the text can't be loaded from the verified edition, the reader shows nothing, because a guess would be worse.
+Tilawah needs a connection. When it drops, the page waits and comes back where you were. If the text can't be loaded from the verified edition, the reader shows nothing, because a guess would be worse.
 
 The text is from Tanzil, the tajweed marks from the quran-tajweed project and the recitation from EveryAyah. Each is named in the reader.
