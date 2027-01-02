@@ -1,4 +1,5 @@
-import type { Config } from '@docusaurus/types';
+import { createRequire } from 'node:module';
+import type { Config, Plugin } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { themes } from 'prism-react-renderer';
 import { existsSync, readFileSync } from 'node:fs';
@@ -33,6 +34,15 @@ const SEARCH: Readonly<Record<string, string>> = { 'zh-Hans': 'zh', 'pt-BR': 'pt
 /** Analytics stay off unless the build is given an id of the right shape. */
 const gaId = process.env.GA_TRACKING_ID?.trim() ?? '';
 const gtag = /^G-[A-Z0-9]+$/.test(gaId) ? { gtag: { trackingID: gaId, anonymizeIP: true } } : {};
+
+/** The classic theme sets its code colouring up on every page at the start; `src/theme/CodeBlock` does it where there is code. */
+const noEarlyPrism = (): Plugin => ({
+  name: 'no-early-prism',
+  configureWebpack: () => {
+    const early = createRequire(import.meta.url).resolve('@docusaurus/theme-classic/lib/prism-include-languages').replace(/\.js$/, '');
+    return { resolve: { alias: { [`${early}$`]: false } } };
+  },
+});
 
 const config: Config = {
   title: words.title,
@@ -140,7 +150,7 @@ const config: Config = {
     ],
   ],
 
-  plugins: [sitePages({ blogPath: BLOG_PATH })],
+  plugins: [noEarlyPrism, sitePages({ blogPath: BLOG_PATH })],
 
   themes: [
     [
