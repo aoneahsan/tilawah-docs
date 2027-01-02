@@ -1,6 +1,6 @@
 # Tilawah docs
 
-**Last Updated:** 2027-01-01
+**Last Updated:** 2027-01-02
 
 Public Docusaurus site at `https://tilawah-docs.aoneahsan.com`. 🔴 **Everything in this repository is public**: no
 secret, account detail, private plan or open security finding, in a page, a comment or a commit message.
@@ -40,3 +40,13 @@ secret, account detail, private plan or open security finding, in a page, a comm
 | `plugins/site-dates.ts` | `lastmod` of every address |
 | `plugins/seo-contract.mts` | The last check of the built pages |
 | `src/components/ApiResource`, `RivalFacts`, `Ecosystem` | Pages drawn from data |
+
+## Guide size
+
+| | |
+| --- | --- |
+| Last optimized | 2027-01-02 |
+| Next routine optimization eligible | 2027-02-01 |
+| Guide bytes | 2,918 B |
+| Covered subtree | this repository |
+| Method | Within every limit; nothing had to move |
