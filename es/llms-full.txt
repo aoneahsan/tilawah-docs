@@ -457,7 +457,7 @@ La estrella guarda una aleya en tus marcadores. Tu última página se recuerda e
 
 ### Sin conexión​
 
-Una página que ya abriste se puede seguir leyendo. La recitación necesita conexión. Si el texto no se puede cargar de la edición verificada, el lector no muestra nada, porque una suposición sería peor.
+Tilawah necesita conexión. Si se corta, la página espera y vuelve a donde estabas. Si el texto no se puede cargar de la edición verificada, el lector no muestra nada, porque una suposición sería peor.
 
 El texto es de Tanzil, las marcas de tajwid del proyecto quran-tajweed y la recitación de EveryAyah. Cada uno aparece nombrado en el lector.
 

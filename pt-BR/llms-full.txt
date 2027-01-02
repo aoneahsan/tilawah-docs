@@ -457,7 +457,7 @@ A estrela guarda um versículo nos seus favoritos. Sua última página fica lemb
 
 ### Sem conexão​
 
-Uma página que você já abriu ainda pode ser lida. A recitação precisa de conexão. Se o texto não puder ser carregado da edição conferida, o leitor não mostra nada, porque um palpite seria pior.
+O Tilawah precisa de conexão. Se ela cair, a página espera e volta para onde você estava. Se o texto não puder ser carregado da edição conferida, o leitor não mostra nada, porque um palpite seria pior.
 
 O texto é do Tanzil, as marcas de tajwid do projeto quran-tajweed e a recitação do EveryAyah. Cada um é citado no leitor.
 
