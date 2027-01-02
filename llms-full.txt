@@ -1063,39 +1063,24 @@ Anyone with an account can use them, on every plan.
 export TILAWAH_KEY="tlw_pat_…"
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions?limit=5" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 
 You get up to five sessions, soonest first:
 
 {
-
 "data": [
-
 {
-
 "id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
-
 "my_part": "learner",
-
 "status": "booked",
-
 "starts_at": "2027-01-07T16:30:00+00:00",
-
 "ends_at": "2027-01-07T17:00:00+00:00",
-
 "kind": "weekly",
-
 "teacher_name": "Ustadha Example",
-
 "learner_name": "Maryam"
-
 }
-
 ],
-
 "meta": { "next_cursor": null, "limit": 5 }
-
 }
 
 The names here are invented, and a few fields are left out.
@@ -1149,7 +1134,6 @@ Revoke ends a key at once. If one got out, revoke it first and look for the caus
 ### Check what a key may do​
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/token" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 
 It answers with the key's permissions and its end date.
@@ -1175,7 +1159,6 @@ Send your key as Authorization: Bearer <key>. Bodies and answers are JSON. Times
 A list returns 20 at a time. Ask for up to 50 with limit. While there's more, meta.next_cursor holds a value; send it back as cursor with the same filters, and stop when it's null.
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/revision?due_on.lte=2027-01-07&limit=50" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 
 ### Try again without doing it twice​
@@ -1193,19 +1176,12 @@ The day starts at midnight UTC. Over a limit you get 429 with a Retry-After head
 ### When something goes wrong​
 
 {
-
 "error": {
-
 "code": "scope_required",
-
 "message": "This credential needs the sessions:write permission.",
-
 "details": { "scope": "sessions:write" },
-
 "correlation_id": "req_95bcb2d49c4516f0"
-
 }
-
 }
 
 Decide on code. The message is for a person and may be reworded. Keep the correlation_id; with it we can find your request.
@@ -1237,23 +1213,14 @@ CallWhat it doesNeedsGET /v1/sessionsA page of themsessions:readPOST /v1/session
 Take a time from open times and send it with the teacher:
 
 curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
-
 -H "Authorization: Bearer $TILAWAH_KEY" \
-
 -H "Content-Type: application/json" \
-
 -H "Idempotency-Key: thursday-lesson-2027-01-07" \
-
 -d '{
-
 "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
-
 "starts_at": "2027-01-07T16:30:00Z",
-
 "kind": "single",
-
 "note": "She has finished Al-Mulk to ayah 10."
-
 }'
 
 A booking follows the same rules here as on the page: one free trial for each learner with each teacher, and only times the teacher has open.
@@ -1323,11 +1290,8 @@ CallWhat it doesNeedsGET /v1/homeworkA page of themhomework:readGET /v1/homework
 ### Mark it done​
 
 curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
-
 -H "Authorization: Bearer $TILAWAH_KEY" \
-
 -H "Content-Type: application/json" \
-
 -d '{ "done": true }'
 
 done is the only field you can change. Homework with needs_recording is finished by the recording itself, which is sent from the Practice page.
@@ -1454,27 +1418,16 @@ Give us an address, and when something happens we send it a small JSON message. 
 typeWhensession.bookedBoth sides have agreed on a sessionsession.movedA booked session has a new timesession.cancelledA booked session is offhomework.setA teacher set homeworkhomework.handed_inHomework is doneportion.passedA teacher heard a portion with nothing to repeat
 
 {
-
 "type": "session.moved",
-
 "timestamp": "2027-01-05T09:12:44.120Z",
-
 "data": {
-
 "id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
-
 "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
-
 "child_id": null,
-
 "starts_at": "2027-01-08T16:30:00+00:00",
-
 "ends_at": "2027-01-08T17:00:00+00:00",
-
 "moved_from": "2027-01-07T16:30:00+00:00"
-
 }
-
 }
 
 A message carries ids, times and passages, never a name or a note. Ask the API for the rest.
@@ -1492,25 +1445,17 @@ Node
 import { createHmac, timingSafeEqual } from 'node:crypto';
 
 export function isFromTilawah(secret, headers, body) {
-
 const id = headers['webhook-id'];
-
 const sentAt = headers['webhook-timestamp'];
-
 if (!id || Math.abs(Date.now() / 1000 - Number(sentAt)) > 300) return false;
 
 const key = Buffer.from(secret.replace('whsec_', ''), 'base64');
-
 const ours = createHmac('sha256', key).update(`${id}.${sentAt}.${body}`).digest();
 
 return headers['webhook-signature'].split(' ').some((part) => {
-
 const theirs = Buffer.from(part.replace('v1,', ''), 'base64');
-
 return theirs.length === ours.length && timingSafeEqual(theirs, ours);
-
 });
-
 }
 
 Python
@@ -1518,57 +1463,37 @@ Python
 import base64, hashlib, hmac, time
 
 def is_from_tilawah(secret: str, headers: dict, body: bytes) -> bool:
-
 message_id, sent_at = headers["webhook-id"], headers["webhook-timestamp"]
-
 if abs(time.time() - int(sent_at)) > 300:
-
 return False
 
 key = base64.b64decode(secret.removeprefix("whsec_"))
-
 signed = f"{message_id}.{sent_at}.".encode() + body
-
 ours = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
 
 return any(
-
 hmac.compare_digest(part.removeprefix("v1,"), ours)
-
 for part in headers["webhook-signature"].split(" ")
-
 )
 
 PHP
 
 function isFromTilawah(string $secret, array $headers, string $body): bool
-
 {
-
 [$id, $sentAt] = [$headers['webhook-id'], $headers['webhook-timestamp']];
-
 if (abs(time() - (int) $sentAt) > 300) {
-
 return false;
-
 }
 
 $key = base64_decode(substr($secret, strlen('whsec_')));
-
 $ours = base64_encode(hash_hmac('sha256', "$id.$sentAt.$body", $key, true));
 
 foreach (explode(' ', $headers['webhook-signature']) as $part) {
-
 if (hash_equals($ours, substr($part, strlen('v1,')))) {
-
 return true;
-
 }
-
 }
-
 return false;
-
 }
 
 ### Answer quickly​
@@ -3944,7 +3869,6 @@ Anyone with an account can use them, on every plan.
 export TILAWAH_KEY="tlw_pat_…"
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions?limit=5" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 ```
 
@@ -3952,33 +3876,19 @@ You get up to five sessions, soonest first:
 
 ```
 {
-
 "data": [
-
 {
-
 "id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
-
 "my_part": "learner",
-
 "status": "booked",
-
 "starts_at": "2027-01-07T16:30:00+00:00",
-
 "ends_at": "2027-01-07T17:00:00+00:00",
-
 "kind": "weekly",
-
 "teacher_name": "Ustadha Example",
-
 "learner_name": "Maryam"
-
 }
-
 ],
-
 "meta": { "next_cursor": null, "limit": 5 }
-
 }
 ```
 
@@ -4016,7 +3926,6 @@ A list returns 20 at a time. Ask for up to 50 with limit . While there's more, m
 
 ```
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/revision?due_on.lte=2027-01-07&limit=50" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 ```
 
@@ -4036,19 +3945,12 @@ The day starts at midnight UTC. Over a limit you get 429 with a Retry-After head
 
 ```
 {
-
 "error": {
-
 "code": "scope_required",
-
 "message": "This credential needs the sessions:write permission.",
-
 "details": { "scope": "sessions:write" },
-
 "correlation_id": "req_95bcb2d49c4516f0"
-
 }
-
 }
 ```
 
@@ -4078,11 +3980,8 @@ Call What it does Needs GET /v1/homework A page of them homework:read GET /v1/ho
 
 ```
 curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
-
 -H "Authorization: Bearer $TILAWAH_KEY" \
-
 -H "Content-Type: application/json" \
-
 -d '{ "done": true }'
 ```
 
@@ -4198,23 +4097,14 @@ Take a time from open times and send it with the teacher:
 
 ```
 curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
-
 -H "Authorization: Bearer $TILAWAH_KEY" \
-
 -H "Content-Type: application/json" \
-
 -H "Idempotency-Key: thursday-lesson-2027-01-07" \
-
 -d '{
-
 "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
-
 "starts_at": "2027-01-07T16:30:00Z",
-
 "kind": "single",
-
 "note": "She has finished Al-Mulk to ayah 10."
-
 }'
 ```
 
@@ -4365,7 +4255,6 @@ Revoke ends a key at once. If one got out, revoke it first and look for the caus
 
 ```
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/token" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 ```
 
@@ -4399,27 +4288,16 @@ type When session.booked Both sides have agreed on a session session.moved A boo
 
 ```
 {
-
 "type": "session.moved",
-
 "timestamp": "2027-01-05T09:12:44.120Z",
-
 "data": {
-
 "id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
-
 "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
-
 "child_id": null,
-
 "starts_at": "2027-01-08T16:30:00+00:00",
-
 "ends_at": "2027-01-08T17:00:00+00:00",
-
 "moved_from": "2027-01-07T16:30:00+00:00"
-
 }
-
 }
 ```
 
@@ -4439,25 +4317,17 @@ Node
 import { createHmac, timingSafeEqual } from 'node:crypto';
 
 export function isFromTilawah(secret, headers, body) {
-
 const id = headers['webhook-id'];
-
 const sentAt = headers['webhook-timestamp'];
-
 if (!id || Math.abs(Date.now() / 1000 - Number(sentAt)) > 300) return false;
 
 const key = Buffer.from(secret.replace('whsec_', ''), 'base64');
-
 const ours = createHmac('sha256', key).update(`${id}.${sentAt}.${body}`).digest();
 
 return headers['webhook-signature'].split(' ').some((part) => {
-
 const theirs = Buffer.from(part.replace('v1,', ''), 'base64');
-
 return theirs.length === ours.length && timingSafeEqual(theirs, ours);
-
 });
-
 }
 ```
 
@@ -4467,25 +4337,17 @@ Python
 import base64, hashlib, hmac, time
 
 def is_from_tilawah(secret: str, headers: dict, body: bytes) -> bool:
-
 message_id, sent_at = headers["webhook-id"], headers["webhook-timestamp"]
-
 if abs(time.time() - int(sent_at)) > 300:
-
 return False
 
 key = base64.b64decode(secret.removeprefix("whsec_"))
-
 signed = f"{message_id}.{sent_at}.".encode() + body
-
 ours = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
 
 return any(
-
 hmac.compare_digest(part.removeprefix("v1,"), ours)
-
 for part in headers["webhook-signature"].split(" ")
-
 )
 ```
 
@@ -4493,33 +4355,21 @@ PHP
 
 ```
 function isFromTilawah(string $secret, array $headers, string $body): bool
-
 {
-
 [$id, $sentAt] = [$headers['webhook-id'], $headers['webhook-timestamp']];
-
 if (abs(time() - (int) $sentAt) > 300) {
-
 return false;
-
 }
 
 $key = base64_decode(substr($secret, strlen('whsec_')));
-
 $ours = base64_encode(hash_hmac('sha256', "$id.$sentAt.$body", $key, true));
 
 foreach (explode(' ', $headers['webhook-signature']) as $part) {
-
 if (hash_equals($ours, substr($part, strlen('v1,')))) {
-
 return true;
-
 }
-
 }
-
 return false;
-
 }
 ```
 

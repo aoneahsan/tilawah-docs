@@ -1063,39 +1063,24 @@ Toute personne qui a un compte peut s’en servir, avec toutes les formules.
 export TILAWAH_KEY="tlw_pat_…"
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions?limit=5" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 
 Vous recevez jusqu’à cinq séances, la plus proche d’abord :
 
 {
-
 "data": [
-
 {
-
 "id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
-
 "my_part": "learner",
-
 "status": "booked",
-
 "starts_at": "2027-01-07T16:30:00+00:00",
-
 "ends_at": "2027-01-07T17:00:00+00:00",
-
 "kind": "weekly",
-
 "teacher_name": "Ustadha Example",
-
 "learner_name": "Maryam"
-
 }
-
 ],
-
 "meta": { "next_cursor": null, "limit": 5 }
-
 }
 
 Les noms sont inventés, et quelques champs ont été retirés.
@@ -1149,7 +1134,6 @@ Révoquer met fin à une clé aussitôt. Si l’une a fuité, révoquez-la d’a
 ### Vérifier ce qu’une clé peut faire​
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/token" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 
 La réponse contient les autorisations de la clé et sa date de fin.
@@ -1175,7 +1159,6 @@ Envoyez votre clé sous la forme Authorization: Bearer <key>. Les corps et les r
 Une liste en renvoie 20 à la fois. Demandez-en jusqu’à 50 avec limit. Tant qu’il en reste, meta.next_cursor contient une valeur ; renvoyez-la dans cursor avec les mêmes filtres, et arrêtez-vous quand elle vaut null.
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/revision?due_on.lte=2027-01-07&limit=50" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 
 ### Réessayer sans le faire deux fois​
@@ -1193,19 +1176,12 @@ La journée commence à minuit UTC. Au-delà d’une limite, vous recevez 429 av
 ### Quand quelque chose échoue​
 
 {
-
 "error": {
-
 "code": "scope_required",
-
 "message": "This credential needs the sessions:write permission.",
-
 "details": { "scope": "sessions:write" },
-
 "correlation_id": "req_95bcb2d49c4516f0"
-
 }
-
 }
 
 Décidez d’après code. Le message est pour une personne et peut être reformulé. Gardez le correlation_id ; avec lui, nous retrouvons votre requête.
@@ -1237,23 +1213,14 @@ AppelCe qu’il faitIl fautGET /v1/sessionsUne page de la listesessions:readPOST
 Prenez une heure dans les heures libres et envoyez-la avec l’enseignant :
 
 curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
-
 -H "Authorization: Bearer $TILAWAH_KEY" \
-
 -H "Content-Type: application/json" \
-
 -H "Idempotency-Key: thursday-lesson-2027-01-07" \
-
 -d '{
-
 "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
-
 "starts_at": "2027-01-07T16:30:00Z",
-
 "kind": "single",
-
 "note": "She has finished Al-Mulk to ayah 10."
-
 }'
 
 Une réservation suit ici les mêmes règles que sur la page : un essai gratuit pour chaque apprenant avec chaque enseignant, et seulement des heures que l’enseignant a libres.
@@ -1323,11 +1290,8 @@ AppelCe qu’il faitIl fautGET /v1/homeworkUne page de la listehomework:readGET 
 ### Le marquer fait​
 
 curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
-
 -H "Authorization: Bearer $TILAWAH_KEY" \
-
 -H "Content-Type: application/json" \
-
 -d '{ "done": true }'
 
 done est le seul champ que vous pouvez changer. Un devoir avec needs_recording se termine par l’enregistrement lui-même, envoyé depuis la page Entraînement.
@@ -1454,27 +1418,16 @@ Donnez-nous une adresse : quand quelque chose se passe, nous lui envoyons un pet
 typeQuandsession.bookedLes deux parties se sont accordées sur une séancesession.movedUne séance réservée a une nouvelle heuresession.cancelledUne séance réservée est annuléehomework.setUn enseignant a donné un devoirhomework.handed_inUn devoir est faitportion.passedUn enseignant a entendu une portion sans rien à reprendre
 
 {
-
 "type": "session.moved",
-
 "timestamp": "2027-01-05T09:12:44.120Z",
-
 "data": {
-
 "id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
-
 "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
-
 "child_id": null,
-
 "starts_at": "2027-01-08T16:30:00+00:00",
-
 "ends_at": "2027-01-08T17:00:00+00:00",
-
 "moved_from": "2027-01-07T16:30:00+00:00"
-
 }
-
 }
 
 Un message porte des identifiants, des heures et des passages, jamais un nom ni une note. Demandez le reste à l’API.
@@ -1492,25 +1445,17 @@ Node
 import { createHmac, timingSafeEqual } from 'node:crypto';
 
 export function isFromTilawah(secret, headers, body) {
-
 const id = headers['webhook-id'];
-
 const sentAt = headers['webhook-timestamp'];
-
 if (!id || Math.abs(Date.now() / 1000 - Number(sentAt)) > 300) return false;
 
 const key = Buffer.from(secret.replace('whsec_', ''), 'base64');
-
 const ours = createHmac('sha256', key).update(`${id}.${sentAt}.${body}`).digest();
 
 return headers['webhook-signature'].split(' ').some((part) => {
-
 const theirs = Buffer.from(part.replace('v1,', ''), 'base64');
-
 return theirs.length === ours.length && timingSafeEqual(theirs, ours);
-
 });
-
 }
 
 Python
@@ -1518,57 +1463,37 @@ Python
 import base64, hashlib, hmac, time
 
 def is_from_tilawah(secret: str, headers: dict, body: bytes) -> bool:
-
 message_id, sent_at = headers["webhook-id"], headers["webhook-timestamp"]
-
 if abs(time.time() - int(sent_at)) > 300:
-
 return False
 
 key = base64.b64decode(secret.removeprefix("whsec_"))
-
 signed = f"{message_id}.{sent_at}.".encode() + body
-
 ours = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
 
 return any(
-
 hmac.compare_digest(part.removeprefix("v1,"), ours)
-
 for part in headers["webhook-signature"].split(" ")
-
 )
 
 PHP
 
 function isFromTilawah(string $secret, array $headers, string $body): bool
-
 {
-
 [$id, $sentAt] = [$headers['webhook-id'], $headers['webhook-timestamp']];
-
 if (abs(time() - (int) $sentAt) > 300) {
-
 return false;
-
 }
 
 $key = base64_decode(substr($secret, strlen('whsec_')));
-
 $ours = base64_encode(hash_hmac('sha256', "$id.$sentAt.$body", $key, true));
 
 foreach (explode(' ', $headers['webhook-signature']) as $part) {
-
 if (hash_equals($ours, substr($part, strlen('v1,')))) {
-
 return true;
-
 }
-
 }
-
 return false;
-
 }
 
 ### Répondre vite​

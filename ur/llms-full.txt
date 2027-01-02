@@ -1063,39 +1063,24 @@ Tilawah کی API، ویب ہُکس اور معاون کا کنکشن کیا کر
 export TILAWAH_KEY="tlw_pat_…"
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions?limit=5" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 
 پانچ تک نشستیں ملتی ہیں، سب سے قریب والی پہلے:
 
 {
-
 "data": [
-
 {
-
 "id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
-
 "my_part": "learner",
-
 "status": "booked",
-
 "starts_at": "2027-01-07T16:30:00+00:00",
-
 "ends_at": "2027-01-07T17:00:00+00:00",
-
 "kind": "weekly",
-
 "teacher_name": "Ustadha Example",
-
 "learner_name": "Maryam"
-
 }
-
 ],
-
 "meta": { "next_cursor": null, "limit": 5 }
-
 }
 
 یہاں کے نام فرضی ہیں، اور کچھ فیلڈز چھوڑ دی گئی ہیں۔
@@ -1149,7 +1134,6 @@ API اپنی تفصیل OpenAPI 3.1 میں دیتی ہے، اور اس کے سا
 ### دیکھیں کہ کلید کیا کر سکتی ہے​
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/token" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 
 جواب میں کلید کی اجازتیں اور ختم ہونے کی تاریخ آتی ہے۔
@@ -1175,7 +1159,6 @@ https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1
 فہرست ایک بار میں 20 چیزیں لوٹاتی ہے۔ limit سے 50 تک مانگ سکتے ہیں۔ جب تک اور باقی ہے، meta.next_cursor میں ایک قدر رہتی ہے؛ اسے انہی فلٹرز کے ساتھ cursor میں واپس بھیجیں، اور null آنے پر رک جائیں۔
 
 curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/revision?due_on.lte=2027-01-07&limit=50" \
-
 -H "Authorization: Bearer $TILAWAH_KEY"
 
 ### دوبارہ کوشش، مگر کام دوبارہ نہیں​
@@ -1193,19 +1176,12 @@ curl "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/revision?due_
 ### جب کچھ غلط ہو​
 
 {
-
 "error": {
-
 "code": "scope_required",
-
 "message": "This credential needs the sessions:write permission.",
-
 "details": { "scope": "sessions:write" },
-
 "correlation_id": "req_95bcb2d49c4516f0"
-
 }
-
 }
 
 فیصلہ code دیکھ کر کریں۔ message انسان کے لیے ہے اور اس کے الفاظ بدل سکتے ہیں۔ correlation_id سنبھال کر رکھیں؛ اسی سے ہم آپ کی درخواست ڈھونڈ سکتے ہیں۔
@@ -1237,23 +1213,14 @@ Tilawah کی نشستیں API سے پڑھیں، مانگیں، وقت بدلیں
 خالی اوقات میں سے ایک لیں اور استاد کے ساتھ بھیجیں:
 
 curl -X POST "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/sessions" \
-
 -H "Authorization: Bearer $TILAWAH_KEY" \
-
 -H "Content-Type: application/json" \
-
 -H "Idempotency-Key: thursday-lesson-2027-01-07" \
-
 -d '{
-
 "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
-
 "starts_at": "2027-01-07T16:30:00Z",
-
 "kind": "single",
-
 "note": "She has finished Al-Mulk to ayah 10."
-
 }'
 
 بکنگ کے قاعدے یہاں بھی وہی ہیں جو صفحے پر: ہر سیکھنے والے کو ہر استاد کے ساتھ ایک مفت آزمائش، اور صرف استاد کے کھلے اوقات۔
@@ -1323,11 +1290,8 @@ Tilawah API سے کسی اکاؤنٹ اور اس کے بچوں کا ہوم ور�
 ### مکمل درج کریں​
 
 curl -X PATCH "https://gejirwkltchrlhmfavpv.supabase.co/functions/v1/api/v1/homework/{id}" \
-
 -H "Authorization: Bearer $TILAWAH_KEY" \
-
 -H "Content-Type: application/json" \
-
 -d '{ "done": true }'
 
 صرف done فیلڈ بدلی جا سکتی ہے۔ جس ہوم ورک میں needs_recording ہو وہ ریکارڈنگ ہی سے مکمل ہوتا ہے، جو مشق کے صفحے سے بھیجی جاتی ہے۔
@@ -1454,27 +1418,16 @@ Webhooks
 typeکبsession.bookedدونوں فریق نشست پر راضی ہوئےsession.movedبک کی ہوئی نشست کا وقت بدلاsession.cancelledبک کی ہوئی نشست منسوخ ہوئیhomework.setاستاد نے ہوم ورک دیاhomework.handed_inہوم ورک مکمل ہواportion.passedاستاد نے حصہ سنا اور دہرانے کو کچھ نہیں
 
 {
-
 "type": "session.moved",
-
 "timestamp": "2027-01-05T09:12:44.120Z",
-
 "data": {
-
 "id": "0d6f5a1e-5f0f-4a53-9f0e-6b1f3a5c7d21",
-
 "teacher_id": "7a5b6d1c-0c57-4a4e-9a51-3b1f0e2d4c68",
-
 "child_id": null,
-
 "starts_at": "2027-01-08T16:30:00+00:00",
-
 "ends_at": "2027-01-08T17:00:00+00:00",
-
 "moved_from": "2027-01-07T16:30:00+00:00"
-
 }
-
 }
 
 پیغام میں شناختی نمبر، اوقات اور آیات کے مقامات ہوتے ہیں، کوئی نام یا نوٹ کبھی نہیں۔ باقی API سے مانگیں۔
@@ -1492,25 +1445,17 @@ Node
 import { createHmac, timingSafeEqual } from 'node:crypto';
 
 export function isFromTilawah(secret, headers, body) {
-
 const id = headers['webhook-id'];
-
 const sentAt = headers['webhook-timestamp'];
-
 if (!id || Math.abs(Date.now() / 1000 - Number(sentAt)) > 300) return false;
 
 const key = Buffer.from(secret.replace('whsec_', ''), 'base64');
-
 const ours = createHmac('sha256', key).update(`${id}.${sentAt}.${body}`).digest();
 
 return headers['webhook-signature'].split(' ').some((part) => {
-
 const theirs = Buffer.from(part.replace('v1,', ''), 'base64');
-
 return theirs.length === ours.length && timingSafeEqual(theirs, ours);
-
 });
-
 }
 
 Python
@@ -1518,57 +1463,37 @@ Python
 import base64, hashlib, hmac, time
 
 def is_from_tilawah(secret: str, headers: dict, body: bytes) -> bool:
-
 message_id, sent_at = headers["webhook-id"], headers["webhook-timestamp"]
-
 if abs(time.time() - int(sent_at)) > 300:
-
 return False
 
 key = base64.b64decode(secret.removeprefix("whsec_"))
-
 signed = f"{message_id}.{sent_at}.".encode() + body
-
 ours = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
 
 return any(
-
 hmac.compare_digest(part.removeprefix("v1,"), ours)
-
 for part in headers["webhook-signature"].split(" ")
-
 )
 
 PHP
 
 function isFromTilawah(string $secret, array $headers, string $body): bool
-
 {
-
 [$id, $sentAt] = [$headers['webhook-id'], $headers['webhook-timestamp']];
-
 if (abs(time() - (int) $sentAt) > 300) {
-
 return false;
-
 }
 
 $key = base64_decode(substr($secret, strlen('whsec_')));
-
 $ours = base64_encode(hash_hmac('sha256', "$id.$sentAt.$body", $key, true));
 
 foreach (explode(' ', $headers['webhook-signature']) as $part) {
-
 if (hash_equals($ours, substr($part, strlen('v1,')))) {
-
 return true;
-
 }
-
 }
-
 return false;
-
 }
 
 ### جلدی جواب دیں​
