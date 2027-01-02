@@ -1,7 +1,7 @@
 ---
 title: "Suivez les leçons de vos enfants"
 sidebar_label: "Pour les parents"
-description: "Ajoutez un enfant, choisissez ce que voit un enseignant, suivez séances, devoirs et hifz sur une page et recevez un court bilan le dimanche. Un enfant ne se connecte jamais seul."
+description: "Ajoutez un enfant, choisissez ce que voit un enseignant, suivez séances, devoirs et hifz sur une page et choisissez un récapitulatif par e-mail. Un enfant ne se connecte jamais seul."
 sidebar_position: 8
 topics: [parents, children, family]
 ---
@@ -26,9 +26,11 @@ Deux choses dépendent de vous, enseignant par enseignant. Sur votre page **Fami
 
 Chaque enfant a une colonne : les séances de la semaine, le Sabaq, ce qui est à réviser, les devoirs et les cours. Choisissez le hifz d’un enfant pour voir [les trente juz](./revision.md#map) et les mots qui échappent encore.
 
-## Le bilan du dimanche {#report}
+## Un récapitulatif par e-mail {#report}
 
-Activez **Bilan familial de la semaine** dans Paramètres et un court e-mail arrive le dimanche matin. Il dit ce qui a été récité, ce qui est acquis et ce qui vient ensuite.
+Rien n’arrive tant que vous ne le demandez pas. Dans **Paramètres**, sous Notifications, activez **M’envoyer un récapitulatif**. Il compte les jours de récitation, les séances et les devoirs faits, pour vous et chaque enfant, à côté du même nombre de jours précédents.
+
+Vous choisissez sa fréquence, de tous les 7 jours à tous les 12 mois, et le jour du prochain. Quand il n’y a rien à compter, aucun e-mail n’arrive. Chaque récapitulatif contient un lien pour l’arrêter, sans se connecter.
 
 ## Quand quelque chose ne va pas {#concern}
 

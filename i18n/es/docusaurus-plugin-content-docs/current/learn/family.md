@@ -1,7 +1,7 @@
 ---
 title: "Sigue las lecciones de tus hijos"
 sidebar_label: "Para familias"
-description: "Agrega a un hijo, elige qué puede ver un docente, sigue sesiones, tareas y hifz en una página y recibe un breve informe los domingos. Un niño nunca inicia sesión solo."
+description: "Agrega a un hijo, elige qué puede ver un docente, sigue sesiones, tareas y hifz en una página y elige un resumen por correo. Un niño nunca inicia sesión solo."
 sidebar_position: 8
 topics: [parents, children, family]
 ---
@@ -26,9 +26,11 @@ Dos cosas dependen de ti, docente por docente. En tu página **Familia**, abre *
 
 Cada hijo tiene una columna: las sesiones de esta semana, el Sabaq, lo que toca repasar, las tareas y los cursos. Elige el hifz de un hijo para ver [los treinta yuz](./revision.md#map) y las palabras que se siguen escapando.
 
-## El informe del domingo {#report}
+## Un resumen por correo {#report}
 
-Activa **Informe familiar semanal** en Configuración y el domingo por la mañana llega un correo breve. Dice qué se recitó, qué quedó firme y qué viene.
+No llega nada hasta que lo pides. En **Configuración**, en Notificaciones, activa **Enviarme un resumen**. Cuenta los días de recitación, las sesiones y las tareas hechas, tuyas y de cada hijo, junto a la misma cantidad de días anteriores.
+
+Tú eliges cada cuánto llega, desde cada 7 días hasta cada 12 meses, y el día del próximo. Cuando no hay nada que contar, no llega ningún correo. Cada resumen lleva un enlace para dejar de recibirlo, sin iniciar sesión.
 
 ## Cuando algo no está bien {#concern}
 

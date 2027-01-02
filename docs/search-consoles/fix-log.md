@@ -27,3 +27,10 @@
 - Google sitemap: not sent, no service account
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2027-01-02 · seo-submit · docs
+
+- IndexNow: nothing new or changed since the last submission
+- Google sitemap: not sent, no service account
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)

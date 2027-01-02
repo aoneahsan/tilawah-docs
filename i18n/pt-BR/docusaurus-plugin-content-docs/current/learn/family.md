@@ -1,7 +1,7 @@
 ---
 title: "Acompanhe as aulas dos seus filhos"
 sidebar_label: "Para responsáveis"
-description: "Adicione um filho, escolha o que um professor pode ver, acompanhe sessões, tarefas e hifz em uma página e receba um breve relatório aos domingos."
+description: "Adicione um filho, escolha o que um professor pode ver, acompanhe sessões, tarefas e hifz em uma página e escolha um resumo por e-mail."
 sidebar_position: 8
 topics: [parents, children, family]
 ---
@@ -26,9 +26,11 @@ Duas coisas dependem de você, professor por professor. Na sua página **Famíli
 
 Cada filho tem uma coluna: as sessões desta semana, o Sabaq, o que há para revisar, as tarefas e os cursos. Escolha o hifz de um filho para ver [os trinta juz](./revision.md#map) e as palavras que continuam escapando.
 
-## O relatório de domingo {#report}
+## Um resumo por e-mail {#report}
 
-Ligue **Relatório semanal da família** em Configurações e um e-mail curto chega no domingo de manhã. Ele diz o que foi recitado, o que ficou firme e o que vem a seguir.
+Nada chega até você pedir. Em **Configurações**, em Notificações, ligue **Enviar um resumo para mim**. Ele conta os dias de recitação, as sessões e as tarefas feitas, suas e de cada filho, ao lado da mesma quantidade de dias anteriores.
+
+Você escolhe a frequência, de a cada 7 dias até a cada 12 meses, e o dia do próximo. Quando não há nada para contar, nenhum e-mail chega. Todo resumo traz um link para parar de recebê-lo, sem precisar entrar na conta.
 
 ## Quando algo não está certo {#concern}
 

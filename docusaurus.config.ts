@@ -50,6 +50,7 @@ const config: Config = {
   favicon: 'img/favicon.svg',
   url: SITE_URL,
   baseUrl: '/',
+  baseUrlIssueBanner: false,
   organizationName: 'aoneahsan',
   projectName: 'tilawah-docs',
   // GitHub Pages sends /x on to /x/. With `false`, every address ending in a slash is a 404.
